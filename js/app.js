@@ -5,6 +5,8 @@ import { buildSearchEntry, search, matchesFilter, splitMath } from "./search.js"
 import { parseQuery, resolveDeepLink, buildQuery } from "./router.js";
 import { renderPlayer } from "./player.js";
 import { createGraph } from "./graph.js";
+import { loadTexts } from "./textdata.js";
+import { renderReader, mountConceptStudy, playInDock, closeDock } from "./reader.js";
 
 const $ = (sel) => document.querySelector(sel);
 const MOBILE = window.matchMedia("(max-width: 899px)");
@@ -22,6 +24,8 @@ const state = {
   depth: 2,
   filter: { levels: null, categories: null, fields: null },
   query: "",
+  texts: new Map(), // 学習テキスト（id → entry）
+  reader: null, // 教材ページを開いているとき { textId, tab }
 };
 
 // ---------- 小さな DOM ヘルパー ----------
@@ -329,8 +333,54 @@ function renderDetail() {
     el("button", { type: "button", class: "btn", onclick: () => { setLocal(true); showTab("graph"); } }, "局所グラフで見る"),
     el("button", { type: "button", class: "btn", onclick: (ev) => copyLink(ev.currentTarget) }, "このページのリンクをコピー")));
 
-  box.replaceChildren(...parts.filter(Boolean));
+  mountConceptStudy(box, parts.filter(Boolean), c, studyCtx());
   box.parentElement.scrollTop = 0;
+}
+
+// ---------- 学習テキスト ----------
+function studyCtx() {
+  return {
+    index: state.index,
+    texts: state.texts,
+    onNode: (id) => { closeReader(); selectConcept(id, { from: "detail" }); },
+    onVideo: (videoId, sec) => playInDock(state.index.videos.get(videoId), sec),
+    onText: (id, tab = "text") => openReader(id, tab),
+  };
+}
+
+function openReader(textId, tab = "text", { push = true } = {}) {
+  const entry = state.texts.get(textId);
+  if (!entry) {
+    notify(`学習テキスト「${textId}」は見つかりませんでした。トップを表示しています。`);
+    closeReader();
+    return false;
+  }
+  state.reader = { textId, tab };
+  document.body.dataset.view = "reader";
+  const box = $("#reader");
+  box.hidden = false;
+  document.title = `${entry.title}｜学習テキスト｜サクラとモモの知識グラフ`;
+  const ctx = studyCtx();
+  renderReader(box, {
+    ...ctx,
+    entry,
+    tab,
+    onTab: (t) => openReader(textId, t),
+    onBack: () => { closeReader(); selectConcept(entry.conceptIds?.[0] || null, { from: "detail" }); },
+  });
+  updateUrl(push);
+  window.scrollTo(0, 0);
+  return true;
+}
+
+function closeReader() {
+  if (!state.reader) return;
+  state.reader = null;
+  delete document.body.dataset.view;
+  $("#reader").hidden = true;
+  $("#reader").replaceChildren();
+  document.title = "サクラとモモの知識グラフ";
+  closeDock();
 }
 
 async function copyLink(btn) {
@@ -344,10 +394,12 @@ async function copyLink(btn) {
 
 // ---------- 選択・URL ----------
 function updateUrl(push) {
-  const q = buildQuery({ conceptId: state.conceptId, videoId: state.videoId });
+  const q = state.reader
+    ? buildQuery({ textId: state.reader.textId, tab: state.reader.tab })
+    : buildQuery({ conceptId: state.conceptId, videoId: state.videoId });
   const url = `${location.pathname}${q}`;
   if (url === `${location.pathname}${location.search}`) return;
-  history[push ? "pushState" : "replaceState"]({ conceptId: state.conceptId, videoId: state.videoId }, "", url);
+  history[push ? "pushState" : "replaceState"]({ conceptId: state.conceptId, videoId: state.videoId, reader: state.reader }, "", url);
 }
 
 function markCurrentInLists() {
@@ -393,6 +445,11 @@ function showTab(tab) {
 
 function applyLocation(push = false) {
   const parsed = parseQuery(location.search);
+  if (parsed.text) {
+    if (parsed.invalid.length) notify(`不正な指定（${parsed.invalid.join("、")}）は無視しました。`);
+    if (openReader(parsed.text, parsed.tab || "text", { push: false })) return;
+    parsed.text = null;
+  } else closeReader();
   const res = resolveDeepLink(parsed, state.index);
   if (res.errors.length) notify(`${res.errors.join("／")}。トップを表示しています。`);
   selectConcept(res.conceptId, { push, videoId: res.videoId, from: "deeplink" });
@@ -408,6 +465,7 @@ async function main() {
     return;
   }
   state.index = buildIndex(raw);
+  state.texts = await loadTexts(); // 無くても例外にならない（教材 0 件）
   state.entries = [...state.index.concepts.values()].map((c) => buildSearchEntry(c, state.index.videos));
 
   renderFilters();
@@ -448,7 +506,10 @@ async function main() {
   });
   $("#fit").addEventListener("click", () => state.graph?.fit());
   $("#notice-close").addEventListener("click", () => { $("#notice").hidden = true; });
-  document.querySelectorAll(".tab").forEach((t) => t.addEventListener("click", () => showTab(t.dataset.tab)));
+  document.querySelectorAll(".tab").forEach((t) => t.addEventListener("click", () => {
+    if (state.reader) { closeReader(); updateUrl(true); }
+    showTab(t.dataset.tab);
+  }));
   window.addEventListener("popstate", () => applyLocation(false));
 
   if (MOBILE.matches) document.querySelector(".pane-left details.block")?.removeAttribute("open");

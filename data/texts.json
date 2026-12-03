@@ -1,0 +1,1979 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-04",
+  "texts": [
+    {
+      "id": "calc_01_real_numbers",
+      "title": "実数の連続性と極限の厳密な定義（ε-δ）",
+      "subtitle": "大学微分積分 第01回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 3,
+      "estimatedMinutes": 120,
+      "conceptIds": [
+        "real_number_completeness",
+        "epsilon_delta",
+        "bolzano_weierstrass_cauchy"
+      ],
+      "videoIds": [
+        "calculus_01a_1",
+        "calculus_01a_2",
+        "calculus_01a_3",
+        "calculus_01b_1",
+        "calculus_01b_2",
+        "calculus_01b_3"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 99,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/calc_01_real_numbers/text.md",
+      "base": "texts/calc_01_real_numbers/",
+      "timeRefs": [
+        {
+          "videoId": "calculus_01a_1",
+          "sec": 85,
+          "label": "第01a回の到達目標と今日の問い"
+        },
+        {
+          "videoId": "calculus_01a_1",
+          "sec": 184,
+          "label": "上界・下界と上限・下限の定義"
+        },
+        {
+          "videoId": "calculus_01a_1",
+          "sec": 265,
+          "label": "上限・下限と最大値・最小値の違い"
+        },
+        {
+          "videoId": "calculus_01a_1",
+          "sec": 374,
+          "label": "sup の ε による特徴付け（両方向の証明）"
+        },
+        {
+          "videoId": "calculus_01a_1",
+          "sec": 579,
+          "label": "有理数 ℚ の隙間：{q ∈ ℚ | q² < 2}"
+        },
+        {
+          "videoId": "calculus_01a_2",
+          "sec": 14,
+          "label": "実数の連続性の公理と下限の存在"
+        },
+        {
+          "videoId": "calculus_01a_2",
+          "sec": 118,
+          "label": "アルキメデスの性質と証明"
+        },
+        {
+          "videoId": "calculus_01a_2",
+          "sec": 228,
+          "label": "数列の極限の定義（ε-N 論法）"
+        },
+        {
+          "videoId": "calculus_01a_2",
+          "sec": 331,
+          "label": "例題 (n+1)/(2n+3) → 1/2（下書きと清書）"
+        },
+        {
+          "videoId": "calculus_01a_2",
+          "sec": 529,
+          "label": "収束しないことの証明と (−1)ⁿ"
+        },
+        {
+          "videoId": "calculus_01a_3",
+          "sec": 15,
+          "label": "単調有界数列の収束定理と証明"
+        },
+        {
+          "videoId": "calculus_01a_3",
+          "sec": 133,
+          "label": "応用：e = lim (1+1/n)ⁿ の存在"
+        },
+        {
+          "videoId": "calculus_01a_3",
+          "sec": 256,
+          "label": "実数の連続性の5つの言い換えと注意"
+        },
+        {
+          "videoId": "calculus_01a_3",
+          "sec": 351,
+          "label": "第01a回 確認問題と解答"
+        },
+        {
+          "videoId": "calculus_01b_1",
+          "sec": 121,
+          "label": "関数の極限（ε-δ 論法）と 0 < |x−a|"
+        },
+        {
+          "videoId": "calculus_01b_1",
+          "sec": 212,
+          "label": "例題 x² → 4（下書きと min の理由・清書）"
+        },
+        {
+          "videoId": "calculus_01b_1",
+          "sec": 412,
+          "label": "x·sin(1/x) → 0 の ε-δ 証明"
+        },
+        {
+          "videoId": "calculus_01b_1",
+          "sec": 501,
+          "label": "sin(1/x) の発散と数列による言い換え"
+        },
+        {
+          "videoId": "calculus_01b_2",
+          "sec": 16,
+          "label": "部分列の定義と収束列の部分列"
+        },
+        {
+          "videoId": "calculus_01b_2",
+          "sec": 97,
+          "label": "山の補題（山が無限個・有限個）"
+        },
+        {
+          "videoId": "calculus_01b_2",
+          "sec": 295,
+          "label": "ボルツァーノ＝ワイエルシュトラスの定理"
+        },
+        {
+          "videoId": "calculus_01b_2",
+          "sec": 393,
+          "label": "コーシー列の定義"
+        },
+        {
+          "videoId": "calculus_01b_2",
+          "sec": 474,
+          "label": "コーシー列の例：Σ1/k²"
+        },
+        {
+          "videoId": "calculus_01b_2",
+          "sec": 556,
+          "label": "コーシー列でない反例：調和級数 Hₙ"
+        },
+        {
+          "videoId": "calculus_01b_3",
+          "sec": 15,
+          "label": "収束 ⇔ コーシー列（前半と有界性）"
+        },
+        {
+          "videoId": "calculus_01b_3",
+          "sec": 117,
+          "label": "収束 ⇔ コーシー列（B-W と仕上げ）"
+        },
+        {
+          "videoId": "calculus_01b_3",
+          "sec": 225,
+          "label": "完備性と ℚ の不完備性・アルキメデスの注意"
+        },
+        {
+          "videoId": "calculus_01b_3",
+          "sec": 308,
+          "label": "第01b回 確認問題と解答"
+        },
+        {
+          "videoId": "calculus_01b_3",
+          "sec": 499,
+          "label": "第01b回のまとめ"
+        }
+      ],
+      "sources": [
+        "第01a回 前編 台本",
+        "第01a回 中編 台本",
+        "第01a回 後編 台本",
+        "第01b回 前編 台本",
+        "第01b回 中編 台本",
+        "第01b回 後編 台本",
+        "第01a・01b回 content.json（板書の元データ）",
+        "第01a・01b回 音声と場面（行ごとの時刻）",
+        "シラバス検算（第01回の項）"
+      ]
+    },
+    {
+      "id": "calc_02_continuity_mvt",
+      "title": "連続関数と微分の基本定理",
+      "subtitle": "大学微分積分 第02回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 2,
+      "estimatedMinutes": 120,
+      "conceptIds": [
+        "continuous_function",
+        "mean_value_theorem"
+      ],
+      "videoIds": [
+        "calculus_02a_1",
+        "calculus_02a_2",
+        "calculus_02a_3",
+        "calculus_02b_1",
+        "calculus_02b_2",
+        "calculus_02b_3"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 87,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/calc_02_continuity_mvt/text.md",
+      "base": "texts/calc_02_continuity_mvt/",
+      "timeRefs": [
+        {
+          "videoId": "calculus_02a_1",
+          "sec": 80,
+          "label": "連続性の ε-δ 定義と数列による言い換え"
+        },
+        {
+          "videoId": "calculus_02a_1",
+          "sec": 193,
+          "label": "和・積・商・合成の連続性"
+        },
+        {
+          "videoId": "calculus_02a_1",
+          "sec": 293,
+          "label": "中間値の定理の主張と証明"
+        },
+        {
+          "videoId": "calculus_02a_1",
+          "sec": 496,
+          "label": "例題：cos x = x の解の存在と二分法"
+        },
+        {
+          "videoId": "calculus_02a_1",
+          "sec": 591,
+          "label": "中間値の定理の反例（不連続・有理数 ℚ）"
+        },
+        {
+          "videoId": "calculus_02a_2",
+          "sec": 8,
+          "label": "最大値・最小値の定理の主張と2段構え"
+        },
+        {
+          "videoId": "calculus_02a_2",
+          "sec": 76,
+          "label": "段1：有界性の証明（背理法＋B-W）"
+        },
+        {
+          "videoId": "calculus_02a_2",
+          "sec": 191,
+          "label": "段2：最大値・最小値の達成の証明"
+        },
+        {
+          "videoId": "calculus_02a_2",
+          "sec": 380,
+          "label": "最大値・最小値の定理の3つの反例"
+        },
+        {
+          "videoId": "calculus_02a_3",
+          "sec": 7,
+          "label": "一様連続の定義と具体例"
+        },
+        {
+          "videoId": "calculus_02a_3",
+          "sec": 180,
+          "label": "一様連続でない反例（x²・1/x）"
+        },
+        {
+          "videoId": "calculus_02a_3",
+          "sec": 273,
+          "label": "ハイネ＝カントールの定理の証明と第04a回予告"
+        },
+        {
+          "videoId": "calculus_02a_3",
+          "sec": 389,
+          "label": "第02a回 確認問題と解答"
+        },
+        {
+          "videoId": "calculus_02b_1",
+          "sec": 29,
+          "label": "微分可能性の定義と「微分可能 ⇒ 連続」"
+        },
+        {
+          "videoId": "calculus_02b_1",
+          "sec": 100,
+          "label": "連続だが微分不可能：|x| と x·sin(1/x)"
+        },
+        {
+          "videoId": "calculus_02b_1",
+          "sec": 172,
+          "label": "微分可能だが導関数が不連続：x²sin(1/x)"
+        },
+        {
+          "videoId": "calculus_02b_1",
+          "sec": 268,
+          "label": "フェルマーの定理の証明"
+        },
+        {
+          "videoId": "calculus_02b_1",
+          "sec": 355,
+          "label": "ロルの定理の証明と反例"
+        },
+        {
+          "videoId": "calculus_02b_2",
+          "sec": 15,
+          "label": "ラグランジュの平均値の定理と証明"
+        },
+        {
+          "videoId": "calculus_02b_2",
+          "sec": 253,
+          "label": "不等式への応用：log(1+x) < x"
+        },
+        {
+          "videoId": "calculus_02b_2",
+          "sec": 345,
+          "label": "コーシーの平均値の定理と証明"
+        },
+        {
+          "videoId": "calculus_02b_2",
+          "sec": 449,
+          "label": "パラメータ曲線の図と例 f=t², g=t³"
+        },
+        {
+          "videoId": "calculus_02b_3",
+          "sec": 33,
+          "label": "ロピタルの定理の主張・仮定・証明"
+        },
+        {
+          "videoId": "calculus_02b_3",
+          "sec": 161,
+          "label": "正しい使用例：(1−cos x)/x² → 1/2"
+        },
+        {
+          "videoId": "calculus_02b_3",
+          "sec": 245,
+          "label": "ロピタルの定理の2つの誤用"
+        },
+        {
+          "videoId": "calculus_02b_3",
+          "sec": 330,
+          "label": "第02b回 確認問題と解答"
+        },
+        {
+          "videoId": "calculus_02b_3",
+          "sec": 479,
+          "label": "第02b回のまとめ"
+        }
+      ],
+      "sources": [
+        "第02a回 前編 台本",
+        "第02a回 中編 台本",
+        "第02a回 後編 台本",
+        "第02b回 前編 台本",
+        "第02b回 中編 台本",
+        "第02b回 後編 台本",
+        "第02回 content.json（板書の元データ）",
+        "第02回 音声と場面（行ごとの時刻）",
+        "シラバス検算（第02回の項）"
+      ]
+    },
+    {
+      "id": "calc_03_taylor",
+      "title": "テイラー展開とマクローリン展開",
+      "subtitle": "大学微分積分 第03回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 2,
+      "estimatedMinutes": 90,
+      "conceptIds": [
+        "taylor_theorem"
+      ],
+      "videoIds": [
+        "calculus_03_1",
+        "calculus_03_2",
+        "calculus_03_3"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-03",
+        "checks": 94,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-03",
+      "body": "texts/calc_03_taylor/text.md",
+      "base": "texts/calc_03_taylor/",
+      "timeRefs": [
+        {
+          "videoId": "calculus_03_1",
+          "sec": 46,
+          "label": "高次導関数と Cⁿ 級"
+        },
+        {
+          "videoId": "calculus_03_1",
+          "sec": 97,
+          "label": "ライプニッツの公式と帰納法の証明"
+        },
+        {
+          "videoId": "calculus_03_1",
+          "sec": 186,
+          "label": "例題 (x²eˣ)⁽ⁿ⁾"
+        },
+        {
+          "videoId": "calculus_03_1",
+          "sec": 266,
+          "label": "テイラーの定理の主張と仮定"
+        },
+        {
+          "videoId": "calculus_03_1",
+          "sec": 321,
+          "label": "n = 0 は平均値の定理"
+        },
+        {
+          "videoId": "calculus_03_1",
+          "sec": 358,
+          "label": "証明：F(t) と G(t) の置き方"
+        },
+        {
+          "videoId": "calculus_03_1",
+          "sec": 434,
+          "label": "証明：コーシーの平均値の定理で仕上げ"
+        },
+        {
+          "videoId": "calculus_03_2",
+          "sec": 15,
+          "label": "eˣ・sin x・cos x の展開"
+        },
+        {
+          "videoId": "calculus_03_2",
+          "sec": 96,
+          "label": "log(1 + x) の展開"
+        },
+        {
+          "videoId": "calculus_03_2",
+          "sec": 138,
+          "label": "(1 + x)^α の展開"
+        },
+        {
+          "videoId": "calculus_03_2",
+          "sec": 186,
+          "label": "剰余 → 0 で収束を示す"
+        },
+        {
+          "videoId": "calculus_03_2",
+          "sec": 214,
+          "label": "補題 |x|ⁿ/n! → 0 の証明"
+        },
+        {
+          "videoId": "calculus_03_2",
+          "sec": 266,
+          "label": "log(1 + x) の収束範囲"
+        },
+        {
+          "videoId": "calculus_03_2",
+          "sec": 307,
+          "label": "負の側はラグランジュ剰余では足りない"
+        },
+        {
+          "videoId": "calculus_03_2",
+          "sec": 353,
+          "label": "誤差評価：e の近似"
+        },
+        {
+          "videoId": "calculus_03_2",
+          "sec": 392,
+          "label": "誤差評価：sin 0.1"
+        },
+        {
+          "videoId": "calculus_03_2",
+          "sec": 437,
+          "label": "誤差評価：√1.1"
+        },
+        {
+          "videoId": "calculus_03_2",
+          "sec": 471,
+          "label": "log 2 の近似は遅い"
+        },
+        {
+          "videoId": "calculus_03_3",
+          "sec": 18,
+          "label": "ランダウの記号 o(xⁿ)"
+        },
+        {
+          "videoId": "calculus_03_3",
+          "sec": 63,
+          "label": "ペアノ剰余の形"
+        },
+        {
+          "videoId": "calculus_03_3",
+          "sec": 84,
+          "label": "例題：極限 1/24"
+        },
+        {
+          "videoId": "calculus_03_3",
+          "sec": 156,
+          "label": "反例 e^(−1/x²)"
+        },
+        {
+          "videoId": "calculus_03_3",
+          "sec": 239,
+          "label": "e^(−1/x²) のグラフと解析性"
+        },
+        {
+          "videoId": "calculus_03_3",
+          "sec": 309,
+          "label": "確認問題"
+        },
+        {
+          "videoId": "calculus_03_3",
+          "sec": 364,
+          "label": "確認問題の解答"
+        },
+        {
+          "videoId": "calculus_03_3",
+          "sec": 453,
+          "label": "第03回のまとめ"
+        }
+      ],
+      "sources": [
+        "第03回 前編 台本",
+        "第03回 中編 台本",
+        "第03回 後編 台本",
+        "第03回 content.json（板書の元データ）",
+        "第03回 音声と場面（行ごとの時刻）",
+        "シラバス検算（第03回の項）"
+      ]
+    },
+    {
+      "id": "calc_04_riemann_integral",
+      "title": "リーマン積分と微積分の基本定理",
+      "subtitle": "大学微分積分 第04回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 2,
+      "estimatedMinutes": 110,
+      "conceptIds": [
+        "riemann_integral",
+        "integration_techniques"
+      ],
+      "videoIds": [
+        "calculus_04a_1",
+        "calculus_04a_2",
+        "calculus_04a_3",
+        "calculus_04b_1",
+        "calculus_04b_2"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 95,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/calc_04_riemann_integral/text.md",
+      "base": "texts/calc_04_riemann_integral/",
+      "timeRefs": [
+        {
+          "videoId": "calculus_04a_1",
+          "sec": 78,
+          "label": "分割 P とダルブー和（上限和・下限和）"
+        },
+        {
+          "videoId": "calculus_04a_1",
+          "sec": 168,
+          "label": "細分の性質と共通細分"
+        },
+        {
+          "videoId": "calculus_04a_1",
+          "sec": 261,
+          "label": "上積分・下積分とリーマン可積分の定義"
+        },
+        {
+          "videoId": "calculus_04a_1",
+          "sec": 356,
+          "label": "例題：x² on [0, 1] のダルブー和"
+        },
+        {
+          "videoId": "calculus_04a_1",
+          "sec": 469,
+          "label": "反例：ディリクレ関数（ルベーグ積分への伏線）"
+        },
+        {
+          "videoId": "calculus_04a_2",
+          "sec": 21,
+          "label": "可積分条件（U − L < ε）の証明"
+        },
+        {
+          "videoId": "calculus_04a_2",
+          "sec": 115,
+          "label": "連続関数の可積分性（方針：ハイネ＝カントール）"
+        },
+        {
+          "videoId": "calculus_04a_2",
+          "sec": 204,
+          "label": "連続関数の可積分性（清書と x² の数値確認）"
+        },
+        {
+          "videoId": "calculus_04a_2",
+          "sec": 301,
+          "label": "単調関数の可積分性（望遠鏡和）"
+        },
+        {
+          "videoId": "calculus_04a_2",
+          "sec": 391,
+          "label": "定積分の基本性質（線形性・加法性・単調性・絶対値）"
+        },
+        {
+          "videoId": "calculus_04a_3",
+          "sec": 16,
+          "label": "積分の平均値定理と重み付き版"
+        },
+        {
+          "videoId": "calculus_04a_3",
+          "sec": 101,
+          "label": "微積分の基本定理（前半）の証明"
+        },
+        {
+          "videoId": "calculus_04a_3",
+          "sec": 188,
+          "label": "微積分の基本定理（後半）の証明"
+        },
+        {
+          "videoId": "calculus_04a_3",
+          "sec": 283,
+          "label": "応用例：d/dx ∫₁ˣ log t dt と ∫ₓ^(2x) dt/t"
+        },
+        {
+          "videoId": "calculus_04a_3",
+          "sec": 364,
+          "label": "第04a回 確認問題と解答"
+        },
+        {
+          "videoId": "calculus_04b_1",
+          "sec": 64,
+          "label": "有理関数の積分の一般論（割り算・実数因数分解）"
+        },
+        {
+          "videoId": "calculus_04b_1",
+          "sec": 150,
+          "label": "部分分数分解と基本パーツ（log・arctan）"
+        },
+        {
+          "videoId": "calculus_04b_1",
+          "sec": 230,
+          "label": "例題：1/(x³ + 1) の部分分数分解"
+        },
+        {
+          "videoId": "calculus_04b_1",
+          "sec": 310,
+          "label": "2次式の項の積分（log と平方完成＋arctan）"
+        },
+        {
+          "videoId": "calculus_04b_1",
+          "sec": 377,
+          "label": "∫₀¹ dx/(x³ + 1) の仕上げと数値検算"
+        },
+        {
+          "videoId": "calculus_04b_2",
+          "sec": 22,
+          "label": "ワイエルシュトラス置換 t = tan(x/2) の導出"
+        },
+        {
+          "videoId": "calculus_04b_2",
+          "sec": 89,
+          "label": "例題：∫₀^(π/2) dx/(2 + cos x) = π/(3√3)"
+        },
+        {
+          "videoId": "calculus_04b_2",
+          "sec": 163,
+          "label": "無理関数の置換：t = √x と x = sin θ"
+        },
+        {
+          "videoId": "calculus_04b_2",
+          "sec": 232,
+          "label": "無理関数の置換：t = x + √(x² + 1)（オイラー置換）"
+        },
+        {
+          "videoId": "calculus_04b_2",
+          "sec": 305,
+          "label": "第04b回 確認問題と解答"
+        },
+        {
+          "videoId": "calculus_04b_2",
+          "sec": 451,
+          "label": "第04回のまとめと第05回予告"
+        }
+      ],
+      "sources": [
+        "第04a回 前編 台本",
+        "第04a回 中編 台本",
+        "第04a回 後編 台本",
+        "第04b回 前編 台本",
+        "第04b回 後編 台本",
+        "第04回 content.json（板書の元データ）",
+        "第04回 音声と場面（行ごとの時刻）",
+        "シラバス検算（第04回の項）"
+      ]
+    },
+    {
+      "id": "calc_05_improper_integral",
+      "title": "広義積分と特殊関数",
+      "subtitle": "大学微分積分 第05回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 3,
+      "estimatedMinutes": 90,
+      "conceptIds": [
+        "improper_integral",
+        "gaussian_integral",
+        "gamma_beta"
+      ],
+      "videoIds": [
+        "calculus_05_1",
+        "calculus_05_2",
+        "calculus_05_3"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 103,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/calc_05_improper_integral/text.md",
+      "base": "texts/calc_05_improper_integral/",
+      "timeRefs": [
+        {
+          "videoId": "calculus_05_1",
+          "sec": 47,
+          "label": "広義積分の定義（無限区間・非有界端点）"
+        },
+        {
+          "videoId": "calculus_05_1",
+          "sec": 92,
+          "label": "両端とも広義のときの分割と ∫x dx の発散"
+        },
+        {
+          "videoId": "calculus_05_1",
+          "sec": 131,
+          "label": "x^(−p) の収束条件（p = 1 が境目）"
+        },
+        {
+          "videoId": "calculus_05_1",
+          "sec": 210,
+          "label": "比較判定法の主張と証明"
+        },
+        {
+          "videoId": "calculus_05_1",
+          "sec": 299,
+          "label": "比較判定法の例1：∫₁^∞ dx/(x³+1)"
+        },
+        {
+          "videoId": "calculus_05_1",
+          "sec": 334,
+          "label": "比較判定法の例2：∫₀¹ (eˣ/√x) dx"
+        },
+        {
+          "videoId": "calculus_05_1",
+          "sec": 361,
+          "label": "比較判定法の例3：∫₂^∞ dx/log x（発散）"
+        },
+        {
+          "videoId": "calculus_05_2",
+          "sec": 17,
+          "label": "絶対収束の定義と絶対収束 ⇒ 収束の証明"
+        },
+        {
+          "videoId": "calculus_05_2",
+          "sec": 77,
+          "label": "絶対収束の例：∫₁^∞ (sin x / x²) dx"
+        },
+        {
+          "videoId": "calculus_05_2",
+          "sec": 92,
+          "label": "部分積分で ∫₁^∞ (sin x / x) dx の収束を示す"
+        },
+        {
+          "videoId": "calculus_05_2",
+          "sec": 166,
+          "label": "∫₁^∞ (|sin x|/x) dx の発散（条件収束）"
+        },
+        {
+          "videoId": "calculus_05_2",
+          "sec": 245,
+          "label": "ガウス積分 ∫e^(−x²) dx = √π と収束証明"
+        },
+        {
+          "videoId": "calculus_05_2",
+          "sec": 313,
+          "label": "ディリクレ積分 ∫₀^∞ (sin x / x) dx = π/2"
+        },
+        {
+          "videoId": "calculus_05_2",
+          "sec": 372,
+          "label": "広義積分の3分類と後編への伏線"
+        },
+        {
+          "videoId": "calculus_05_3",
+          "sec": 14,
+          "label": "ガンマ関数 Γ(s) の定義と収束範囲（s > 0）"
+        },
+        {
+          "videoId": "calculus_05_3",
+          "sec": 78,
+          "label": "Γ(s+1) = sΓ(s) の証明と Γ(n+1) = n!"
+        },
+        {
+          "videoId": "calculus_05_3",
+          "sec": 120,
+          "label": "Γ(1/2) = √π と Γ(3/2) = √π/2"
+        },
+        {
+          "videoId": "calculus_05_3",
+          "sec": 153,
+          "label": "ベータ関数 B(p, q) と B = ΓΓ/Γ"
+        },
+        {
+          "videoId": "calculus_05_3",
+          "sec": 190,
+          "label": "例：B(2, 3) = 1/12 の直接計算と公式"
+        },
+        {
+          "videoId": "calculus_05_3",
+          "sec": 213,
+          "label": "ベータ関数の三角関数表示と例 ∫sin²θ cos²θ"
+        },
+        {
+          "videoId": "calculus_05_3",
+          "sec": 278,
+          "label": "確認問題（3問）"
+        },
+        {
+          "videoId": "calculus_05_3",
+          "sec": 329,
+          "label": "確認問題の解答"
+        },
+        {
+          "videoId": "calculus_05_3",
+          "sec": 410,
+          "label": "第05回のまとめ"
+        }
+      ],
+      "sources": [
+        "第05回 前編 台本",
+        "第05回 中編 台本",
+        "第05回 後編 台本",
+        "第05回 content.json（板書の元データ）",
+        "第05回 音声と場面（行ごとの時刻）",
+        "シラバス検算（第05回の項）"
+      ]
+    },
+    {
+      "id": "calc_06_series",
+      "title": "関数列・関数項級数と一様収束",
+      "subtitle": "大学微分積分 第06回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 3,
+      "estimatedMinutes": 115,
+      "conceptIds": [
+        "series_convergence",
+        "uniform_convergence",
+        "power_series"
+      ],
+      "videoIds": [
+        "calculus_06a_1",
+        "calculus_06a_2",
+        "calculus_06b_1",
+        "calculus_06b_2"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 95,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/calc_06_series/text.md",
+      "base": "texts/calc_06_series/",
+      "timeRefs": [
+        {
+          "videoId": "calculus_06a_1",
+          "sec": 31,
+          "label": "数値級数の定義と必要条件 aₙ → 0"
+        },
+        {
+          "videoId": "calculus_06a_1",
+          "sec": 88,
+          "label": "正項級数と比較判定法（例：Σ 1/n²）"
+        },
+        {
+          "videoId": "calculus_06a_1",
+          "sec": 197,
+          "label": "比判定法（ダランベール）と根判定法（コーシー）"
+        },
+        {
+          "videoId": "calculus_06a_1",
+          "sec": 275,
+          "label": "実戦例：Σ n/2ⁿ・Σ (n/(2n+1))ⁿ・Σ 1/n²"
+        },
+        {
+          "videoId": "calculus_06a_1",
+          "sec": 360,
+          "label": "交代級数のライプニッツ判定法と log 2"
+        },
+        {
+          "videoId": "calculus_06a_1",
+          "sec": 449,
+          "label": "絶対収束と条件収束"
+        },
+        {
+          "videoId": "calculus_06a_2",
+          "sec": 10,
+          "label": "各点収束と一様収束（fₙ(x) = xⁿ の比較）"
+        },
+        {
+          "videoId": "calculus_06a_2",
+          "sec": 95,
+          "label": "一様収束極限の連続性（ε/3 論法）"
+        },
+        {
+          "videoId": "calculus_06a_2",
+          "sec": 168,
+          "label": "ワイエルシュトラスの M 判定法と Σ sin(nx)/n²"
+        },
+        {
+          "videoId": "calculus_06a_2",
+          "sec": 246,
+          "label": "ワイエルシュトラスの関数（第02b回の回収）"
+        },
+        {
+          "videoId": "calculus_06a_2",
+          "sec": 320,
+          "label": "項別積分と反例 n x e^(−nx²)・ディリクレ関数"
+        },
+        {
+          "videoId": "calculus_06a_2",
+          "sec": 430,
+          "label": "項別微分の定理と反例 sin(nx)/√n"
+        },
+        {
+          "videoId": "calculus_06a_2",
+          "sec": 510,
+          "label": "第06a回 確認問題と解答"
+        },
+        {
+          "videoId": "calculus_06b_1",
+          "sec": 25,
+          "label": "べき級数とアーベルの補題"
+        },
+        {
+          "videoId": "calculus_06b_1",
+          "sec": 83,
+          "label": "収束半径 R・比の公式・コーシー＝アダマール"
+        },
+        {
+          "videoId": "calculus_06b_1",
+          "sec": 158,
+          "label": "収束半径の代表 3 パターン（R = 1, ∞, 0）"
+        },
+        {
+          "videoId": "calculus_06b_1",
+          "sec": 223,
+          "label": "端点の個別判定（例：Σ xⁿ/n の収束区間 [−1, 1)）"
+        },
+        {
+          "videoId": "calculus_06b_1",
+          "sec": 288,
+          "label": "内側の閉区間 [−r, r] での一様収束と開区間の罠"
+        },
+        {
+          "videoId": "calculus_06b_1",
+          "sec": 377,
+          "label": "数値確認：[−0.9, 0.9] での一様誤差評価"
+        },
+        {
+          "videoId": "calculus_06b_2",
+          "sec": 17,
+          "label": "べき級数の項別微分・項別積分（収束半径は不変）"
+        },
+        {
+          "videoId": "calculus_06b_2",
+          "sec": 83,
+          "label": "log(1+x) の −1 < x < 1 展開（第03回中編の回収）"
+        },
+        {
+          "videoId": "calculus_06b_2",
+          "sec": 176,
+          "label": "arctan x の展開とライプニッツの級数 π/4"
+        },
+        {
+          "videoId": "calculus_06b_2",
+          "sec": 264,
+          "label": "第06b回 確認問題（問1〜3）"
+        },
+        {
+          "videoId": "calculus_06b_2",
+          "sec": 355,
+          "label": "第06b回 確認問題 問2・問3 の解答"
+        },
+        {
+          "videoId": "calculus_06b_2",
+          "sec": 431,
+          "label": "第06回のまとめと第07回予告"
+        }
+      ],
+      "sources": [
+        "第06a回 前編 台本",
+        "第06a回 後編 台本",
+        "第06b回 前編 台本",
+        "第06b回 後編 台本",
+        "第06回 content.json（板書の元データ）",
+        "第06回 音声と場面（行ごとの時刻）",
+        "シラバス検算（第06回の項）"
+      ]
+    },
+    {
+      "id": "calc_07_total_differential",
+      "title": "多変数の極限・連続と偏微分・全微分",
+      "subtitle": "大学微分積分 第07回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 3,
+      "estimatedMinutes": 95,
+      "conceptIds": [
+        "total_differential"
+      ],
+      "videoIds": [
+        "calculus_07_1",
+        "calculus_07_2",
+        "calculus_07_3"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 85,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/calc_07_total_differential/text.md",
+      "base": "texts/calc_07_total_differential/",
+      "timeRefs": [
+        {
+          "videoId": "calculus_07_1",
+          "sec": 40,
+          "label": "Rⁿ のユークリッド距離と三角不等式"
+        },
+        {
+          "videoId": "calculus_07_1",
+          "sec": 82,
+          "label": "近傍・開集合・閉集合・有界閉集合と最大値の定理"
+        },
+        {
+          "videoId": "calculus_07_1",
+          "sec": 171,
+          "label": "多変数の極限と連続の定義（ε-δ）"
+        },
+        {
+          "videoId": "calculus_07_1",
+          "sec": 241,
+          "label": "例：x²y²/(x²+y²) → 0（ε-δ 証明）"
+        },
+        {
+          "videoId": "calculus_07_1",
+          "sec": 313,
+          "label": "反例1：xy/(x²+y²)（直線ごとに m/(1+m²)）"
+        },
+        {
+          "videoId": "calculus_07_1",
+          "sec": 396,
+          "label": "反例2：x²y/(x⁴+y²)（全直線 0 でも放物線で 1/2）"
+        },
+        {
+          "videoId": "calculus_07_2",
+          "sec": 13,
+          "label": "偏微分と方向微分の定義"
+        },
+        {
+          "videoId": "calculus_07_2",
+          "sec": 78,
+          "label": "反例1の続き：偏微分可能でも不連続・(1,1)方向微分なし"
+        },
+        {
+          "videoId": "calculus_07_2",
+          "sec": 151,
+          "label": "反例2の続き：全方向微分が存在しても不連続"
+        },
+        {
+          "videoId": "calculus_07_2",
+          "sec": 228,
+          "label": "全微分の定義（一次近似）"
+        },
+        {
+          "videoId": "calculus_07_2",
+          "sec": 293,
+          "label": "全微分の具体例：x²+y² の (1, 2) での一次近似"
+        },
+        {
+          "videoId": "calculus_07_3",
+          "sec": 5,
+          "label": "定理：全微分可能 ⇒ 連続・偏微分・方向微分は ∇f·u"
+        },
+        {
+          "videoId": "calculus_07_3",
+          "sec": 69,
+          "label": "勾配 ∇f と方向微分の例（最急上昇の向き）"
+        },
+        {
+          "videoId": "calculus_07_3",
+          "sec": 123,
+          "label": "定理：C¹ 級 ⇒ 全微分可能（平均値の定理で証明）"
+        },
+        {
+          "videoId": "calculus_07_3",
+          "sec": 197,
+          "label": "反例 (x²+y²)sin(1/√(x²+y²)) と包含関係図"
+        },
+        {
+          "videoId": "calculus_07_3",
+          "sec": 256,
+          "label": "接平面の方程式と例 z = x² + y²"
+        },
+        {
+          "videoId": "calculus_07_3",
+          "sec": 305,
+          "label": "ヤコビ行列（列ベクトル規約）と極座標 det J = r"
+        },
+        {
+          "videoId": "calculus_07_3",
+          "sec": 361,
+          "label": "確認問題（3問）"
+        },
+        {
+          "videoId": "calculus_07_3",
+          "sec": 406,
+          "label": "確認問題の解答（問1・問2）"
+        },
+        {
+          "videoId": "calculus_07_3",
+          "sec": 460,
+          "label": "確認問題の解答（問3：√|xy|）"
+        },
+        {
+          "videoId": "calculus_07_3",
+          "sec": 502,
+          "label": "第07回のまとめ"
+        }
+      ],
+      "sources": [
+        "第07回 前編 台本",
+        "第07回 中編 台本",
+        "第07回 後編 台本",
+        "第07回 content.json（板書の元データ）",
+        "第07回 音声と場面（行ごとの時刻）",
+        "シラバス検算（第07回の項）"
+      ]
+    },
+    {
+      "id": "calc_08_chain_rule_taylor",
+      "title": "連鎖律・高次偏微分・多変数テイラー",
+      "subtitle": "大学微分積分 第08回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 3,
+      "estimatedMinutes": 90,
+      "conceptIds": [
+        "chain_rule_taylor"
+      ],
+      "videoIds": [
+        "calculus_08_1",
+        "calculus_08_2",
+        "calculus_08_3"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 110,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/calc_08_chain_rule_taylor/text.md",
+      "base": "texts/calc_08_chain_rule_taylor/",
+      "timeRefs": [
+        {
+          "videoId": "calculus_08_1",
+          "sec": 26,
+          "label": "連鎖律（曲線版）の主張と証明"
+        },
+        {
+          "videoId": "calculus_08_1",
+          "sec": 78,
+          "label": "例：f(x, y) = x²y と単位円 (cos t, sin t)"
+        },
+        {
+          "videoId": "calculus_08_1",
+          "sec": 134,
+          "label": "変数変換の連鎖律（u = x + y, v = x − y）"
+        },
+        {
+          "videoId": "calculus_08_1",
+          "sec": 199,
+          "label": "一般の連鎖律（ヤコビ行列の積 J(G∘F) = J_G·J_F）"
+        },
+        {
+          "videoId": "calculus_08_1",
+          "sec": 247,
+          "label": "反例：xy/(x²+y²) と (t, t)（外側が全微分不可能）"
+        },
+        {
+          "videoId": "calculus_08_1",
+          "sec": 301,
+          "label": "前編のまとめ"
+        },
+        {
+          "videoId": "calculus_08_2",
+          "sec": 12,
+          "label": "高次偏導関数の記号規約と Cᵏ 級"
+        },
+        {
+          "videoId": "calculus_08_2",
+          "sec": 77,
+          "label": "シュワルツの定理の主張と 2 重差分 Δ"
+        },
+        {
+          "videoId": "calculus_08_2",
+          "sec": 124,
+          "label": "シュワルツの定理の証明とヤングの定理"
+        },
+        {
+          "videoId": "calculus_08_2",
+          "sec": 193,
+          "label": "ペアノの反例 xy(x²−y²)/(x²+y²)"
+        },
+        {
+          "videoId": "calculus_08_2",
+          "sec": 279,
+          "label": "中編のまとめ"
+        },
+        {
+          "videoId": "calculus_08_3",
+          "sec": 5,
+          "label": "多変数のテイラーの定理（1変数への帰着と証明）"
+        },
+        {
+          "videoId": "calculus_08_3",
+          "sec": 67,
+          "label": "ヘッセ行列と 2 次形式（対称行列・第09回への接続）"
+        },
+        {
+          "videoId": "calculus_08_3",
+          "sec": 116,
+          "label": "例：eˣ sin y の原点での 2 次展開 y + xy"
+        },
+        {
+          "videoId": "calculus_08_3",
+          "sec": 170,
+          "label": "確認問題（3問）"
+        },
+        {
+          "videoId": "calculus_08_3",
+          "sec": 217,
+          "label": "確認問題の解答（問1：極座標の連鎖律）"
+        },
+        {
+          "videoId": "calculus_08_3",
+          "sec": 252,
+          "label": "確認問題の解答（問2：混合2階偏導関数の一致）"
+        },
+        {
+          "videoId": "calculus_08_3",
+          "sec": 287,
+          "label": "確認問題の解答（問3：2次テイラー展開）"
+        },
+        {
+          "videoId": "calculus_08_3",
+          "sec": 328,
+          "label": "第08回の総まとめ"
+        }
+      ],
+      "sources": [
+        "第08回 前編 台本",
+        "第08回 中編 台本",
+        "第08回 後編 台本",
+        "第08回 content.json（板書の元データ）",
+        "第08回 音声と場面（行ごとの時刻）",
+        "シラバス検算（第08回の項）"
+      ]
+    },
+    {
+      "id": "calc_09_extrema_lagrange",
+      "title": "極値・陰関数定理・ラグランジュ未定乗数法",
+      "subtitle": "大学微分積分 第09回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 3,
+      "estimatedMinutes": 115,
+      "conceptIds": [
+        "extrema_lagrange"
+      ],
+      "videoIds": [
+        "calculus_09a_1",
+        "calculus_09a_2",
+        "calculus_09b_1",
+        "calculus_09b_2"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 116,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/calc_09_extrema_lagrange/text.md",
+      "base": "texts/calc_09_extrema_lagrange/",
+      "timeRefs": [
+        {
+          "videoId": "calculus_09a_1",
+          "sec": 17,
+          "label": "極値と停留点の定義・必要条件 ∇f = 0"
+        },
+        {
+          "videoId": "calculus_09a_1",
+          "sec": 107,
+          "label": "ヘッセ行列による判定定理と証明方針"
+        },
+        {
+          "videoId": "calculus_09a_1",
+          "sec": 213,
+          "label": "2 変数の判別式 D と固有値の関係"
+        },
+        {
+          "videoId": "calculus_09a_1",
+          "sec": 298,
+          "label": "例題：2x + 4y − x² − y²（極大 5）"
+        },
+        {
+          "videoId": "calculus_09a_1",
+          "sec": 386,
+          "label": "例題：x³ − 3xy + y³ の停留点計算"
+        },
+        {
+          "videoId": "calculus_09a_1",
+          "sec": 482,
+          "label": "(1, 1) の極小判定（判別式と固有値）"
+        },
+        {
+          "videoId": "calculus_09a_1",
+          "sec": 568,
+          "label": "(0, 0) の鞍点判定と 2 方向検算"
+        },
+        {
+          "videoId": "calculus_09a_2",
+          "sec": 5,
+          "label": "半定値（D = 0）で判定できない理由"
+        },
+        {
+          "videoId": "calculus_09a_2",
+          "sec": 58,
+          "label": "半定値の 3 例（∇f = 0 と D = 0）"
+        },
+        {
+          "videoId": "calculus_09a_2",
+          "sec": 130,
+          "label": "半定値 3 例の直接符号判定"
+        },
+        {
+          "videoId": "calculus_09a_2",
+          "sec": 216,
+          "label": "有界閉集合上の最大・最小（円板上の x² − y²）"
+        },
+        {
+          "videoId": "calculus_09a_2",
+          "sec": 336,
+          "label": "第09a回 確認問題（問1〜3）"
+        },
+        {
+          "videoId": "calculus_09a_2",
+          "sec": 451,
+          "label": "第09a回 確認問題 問2・問3 の解答"
+        },
+        {
+          "videoId": "calculus_09b_1",
+          "sec": 12,
+          "label": "陰関数定理の主張と図の意味"
+        },
+        {
+          "videoId": "calculus_09b_1",
+          "sec": 93,
+          "label": "連鎖律による dy/dx = −F_x/F_y の導出"
+        },
+        {
+          "videoId": "calculus_09b_1",
+          "sec": 175,
+          "label": "例題：デカルトの葉線の (3/2, 3/2)"
+        },
+        {
+          "videoId": "calculus_09b_1",
+          "sec": 256,
+          "label": "仮定が崩れる点：葉線の原点（自己交差）"
+        },
+        {
+          "videoId": "calculus_09b_1",
+          "sec": 327,
+          "label": "逆関数定理の主張と J(F⁻¹) = (J(F))⁻¹"
+        },
+        {
+          "videoId": "calculus_09b_1",
+          "sec": 411,
+          "label": "極座標変換と局所性の意味"
+        },
+        {
+          "videoId": "calculus_09b_2",
+          "sec": 5,
+          "label": "ラグランジュの未定乗数法と陰関数定理からの導出"
+        },
+        {
+          "videoId": "calculus_09b_2",
+          "sec": 115,
+          "label": "例1：単位円上の x + y（有界閉集合）"
+        },
+        {
+          "videoId": "calculus_09b_2",
+          "sec": 208,
+          "label": "例2：双曲線上の x² + y²（非有界の存在議論）"
+        },
+        {
+          "videoId": "calculus_09b_2",
+          "sec": 321,
+          "label": "反例：尖点 y² − x³ = 0 上の f = x"
+        },
+        {
+          "videoId": "calculus_09b_2",
+          "sec": 411,
+          "label": "第09b回 確認問題（問1〜3）"
+        },
+        {
+          "videoId": "calculus_09b_2",
+          "sec": 510,
+          "label": "第09b回 確認問題 問2・問3 の解答"
+        },
+        {
+          "videoId": "calculus_09b_2",
+          "sec": 660,
+          "label": "第09回のまとめと第10回予告"
+        }
+      ],
+      "sources": [
+        "第09a回 前編 台本",
+        "第09a回 後編 台本",
+        "第09b回 前編 台本",
+        "第09b回 後編 台本",
+        "第09回 content.json（板書の元データ）",
+        "第09回 音声と場面（行ごとの時刻）",
+        "シラバス検算（第09回の項）"
+      ]
+    },
+    {
+      "id": "calc_10_multiple_integral",
+      "title": "重積分と累次積分（フビニ）",
+      "subtitle": "大学微分積分 第10回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 3,
+      "estimatedMinutes": 95,
+      "conceptIds": [
+        "multiple_integral"
+      ],
+      "videoIds": [
+        "calculus_10_1",
+        "calculus_10_2",
+        "calculus_10_3"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 101,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/calc_10_multiple_integral/text.md",
+      "base": "texts/calc_10_multiple_integral/",
+      "timeRefs": [
+        {
+          "videoId": "calculus_10_1",
+          "sec": 33,
+          "label": "長方形の分割と上限和・下限和"
+        },
+        {
+          "videoId": "calculus_10_1",
+          "sec": 85,
+          "label": "2重積分の定義とダルブーの可積分条件"
+        },
+        {
+          "videoId": "calculus_10_1",
+          "sec": 140,
+          "label": "具体例 f=x+y の m=2 ダルブー和"
+        },
+        {
+          "videoId": "calculus_10_1",
+          "sec": 217,
+          "label": "m×m 等分 Uₘ−Lₘ=2/m と連続関数の可積分性"
+        },
+        {
+          "videoId": "calculus_10_1",
+          "sec": 330,
+          "label": "面積確定な集合（ジョルダン測度 0）と延長定義"
+        },
+        {
+          "videoId": "calculus_10_1",
+          "sec": 409,
+          "label": "連続関数のグラフは面積 0・2次元ディリクレ"
+        },
+        {
+          "videoId": "calculus_10_2",
+          "sec": 10,
+          "label": "フビニの定理（長方形版）とダルブー和の挟み撃ち"
+        },
+        {
+          "videoId": "calculus_10_2",
+          "sec": 83,
+          "label": "例1：∫₀¹∫₀² xy² dy dx = 4/3 の両順序と変数分離"
+        },
+        {
+          "videoId": "calculus_10_2",
+          "sec": 151,
+          "label": "縦線型・横線型領域と三角形 0≦y≦x≦1 の ∫∫xy=1/8"
+        },
+        {
+          "videoId": "calculus_10_2",
+          "sec": 256,
+          "label": "順序交換の名例 ∫₀¹∫ᵧ¹ e^(x²) dx dy = (e−1)/2"
+        },
+        {
+          "videoId": "calculus_10_2",
+          "sec": 361,
+          "label": "3重積分の基本と体積の公式"
+        },
+        {
+          "videoId": "calculus_10_2",
+          "sec": 406,
+          "label": "3重積分の例：放物面の下の体積 2/3"
+        },
+        {
+          "videoId": "calculus_10_3",
+          "sec": 5,
+          "label": "広義2重積分の定義と近似列の独立性"
+        },
+        {
+          "videoId": "calculus_10_3",
+          "sec": 74,
+          "label": "例：∫∫ 1/√(xy) = 4 を2通りの近似列で計算"
+        },
+        {
+          "videoId": "calculus_10_3",
+          "sec": 140,
+          "label": "フビニの反例 (x²−y²)/(x²+y²)²（π/4 ≠ −π/4）"
+        },
+        {
+          "videoId": "calculus_10_3",
+          "sec": 212,
+          "label": "∫∫|f|=∞ の初等的証明とトネリ・フビニの定理"
+        },
+        {
+          "videoId": "calculus_10_3",
+          "sec": 298,
+          "label": "確認問題（3問）"
+        },
+        {
+          "videoId": "calculus_10_3",
+          "sec": 345,
+          "label": "確認問題の解答（問1：sin(y²) の順序交換）"
+        },
+        {
+          "videoId": "calculus_10_3",
+          "sec": 404,
+          "label": "確認問題の解答（問2：領域 x²≦y≦x の両順序）"
+        },
+        {
+          "videoId": "calculus_10_3",
+          "sec": 486,
+          "label": "確認問題の解答（問3：単位四面体の ∫∫∫ x dV）"
+        },
+        {
+          "videoId": "calculus_10_3",
+          "sec": 560,
+          "label": "第10回の総まとめ"
+        }
+      ],
+      "sources": [
+        "第10回 前編 台本",
+        "第10回 中編 台本",
+        "第10回 後編 台本",
+        "第10回 content.json（板書の元データ）",
+        "第10回 音声と場面（行ごとの時刻）",
+        "シラバス検算（第10回の項）"
+      ]
+    },
+    {
+      "id": "calc_11_change_of_variables",
+      "title": "変数変換とヤコビアン",
+      "subtitle": "大学微分積分 第11回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 3,
+      "estimatedMinutes": 120,
+      "conceptIds": [
+        "change_of_variables",
+        "gaussian_integral",
+        "gamma_beta"
+      ],
+      "videoIds": [
+        "calculus_11a_1",
+        "calculus_11a_2",
+        "calculus_11b_1",
+        "calculus_11b_2"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 154,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/calc_11_change_of_variables/text.md",
+      "base": "texts/calc_11_change_of_variables/",
+      "timeRefs": [
+        {
+          "videoId": "calculus_11a_1",
+          "sec": 5,
+          "label": "1 次変換の面積拡大率 |det A|"
+        },
+        {
+          "videoId": "calculus_11a_1",
+          "sec": 156,
+          "label": "曲がった変換の 1 次近似とヤコビ行列"
+        },
+        {
+          "videoId": "calculus_11a_1",
+          "sec": 268,
+          "label": "2 重積分の変数変換公式（主張と仮定）"
+        },
+        {
+          "videoId": "calculus_11a_1",
+          "sec": 381,
+          "label": "注意①：絶対値 |det J| の必要性（鏡映）"
+        },
+        {
+          "videoId": "calculus_11a_1",
+          "sec": 485,
+          "label": "注意②：面積 0 の集合は除いてよい"
+        },
+        {
+          "videoId": "calculus_11a_1",
+          "sec": 587,
+          "label": "例題：楕円の面積 πab"
+        },
+        {
+          "videoId": "calculus_11a_2",
+          "sec": 14,
+          "label": "極座標変換 det J = r と基本計算"
+        },
+        {
+          "videoId": "calculus_11a_2",
+          "sec": 119,
+          "label": "フビニの反例を極座標で見る（第10回の回収）"
+        },
+        {
+          "videoId": "calculus_11a_2",
+          "sec": 209,
+          "label": "ガウス積分の証明①：円板 Dₐ 上の積分"
+        },
+        {
+          "videoId": "calculus_11a_2",
+          "sec": 330,
+          "label": "ガウス積分の証明②：正方形列と円板列の挟み込み"
+        },
+        {
+          "videoId": "calculus_11a_2",
+          "sec": 472,
+          "label": "Γ(1/2) = √π の導出（第05回の回収）"
+        },
+        {
+          "videoId": "calculus_11a_2",
+          "sec": 552,
+          "label": "第11a回 確認問題（問1〜3）"
+        },
+        {
+          "videoId": "calculus_11a_2",
+          "sec": 696,
+          "label": "第11a回 確認問題 問3 の解答"
+        },
+        {
+          "videoId": "calculus_11b_1",
+          "sec": 16,
+          "label": "3 重積分の変数変換と円柱座標 (ρ, φ, z)"
+        },
+        {
+          "videoId": "calculus_11b_1",
+          "sec": 156,
+          "label": "円柱座標の計算例：体積 2π/3"
+        },
+        {
+          "videoId": "calculus_11b_1",
+          "sec": 241,
+          "label": "物理規約の球座標 (r, θ, φ) の定義"
+        },
+        {
+          "videoId": "calculus_11b_1",
+          "sec": 358,
+          "label": "球座標ヤコビアン det J = r² sinθ の 3×3 導出"
+        },
+        {
+          "videoId": "calculus_11b_1",
+          "sec": 489,
+          "label": "球座標の例①：半径 a の球の体積 4πa³/3"
+        },
+        {
+          "videoId": "calculus_11b_1",
+          "sec": 560,
+          "label": "球座標の例②：密度 r の球の質量 πa⁴"
+        },
+        {
+          "videoId": "calculus_11b_2",
+          "sec": 11,
+          "label": "B(p,q)=Γ(p)Γ(q)/Γ(p+q) の準備（第05回の回収）"
+        },
+        {
+          "videoId": "calculus_11b_2",
+          "sec": 92,
+          "label": "B(p,q)=Γ(p)Γ(q)/Γ(p+q) の証明と B(2,3) 検算"
+        },
+        {
+          "videoId": "calculus_11b_2",
+          "sec": 210,
+          "label": "展望：n 次元球の体積公式と漸化式 Vₙ=(2π/n)Vₙ₋₂"
+        },
+        {
+          "videoId": "calculus_11b_2",
+          "sec": 327,
+          "label": "V₁〜V₆ の計算（n = 5 で最大、n → ∞ で 0）"
+        },
+        {
+          "videoId": "calculus_11b_2",
+          "sec": 445,
+          "label": "第11b回 確認問題（問1〜3）"
+        },
+        {
+          "videoId": "calculus_11b_2",
+          "sec": 581,
+          "label": "第11b回 確認問題 問2・問3 の解答"
+        },
+        {
+          "videoId": "calculus_11b_2",
+          "sec": 694,
+          "label": "第11回のまとめと第12回予告"
+        }
+      ],
+      "sources": [
+        "第11a回 前編 台本",
+        "第11a回 後編 台本",
+        "第11b回 前編 台本",
+        "第11b回 後編 台本",
+        "第11回 content.json（板書の元データ）",
+        "第11回 音声と場面（行ごとの時刻）",
+        "シラバス検算（第11回の項）"
+      ]
+    },
+    {
+      "id": "calc_12_parametric_ode",
+      "title": "総合：パラメータ付き積分・常微分方程式の入口・シリーズの地図",
+      "subtitle": "大学微分積分 第12回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 4,
+      "estimatedMinutes": 110,
+      "conceptIds": [
+        "parametric_integral",
+        "ode_intro",
+        "calculus_map"
+      ],
+      "videoIds": [
+        "calculus_12a_1",
+        "calculus_12a_2",
+        "calculus_12b_1",
+        "calculus_12b_2",
+        "calculus_12b_3"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 132,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/calc_12_parametric_ode/text.md",
+      "base": "texts/calc_12_parametric_ode/",
+      "timeRefs": [
+        {
+          "videoId": "calculus_12a_1",
+          "sec": 51,
+          "label": "パラメータ付き積分の連続性（一様連続による証明）"
+        },
+        {
+          "videoId": "calculus_12a_1",
+          "sec": 121,
+          "label": "積分記号下の微分の主張と証明"
+        },
+        {
+          "videoId": "calculus_12a_1",
+          "sec": 213,
+          "label": "具体例 F(t)=∫₀¹ sin(tx)/x dx を2通りで微分"
+        },
+        {
+          "videoId": "calculus_12a_1",
+          "sec": 305,
+          "label": "仮定 ∂f/∂t 連続を外した反例 f=(x³/t)e^(−x²/t)"
+        },
+        {
+          "videoId": "calculus_12a_1",
+          "sec": 411,
+          "label": "端点も動くライプニッツ則の公式と導出"
+        },
+        {
+          "videoId": "calculus_12a_1",
+          "sec": 492,
+          "label": "具体例 G(t)=∫₀ᵗ sin(tx) dx を2通りで微分"
+        },
+        {
+          "videoId": "calculus_12a_2",
+          "sec": 20,
+          "label": "広義積分の優関数条件とディリクレ積分 I′(t)=−1/(1+t²)"
+        },
+        {
+          "videoId": "calculus_12a_2",
+          "sec": 141,
+          "label": "定数決定と尾の評価 2/R によるディリクレ積分 π/2 の完結"
+        },
+        {
+          "videoId": "calculus_12a_2",
+          "sec": 272,
+          "label": "応用例 J(a)=log(a+1)（a=1 で log 2）"
+        },
+        {
+          "videoId": "calculus_12a_2",
+          "sec": 348,
+          "label": "第12a回の確認問題（3問）"
+        },
+        {
+          "videoId": "calculus_12a_2",
+          "sec": 399,
+          "label": "第12a回 確認問題 解答①・②"
+        },
+        {
+          "videoId": "calculus_12a_2",
+          "sec": 479,
+          "label": "第12a回 確認問題 解答③"
+        },
+        {
+          "videoId": "calculus_12b_1",
+          "sec": 22,
+          "label": "常微分方程式・初期値問題・リプシッツ条件"
+        },
+        {
+          "videoId": "calculus_12b_1",
+          "sec": 117,
+          "label": "一意性の反例 y′=y^(2/3), y(0)=0"
+        },
+        {
+          "videoId": "calculus_12b_1",
+          "sec": 233,
+          "label": "変数分離形 y′=g(x)h(y) の解法と定数解"
+        },
+        {
+          "videoId": "calculus_12b_1",
+          "sec": 300,
+          "label": "具体例 y′=xy, y(0)=1 → e^(x²/2) と方向場"
+        },
+        {
+          "videoId": "calculus_12b_2",
+          "sec": 12,
+          "label": "1階線形常微分方程式と積分因子 μ(x)=e^(∫P)"
+        },
+        {
+          "videoId": "calculus_12b_2",
+          "sec": 110,
+          "label": "具体例 y′+y=x, y(0)=0 → x−1+e^(−x)"
+        },
+        {
+          "videoId": "calculus_12b_2",
+          "sec": 216,
+          "label": "総合例 J(t)=(√π/2)e^(−t²)（パラメータ微分×ODE×ガウス積分）"
+        },
+        {
+          "videoId": "calculus_12b_2",
+          "sec": 396,
+          "label": "発展検算 J″(0) から ∫x²e^(−x²)dx = √π/4"
+        },
+        {
+          "videoId": "calculus_12b_3",
+          "sec": 10,
+          "label": "大学微分積分 全12回の地図と約束の回収"
+        },
+        {
+          "videoId": "calculus_12b_3",
+          "sec": 134,
+          "label": "大学発展5シリーズへの地図"
+        },
+        {
+          "videoId": "calculus_12b_3",
+          "sec": 218,
+          "label": "総合確認問題（第12b回・3問）"
+        },
+        {
+          "videoId": "calculus_12b_3",
+          "sec": 276,
+          "label": "総合確認問題 解答①（y=1/(1−x), x<1）"
+        },
+        {
+          "videoId": "calculus_12b_3",
+          "sec": 342,
+          "label": "総合確認問題 解答②（e^(−x)+Ce^(−2x)）"
+        },
+        {
+          "videoId": "calculus_12b_3",
+          "sec": 400,
+          "label": "総合確認問題 解答③（π/2）"
+        },
+        {
+          "videoId": "calculus_12b_3",
+          "sec": 487,
+          "label": "シリーズ完結・総まとめ"
+        }
+      ],
+      "sources": [
+        "第12a回 前編 台本",
+        "第12a回 後編 台本",
+        "第12b回 前編 台本",
+        "第12b回 中編 台本",
+        "第12b回 後編 台本",
+        "第12a・12b回 音声と場面（行ごとの時刻）",
+        "シラバス検算（第12回の項）"
+      ]
+    }
+  ]
+}

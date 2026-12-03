@@ -1,0 +1,177 @@
+/* 学習テキスト（教材ページ・右パネルのタブ・時刻ジャンプ用プレーヤー）。style.css の色トークンを使う */
+:root {
+  --sb-def: #3563c9;
+  --sb-thm: #8a5cc7;
+  --sb-ex: #2a9d8f;
+  --sb-note: #6b7487;
+  --sb-warn: #c77d1a;
+  --sb-exercise: #d4567a;
+  --reading: 760px;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --sb-def: #8fb0ff; --sb-thm: #c5a3f2; --sb-ex: #6fd1c4; --sb-note: #a3abbe; --sb-warn: #f0b860; --sb-exercise: #ec8aa7; }
+}
+
+/* ---- 教材ページ ---- */
+body[data-view="reader"] .layout { display: none; }
+.reader { flex: 1; min-height: 0; overflow: auto; background: var(--bg); }
+.reader[hidden] { display: none; }
+.reader-inner { max-width: calc(var(--reading) + 280px); margin: 0 auto; padding: 16px 24px 96px; }
+.reader-head { margin-bottom: 8px; }
+.crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: 14px; }
+.btn-quiet { border-color: transparent; background: none; padding-left: 0; color: var(--link); }
+.crumb-node { color: var(--text-2); }
+.reader-sub { margin-top: 10px; color: var(--text-2); font-size: 14px; }
+.reader-title { margin: 2px 0 6px; font-size: 26px; line-height: 1.35; }
+.st-badges { display: flex; flex-wrap: wrap; gap: 6px; }
+.badge { display: inline-block; font-size: 12px; line-height: 1.5; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--border); color: var(--text-2); background: var(--surface); white-space: nowrap; }
+.badge.draft { background: #fff1c9; border-color: #e8cf7a; color: #6b5200; margin-left: 6px; }
+.badge.ok { background: #dff3e6; border-color: #9fd3b2; color: #1d6b3a; }
+.badge.warn { background: #fde3e3; border-color: #efb1b1; color: #8a2020; }
+@media (prefers-color-scheme: dark) {
+  .badge.draft { background: #3a3218; border-color: #5c4e22; color: #f3e2a4; }
+  .badge.ok { background: #1c3324; border-color: #2f5a3d; color: #9fe0b5; }
+  .badge.warn { background: #3a1e1e; border-color: #5f3030; color: #f2b0b0; }
+}
+.draft-banner {
+  display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline;
+  margin: 12px 0; padding: 10px 14px; border-radius: var(--radius);
+  background: #fff6db; color: #5c4800; border: 1px solid #f0dc9a; font-size: 14px;
+}
+@media (prefers-color-scheme: dark) { .draft-banner { background: #3a3218; color: #f3e2a4; border-color: #5c4e22; } }
+
+.study-tabs {
+  display: flex; gap: 4px; margin: 12px 0 16px; border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; z-index: 5; background: var(--bg); padding-top: 4px;
+}
+.study-tab {
+  border: 0; background: none; padding: 8px 16px; cursor: pointer; font-size: 15px; color: var(--text-2);
+  border-bottom: 3px solid transparent; margin-bottom: -1px;
+}
+.study-tab[aria-selected="true"] { color: var(--text); font-weight: 700; border-bottom-color: var(--accent); }
+.study-tab:hover { color: var(--text); }
+
+.reader-grid { display: grid; grid-template-columns: 220px minmax(0, var(--reading)); gap: 32px; align-items: start; }
+.reader-toc { position: sticky; top: 64px; font-size: 14px; }
+.toc-box > summary { cursor: pointer; font-weight: 700; color: var(--text-2); }
+.toc ol { list-style: none; padding: 0; margin: 6px 0 0; }
+.toc li { margin: 2px 0; }
+.toc a { color: var(--text); text-decoration: none; display: block; padding: 3px 8px; border-radius: 6px; }
+.toc a:hover { background: var(--surface-2); }
+
+/* ---- 本文 ---- */
+.st-body { font-size: 16px; line-height: 1.9; min-width: 0; }
+.st-body > :first-child { margin-top: 0; }
+.st-body p { margin: 0.7em 0; }
+.st-body ul, .st-body ol { padding-left: 1.5em; margin: 0.6em 0; }
+.st-body li { margin: 0.25em 0; }
+.st-h { scroll-margin-top: 64px; line-height: 1.4; }
+.st-h2 { font-size: 22px; margin: 2.2em 0 0.6em; padding-bottom: 6px; border-bottom: 2px solid var(--accent-soft); }
+.st-h3 { font-size: 18px; margin: 1.8em 0 0.4em; }
+.st-h4 { font-size: 16px; margin: 1.4em 0 0.3em; }
+.st-body blockquote { margin: 1em 0; padding: 8px 14px; border-left: 4px solid var(--border); background: var(--surface-2); border-radius: 0 8px 8px 0; color: var(--text-2); font-size: 15px; }
+.st-body code { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 0.92em; background: var(--surface-2); padding: 0 4px; border-radius: 4px; }
+.math-display { overflow-x: auto; overflow-y: hidden; padding: 4px 0; margin: 0.6em 0; }
+.math-display .katex-display { margin: 0.4em 0; }
+.st-body .katex { font-size: 1.08em; }
+.lead, .st-lead { color: var(--text-2); }
+
+.node-link { text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 3px; }
+.time-link {
+  display: inline-flex; align-items: center; gap: 2px; white-space: nowrap; font-size: 0.88em;
+  padding: 0 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 600;
+}
+.time-link:hover { filter: brightness(0.95); text-decoration: underline; }
+.broken-link { color: var(--text-2); }
+
+/* 教材ブロック（定義・定理・証明・例・注意・演習…） */
+.sb { --c: var(--sb-note); margin: 1.2em 0; padding: 10px 16px 6px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--c); }
+.sb-definition { --c: var(--sb-def); }
+.sb-theorem { --c: var(--sb-thm); }
+.sb-example { --c: var(--sb-ex); }
+.sb-warning { --c: var(--sb-warn); }
+.sb-exercise { --c: var(--sb-exercise); }
+.sb-proof { --c: var(--border); background: transparent; }
+.sb-interactive, .sb-experiment { --c: var(--sb-ex); }
+.sb-head { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; margin-bottom: 2px; }
+.sb-label { font-size: 13px; font-weight: 700; color: var(--c); letter-spacing: 0.05em; }
+.sb-proof .sb-label { color: var(--text-2); }
+.sb-title { font-weight: 700; }
+.sb > p:last-child { margin-bottom: 0.4em; }
+.solution { margin: 8px 0 6px; border-top: 1px dashed var(--border); padding-top: 6px; }
+.solution > summary { cursor: pointer; color: var(--link); font-weight: 600; font-size: 15px; padding: 4px 0; }
+.solution[open] > summary { color: var(--text-2); }
+.solution-body { padding: 2px 0 4px; }
+
+.st-figure { margin: 1.4em 0; }
+.st-figure img { display: block; width: 100%; height: auto; border-radius: var(--radius); background: #fff; border: 1px solid var(--border); }
+.st-figure figcaption { font-size: 14px; color: var(--text-2); line-height: 1.7; }
+.st-figure figcaption p { margin: 0.4em 0; }
+
+.code-block { margin: 1em 0; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--surface); }
+.code-block figcaption { font-size: 12px; color: var(--text-2); padding: 4px 12px; background: var(--surface-2); border-bottom: 1px solid var(--border); }
+.code-block pre { margin: 0; padding: 10px 12px; overflow-x: auto; font-size: 13px; line-height: 1.6; }
+.code-block pre code { background: none; padding: 0; }
+.code-block.lean figcaption { color: var(--sb-thm); }
+.table-wrap { overflow-x: auto; }
+.st-table { border-collapse: collapse; font-size: 15px; }
+.st-table th, .st-table td { border: 1px solid var(--border); padding: 4px 10px; }
+
+/* 対話型実験 */
+.taylor-widget { margin: 8px 0; }
+.tw-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: 14px; margin-bottom: 8px; }
+.tw-controls input[type="range"] { flex: 1 1 160px; min-width: 120px; accent-color: var(--accent); }
+.tw-controls output { font-variant-numeric: tabular-nums; min-width: 2ch; font-weight: 700; }
+.tw-canvas { display: block; max-width: 100%; border: 1px solid var(--border); border-radius: 8px; }
+.tw-readout { font-size: 13px; color: var(--text-2); margin: 6px 0 0; }
+
+/* 動画タブ */
+.video-group { margin-bottom: 28px; }
+.video-group h3 { margin: 0 0 4px; font-size: 18px; }
+.vg-row { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.vg-row > .player { margin-top: 4px; }
+@media (max-width: 899px) { .vg-row { display: block; } }
+.chapter-list { list-style: none; padding: 0; margin: 4px 0 0; }
+.chapter { width: 100%; text-align: left; display: flex; gap: 10px; border: 0; background: none; padding: 6px 8px; border-radius: 8px; cursor: pointer; font-size: 15px; }
+.chapter:hover { background: var(--surface-2); }
+.chapter-time { font-variant-numeric: tabular-nums; color: var(--accent); font-weight: 700; min-width: 3.2em; }
+.st-videos .s { font-size: 13px; color: var(--text-2); margin: 4px 0 0; }
+
+/* ---- 右パネルのタブ ---- */
+.panel-tabs { position: sticky; top: -16px; margin: -4px 0 12px; background: var(--surface); }
+.panel-tabs .study-tab { padding: 6px 10px; font-size: 14px; }
+.panel-text-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; font-size: 14px; }
+.pane-right .st-body { font-size: 15px; line-height: 1.8; }
+.pane-right .sb { padding: 8px 12px 4px; }
+.pane-right .st-h { font-size: 16px; margin-top: 1.6em; border-bottom: 0; }
+.text-card .item { text-decoration: none; color: inherit; background: var(--accent-soft); }
+.text-card .item:hover { filter: brightness(0.98); }
+
+/* ---- 時刻ジャンプ用の小さなプレーヤー ---- */
+.dock {
+  position: fixed; right: 16px; bottom: 16px; z-index: 50; width: min(380px, calc(100vw - 32px));
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: 0 8px 28px rgba(20, 30, 60, 0.25); padding: 8px 10px 4px;
+}
+.dock[hidden] { display: none; }
+.dock-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; }
+.dock .player { margin: 6px 0 0; }
+body.has-dock .reader-inner { padding-bottom: 320px; }
+
+/* ---- スマホ ---- */
+@media (max-width: 1099px) {
+  .reader-grid { display: block; }
+  .reader-toc { position: static; margin-bottom: 12px; }
+  .toc-box { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 6px 12px; }
+}
+@media (max-width: 899px) {
+  .reader-inner { padding: 8px 16px 96px; }
+  .reader-title { font-size: 22px; }
+  .study-tabs { overflow-x: auto; }
+  .study-tab { padding: 8px 12px; flex: 1 0 auto; }
+  .st-body { font-size: 16px; line-height: 1.85; }
+  .st-h2 { font-size: 20px; }
+  .sb { padding: 8px 12px 4px; margin-left: 0; margin-right: 0; }
+  .dock { left: 8px; right: 8px; bottom: 8px; width: auto; }
+  .panel-tabs { top: -12px; }
+}

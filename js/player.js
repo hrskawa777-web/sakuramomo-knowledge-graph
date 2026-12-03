@@ -6,13 +6,18 @@ const YTID = /^[A-Za-z0-9_-]{11}$/;
 const EMBED_ORIGIN = "https://www.youtube-nocookie.com";
 const EMBED_ERRORS = new Set([100, 101, 150, 153]);
 
-export function watchUrl(youtubeId) {
-  return YTID.test(youtubeId) ? `https://www.youtube.com/watch?v=${youtubeId}` : "https://www.youtube.com/";
+export function watchUrl(youtubeId, start = 0) {
+  if (!YTID.test(youtubeId)) return "https://www.youtube.com/";
+  const t = Math.floor(Number(start) || 0);
+  return `https://www.youtube.com/watch?v=${youtubeId}${t > 0 ? `&t=${t}s` : ""}`;
 }
 
-export function embedUrl(youtubeId, origin) {
+/** start = 再生開始の秒（学習テキストの「○:○○ から見る」） */
+export function embedUrl(youtubeId, origin, start = 0) {
   if (!YTID.test(youtubeId)) return null;
   const p = new URLSearchParams({ enablejsapi: "1", rel: "0", playsinline: "1", autoplay: "1" });
+  const t = Math.floor(Number(start) || 0);
+  if (t > 0) p.set("start", String(t));
   if (origin && /^https?:\/\//.test(origin)) p.set("origin", origin);
   return `${EMBED_ORIGIN}/embed/${youtubeId}?${p}`;
 }
@@ -39,7 +44,7 @@ function fallback(box, video, reason) {
 let activeListener = null;
 
 /** container に動画プレーヤー（最初はサムネイル）を描く */
-export function renderPlayer(container, video, { autoplay = false } = {}) {
+export function renderPlayer(container, video, { autoplay = false, start: startSec = 0 } = {}) {
   if (activeListener) {
     window.removeEventListener("message", activeListener);
     activeListener = null;
@@ -62,14 +67,14 @@ export function renderPlayer(container, video, { autoplay = false } = {}) {
   const meta = el("div", "player-meta");
   meta.append(el("div", "player-title", video.title));
   const a = el("a", "player-link", "YouTube で開く ↗");
-  a.href = watchUrl(video.youtubeId);
+  a.href = watchUrl(video.youtubeId, startSec);
   a.target = "_blank";
   a.rel = "noopener noreferrer";
   meta.append(a);
   container.append(box, meta);
 
   const start = () => {
-    const src = embedUrl(video.youtubeId, location.origin);
+    const src = embedUrl(video.youtubeId, location.origin, startSec);
     if (!src) return fallback(box, video, "この動画は再生できません。");
     const iframe = el("iframe", "player-iframe");
     iframe.src = src;
