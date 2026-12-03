@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-03",
+  "series": [
+    {
+      "id": "hs_math1",
+      "title": "数学Ⅰ（全14回）",
+      "shortTitle": "数学Ⅰ",
+      "description": "式の展開と因数分解、実数と不等式、集合と命題、2次関数、三角比と図形の計量、データの分析。",
+      "channelId": "UCI3v8npXFuqNoDWyGMaK9qQ",
+      "level": 1,
+      "playlistId": null,
+      "status": "published"
+    },
+    {
+      "id": "math_a",
+      "title": "数学A（全22回）",
+      "shortTitle": "数学A",
+      "description": "場合の数と確率、図形の性質、数学と人間の活動（整数の性質・n進法・座標とパズル）。",
+      "channelId": "UCI3v8npXFuqNoDWyGMaK9qQ",
+      "level": 1,
+      "playlistId": null,
+      "status": "published"
+    },
+    {
+      "id": "hs_math2",
+      "title": "数学Ⅱ（全23回）",
+      "shortTitle": "数学Ⅱ",
+      "description": "いろいろな式、図形と方程式、三角関数、指数関数・対数関数、微分・積分の考え。",
+      "channelId": "UCI3v8npXFuqNoDWyGMaK9qQ",
+      "level": 1,
+      "playlistId": null,
+      "status": "published"
+    },
+    {
+      "id": "math_b",
+      "title": "数学B（全17回）",
+      "shortTitle": "数学B",
+      "description": "数列（等差・等比・Σ・漸化式・数学的帰納法）と統計的な推測（確率分布・正規分布・推定・検定）、数学と社会生活。",
+      "channelId": "UCI3v8npXFuqNoDWyGMaK9qQ",
+      "level": 1,
+      "playlistId": null,
+      "status": "published"
+    },
+    {
+      "id": "hs_math3",
+      "title": "数学Ⅲ（全22回）",
+      "shortTitle": "数学Ⅲ",
+      "description": "極限（数列・無限級数・関数の極限と連続性）、微分法とその応用、積分法とその応用。",
+      "channelId": "UCI3v8npXFuqNoDWyGMaK9qQ",
+      "level": 1,
+      "playlistId": null,
+      "status": "published"
+    },
+    {
+      "id": "math_c",
+      "title": "数学C（全22回）",
+      "shortTitle": "数学C",
+      "description": "平面・空間のベクトル、複素数平面、2次曲線・媒介変数表示・極座標、数学的な表現の工夫。",
+      "channelId": "UCI3v8npXFuqNoDWyGMaK9qQ",
+      "level": 1,
+      "playlistId": null,
+      "status": "published"
+    },
+    {
+      "id": "calculus",
+      "title": "大学微分積分（全12回）",
+      "description": "実数の連続性と ε-δ から始め、テイラー展開・リーマン積分・一様収束・多変数の微分積分・変数変換までを証明つきで学ぶ全12回・49本。",
+      "channelId": "UCI3v8npXFuqNoDWyGMaK9qQ",
+      "level": 3,
+      "playlistId": "PLB2rQKPiubYc",
+      "status": "published",
+      "shortTitle": "微分積分"
+    },
+    {
+      "id": "linear_algebra",
+      "title": "線型代数（全12回）",
+      "shortTitle": "線型代数",
+      "description": "ベクトルと連立一次方程式から、線形写像・ベクトル空間・次元定理・行列式・固有値・内積空間・スペクトル定理までを証明つきで学ぶ。",
+      "channelId": "UCI3v8npXFuqNoDWyGMaK9qQ",
+      "level": 2,
+      "playlistId": null,
+      "status": "published"
+    },
+    {
+      "id": "vector_analysis",
+      "title": "ベクトル解析（全12回）",
+      "shortTitle": "ベクトル解析",
+      "description": "内積・外積、勾配・発散・回転、線積分と保存場、グリーン・ガウス・ストークスの積分定理、曲線座標とマクスウェル方程式。",
+      "channelId": "UCI3v8npXFuqNoDWyGMaK9qQ",
+      "level": 3,
+      "playlistId": null,
+      "status": "published"
+    },
+    {
+      "id": "fourier",
+      "title": "フーリエ解析（全12回）",
+      "shortTitle": "フーリエ解析",
+      "description": "直交性とフーリエ級数、収束とギブス現象、フーリエ変換・畳み込み、DFT と FFT、標本化定理、熱方程式。",
+      "channelId": "UCI3v8npXFuqNoDWyGMaK9qQ",
+      "level": 3,
+      "playlistId": null,
+      "status": "published"
+    },
+    {
+      "id": "complex",
+      "title": "複素関数（全12回）",
+      "shortTitle": "複素関数",
+      "description": "複素微分とコーシー＝リーマン方程式、コーシーの積分定理・積分公式、テイラー展開とローラン展開、留数定理、偏角の原理と等角写像。",
+      "channelId": "UCI3v8npXFuqNoDWyGMaK9qQ",
+      "level": 3,
+      "playlistId": null,
+      "status": "published"
+    },
+    {
+      "id": "galois",
+      "title": "ガロア理論（全12回）",
+      "shortTitle": "ガロア理論",
+      "description": "群・環・体の基礎から、拡大体・分解体・ガロア群・ガロア理論の基本定理を経て、5次方程式が根号で解けないことの証明まで。",
+      "channelId": "UCI3v8npXFuqNoDWyGMaK9qQ",
+      "level": 4,
+      "playlistId": null,
+      "status": "published"
+    },
+    {
+      "id": "mysterious_math",
+      "title": "不思議な数学：素数とリーマンゼータ（全12回）",
+      "shortTitle": "不思議な数学",
+      "description": "素数の数え上げから、オイラー積・バーゼル問題・解析接続・ゼータの零点・明示公式を通って、リーマン予想の意味まで。",
+      "channelId": "UCI3v8npXFuqNoDWyGMaK9qQ",
+      "level": 2,
+      "playlistId": null,
+      "status": "published"
+    },
+    {
+      "id": "relativity",
+      "title": "相対性理論（物理）",
+      "shortTitle": "相対性理論",
+      "description": "光速一定と相対性原理、同時性の相対性、長さの収縮（物理シリーズ R・全12回のうち公開中の回）。",
+      "channelId": "UCI3v8npXFuqNoDWyGMaK9qQ",
+      "level": 2,
+      "playlistId": null,
+      "status": "partial"
+    },
+    {
+      "id": "quantum",
+      "title": "量子力学（物理）",
+      "shortTitle": "量子力学",
+      "description": "二重スリットと粒・波の二重性、波動関数と確率、観測とデコヒーレンス、原子のエネルギー準位（物理シリーズ Q・全12回のうち公開中の回）。",
+      "channelId": "UCI3v8npXFuqNoDWyGMaK9qQ",
+      "level": 2,
+      "playlistId": null,
+      "status": "partial"
+    }
+  ]
+}

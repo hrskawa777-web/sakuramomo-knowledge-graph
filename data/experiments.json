@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-03",
+  "experiments": [
+    {
+      "id": "neural_network_lab",
+      "title": "ニューラルネットワーク実験室",
+      "description": "ニューロンの数を変えて分類問題を学習させる体験教材。学習の逆伝播は連鎖律そのもの。（公開サイトへの掲載はオーナー承認後）",
+      "conceptIds": [
+        "chain_rule_taylor"
+      ],
+      "path": null,
+      "status": "planned"
+    }
+  ]
+}

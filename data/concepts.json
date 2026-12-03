@@ -1,0 +1,3394 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-03",
+  "concepts": [
+    {
+      "id": "hs_calculus",
+      "title": "数列・関数の極限と連続性（数学Ⅲ）",
+      "description": "無限数列の極限とはさみうち、無限級数と無限等比級数、関数の極限と $\\lim\\sin x/x=1$、連続性と中間値の定理。大学の微分積分は、これらを「なぜ正しいか」から作り直すところから始まる。",
+      "category": "hs_math",
+      "field": "hs_analysis",
+      "level": 1,
+      "tags": [
+        "数学Ⅲ",
+        "数列の極限",
+        "無限級数",
+        "関数の極限",
+        "連続",
+        "中間値の定理"
+      ],
+      "videoIds": [
+        "hs_math3_03_1",
+        "hs_math3_04_1",
+        "hs_math3_05_1",
+        "hs_math3_05_2",
+        "hs_math3_06_1",
+        "hs_math3_06_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "High-school calculus"
+    },
+    {
+      "id": "real_number_completeness",
+      "title": "実数の連続性と上限・下限",
+      "description": "上に有界な空でない集合は上限 $\\sup$ をもつ（実数の連続性の公理）。$\\mathbb{Q}$ では $\\{q \\mid q^2<2\\}$ に上限がない。単調有界数列の収束や $e=\\lim(1+1/n)^n$ の存在もここから示す。",
+      "category": "univ_math",
+      "field": "analysis1",
+      "level": 2,
+      "tags": [
+        "上限",
+        "下限",
+        "sup",
+        "inf",
+        "アルキメデスの性質",
+        "単調有界数列",
+        "ε-N論法"
+      ],
+      "videoIds": [
+        "calculus_01a_1",
+        "calculus_01a_2",
+        "calculus_01a_3"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Completeness of the reals",
+      "formula": "\\sup\\{1-\\tfrac1n\\}=1"
+    },
+    {
+      "id": "epsilon_delta",
+      "title": "ε-δ 論法と極限",
+      "description": "「どんな $\\varepsilon>0$ にも、それに応じた $N$（または $\\delta$）がとれる」という形で極限を定義する。例：$x\\to2$ で $x^2\\to4$ は $\\delta=\\min(1,\\varepsilon/5)$。$\\sin(1/x)$ は $x\\to0$ で極限をもたない。",
+      "category": "univ_math",
+      "field": "analysis1",
+      "level": 2,
+      "tags": [
+        "ε-δ",
+        "ε-N",
+        "極限",
+        "数列の極限",
+        "関数の極限"
+      ],
+      "videoIds": [
+        "calculus_01a_2",
+        "calculus_01b_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Epsilon-delta limits",
+      "formula": "\\forall\\varepsilon>0\\ \\exists\\delta>0:\\ 0<|x-a|<\\delta \\Rightarrow |f(x)-L|<\\varepsilon"
+    },
+    {
+      "id": "bolzano_weierstrass_cauchy",
+      "title": "ボルツァーノ＝ワイエルシュトラスとコーシー列",
+      "description": "有界な数列は収束する部分列をもつ（山の補題＋単調有界で証明）。実数列は「収束 ⇔ コーシー列」（完備性）。$\\mathbb{Q}$ は完備でない。",
+      "category": "univ_math",
+      "field": "analysis1",
+      "level": 3,
+      "tags": [
+        "部分列",
+        "ボルツァーノ＝ワイエルシュトラス",
+        "コーシー列",
+        "完備性"
+      ],
+      "videoIds": [
+        "calculus_01b_2",
+        "calculus_01b_3"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Bolzano–Weierstrass and Cauchy sequences"
+    },
+    {
+      "id": "continuous_function",
+      "title": "連続関数の基本定理",
+      "description": "中間値の定理（上限で証明）、有界閉区間での最大値・最小値の定理（B-W で証明）、一様連続とハイネ＝カントールの定理。開区間や不連続な関数での反例も大切。",
+      "category": "univ_math",
+      "field": "analysis1",
+      "level": 2,
+      "tags": [
+        "連続",
+        "中間値の定理",
+        "最大値・最小値の定理",
+        "一様連続",
+        "ハイネ＝カントール"
+      ],
+      "videoIds": [
+        "calculus_02a_1",
+        "calculus_02a_2",
+        "calculus_02a_3"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Continuous functions"
+    },
+    {
+      "id": "mean_value_theorem",
+      "title": "平均値の定理とロピタルの定理",
+      "description": "ロルの定理 → 平均値の定理 → コーシーの平均値の定理 → ロピタルの定理と順に導く。例：$x^3$ on $[0,2]$ で $c=2/\\sqrt3$。ロピタルは仮定（不定形・$g'\\neq0$・$f'/g'$ の極限の存在）を確かめて使う。",
+      "category": "univ_math",
+      "field": "analysis1",
+      "level": 2,
+      "tags": [
+        "微分可能",
+        "ロルの定理",
+        "平均値の定理",
+        "コーシーの平均値の定理",
+        "ロピタルの定理"
+      ],
+      "videoIds": [
+        "calculus_02b_1",
+        "calculus_02b_2",
+        "calculus_02b_3"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Mean value theorem",
+      "formula": "\\frac{f(b)-f(a)}{b-a}=f'(c)"
+    },
+    {
+      "id": "taylor_theorem",
+      "title": "テイラーの定理とマクローリン展開",
+      "description": "関数を多項式＋剰余項で近似する。$e^x$・$\\sin x$・$\\cos x$・$\\log(1+x)$・$(1+x)^\\alpha$ の展開、誤差評価、ランダウの記号 $o(x^n)$。$e^{-1/x^2}$ は展開が 0 になる注意例。",
+      "category": "univ_math",
+      "field": "analysis1",
+      "level": 2,
+      "tags": [
+        "テイラー展開",
+        "マクローリン展開",
+        "剰余項",
+        "誤差評価",
+        "ランダウの記号",
+        "近似"
+      ],
+      "videoIds": [
+        "calculus_03_1",
+        "calculus_03_2",
+        "calculus_03_3"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Taylor's theorem",
+      "formula": "f(x)=\\sum_{k=0}^{n-1}\\frac{f^{(k)}(a)}{k!}(x-a)^k+\\frac{f^{(n)}(c)}{n!}(x-a)^n"
+    },
+    {
+      "id": "riemann_integral",
+      "title": "リーマン積分と微積分の基本定理",
+      "description": "分割とダルブー和（上限和・下限和）で積分を定義し、連続関数（一様連続を使う）や単調関数が積分できることを示す。微積分の基本定理で微分と積分がつながる。",
+      "category": "univ_math",
+      "field": "analysis1",
+      "level": 2,
+      "tags": [
+        "リーマン積分",
+        "ダルブー和",
+        "可積分",
+        "微積分の基本定理",
+        "積分の平均値定理"
+      ],
+      "videoIds": [
+        "calculus_04a_1",
+        "calculus_04a_2",
+        "calculus_04a_3"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Riemann integral",
+      "formula": "\\frac{d}{dx}\\int_a^x f(t)\\,dt=f(x)"
+    },
+    {
+      "id": "integration_techniques",
+      "title": "積分の計算技法",
+      "description": "有理関数の部分分数分解、三角関数の有理式とワイエルシュトラス置換 $t=\\tan(x/2)$、無理関数の置換。例：$\\int_0^{\\pi/2}\\frac{dx}{2+\\cos x}=\\frac{\\pi}{3\\sqrt3}$。",
+      "category": "univ_math",
+      "field": "analysis1",
+      "level": 2,
+      "tags": [
+        "部分分数分解",
+        "置換積分",
+        "ワイエルシュトラス置換",
+        "不定積分"
+      ],
+      "videoIds": [
+        "calculus_04b_1",
+        "calculus_04b_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Techniques of integration"
+    },
+    {
+      "id": "improper_integral",
+      "title": "広義積分",
+      "description": "端点や無限区間を極限で扱う積分。$\\int_1^\\infty x^{-p}dx$ は $p>1$、$\\int_0^1 x^{-p}dx$ は $p<1$ で収束。比較判定法、絶対収束と条件収束。",
+      "category": "univ_math",
+      "field": "analysis1",
+      "level": 3,
+      "tags": [
+        "広義積分",
+        "比較判定法",
+        "絶対収束",
+        "条件収束"
+      ],
+      "videoIds": [
+        "calculus_05_1",
+        "calculus_05_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Improper integrals",
+      "formula": "\\int_1^\\infty \\frac{dx}{x^p}<\\infty \\iff p>1"
+    },
+    {
+      "id": "gaussian_integral",
+      "title": "ガウス積分",
+      "description": "$\\int_{-\\infty}^{\\infty}e^{-x^2}dx=\\sqrt\\pi$。第05回で紹介し、第11a回で2重積分を極座標に変換して証明する（広義2重積分を使う）。",
+      "category": "univ_math",
+      "field": "analysis_multi",
+      "level": 3,
+      "tags": [
+        "ガウス積分",
+        "正規分布",
+        "極座標",
+        "広義積分"
+      ],
+      "videoIds": [
+        "calculus_05_2",
+        "calculus_11a_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Gaussian integral",
+      "formula": "\\int_{-\\infty}^{\\infty}e^{-x^2}\\,dx=\\sqrt{\\pi}"
+    },
+    {
+      "id": "gamma_beta",
+      "title": "ガンマ関数とベータ関数",
+      "description": "$\\Gamma(s)=\\int_0^\\infty x^{s-1}e^{-x}dx$（$s>0$）は階乗の拡張：$\\Gamma(n+1)=n!$、$\\Gamma(1/2)=\\sqrt\\pi$。ベータ関数との関係 $B(p,q)=\\Gamma(p)\\Gamma(q)/\\Gamma(p+q)$ は変数変換で証明。",
+      "category": "univ_math",
+      "field": "analysis1",
+      "level": 3,
+      "tags": [
+        "ガンマ関数",
+        "ベータ関数",
+        "階乗",
+        "特殊関数",
+        "n次元球の体積"
+      ],
+      "videoIds": [
+        "calculus_05_3",
+        "calculus_11b_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Gamma and Beta functions",
+      "formula": "B(p,q)=\\frac{\\Gamma(p)\\Gamma(q)}{\\Gamma(p+q)}"
+    },
+    {
+      "id": "series_convergence",
+      "title": "級数の収束判定",
+      "description": "正項級数の比較・比・根判定法、交代級数のライプニッツ判定、絶対収束と条件収束。例：$\\sum n/2^n=2$、$\\sum (-1)^{n+1}/n=\\log 2$。",
+      "category": "univ_math",
+      "field": "analysis1",
+      "level": 2,
+      "tags": [
+        "級数",
+        "比較判定法",
+        "比判定法",
+        "交代級数",
+        "絶対収束"
+      ],
+      "videoIds": [
+        "calculus_06a_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Convergence tests for series"
+    },
+    {
+      "id": "uniform_convergence",
+      "title": "一様収束と極限の交換",
+      "description": "各点収束と一様収束（sup ノルム）の違い。一様収束なら連続性が保たれ、項別積分ができる。ワイエルシュトラスの M 判定法（例 $\\sum \\sin(nx)/n^2$）。至る所微分不可能な連続関数もここで登場。",
+      "category": "univ_math",
+      "field": "analysis1",
+      "level": 3,
+      "tags": [
+        "一様収束",
+        "各点収束",
+        "M判定法",
+        "項別積分",
+        "項別微分"
+      ],
+      "videoIds": [
+        "calculus_06a_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Uniform convergence"
+    },
+    {
+      "id": "power_series",
+      "title": "べき級数",
+      "description": "収束半径（コーシー＝アダマール、比判定法）、収束円の内側での項別微分・項別積分。応用：$\\arctan x$ の展開から $\\pi/4=1-1/3+1/5-\\cdots$。",
+      "category": "univ_math",
+      "field": "analysis1",
+      "level": 3,
+      "tags": [
+        "べき級数",
+        "収束半径",
+        "コーシー＝アダマール",
+        "項別積分",
+        "arctan"
+      ],
+      "videoIds": [
+        "calculus_06b_1",
+        "calculus_06b_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Power series",
+      "formula": "\\frac{\\pi}{4}=1-\\frac13+\\frac15-\\frac17+\\cdots"
+    },
+    {
+      "id": "total_differential",
+      "title": "偏微分と全微分",
+      "description": "$\\mathbb{R}^n$ の距離と多変数の極限・連続（経路によらない）。偏微分・方向微分・全微分（一次近似）、接平面、ヤコビ行列。方向微分は $\\nabla f\\cdot u$。",
+      "category": "univ_math",
+      "field": "analysis_multi",
+      "level": 3,
+      "tags": [
+        "多変数関数",
+        "偏微分",
+        "方向微分",
+        "全微分",
+        "接平面",
+        "ヤコビ行列",
+        "勾配"
+      ],
+      "videoIds": [
+        "calculus_07_1",
+        "calculus_07_2",
+        "calculus_07_3"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Partial and total derivatives",
+      "formula": "f(a+h)=f(a)+Df(a)h+o(|h|)"
+    },
+    {
+      "id": "chain_rule_taylor",
+      "title": "連鎖律・高次偏微分・多変数テイラー",
+      "description": "連鎖律 $J(G\\circ F)=J_G(F)\\,J_F$、シュワルツの定理（偏微分の順序交換）、多変数のテイラーの定理とヘッセ行列・2次形式。",
+      "category": "univ_math",
+      "field": "analysis_multi",
+      "level": 3,
+      "tags": [
+        "連鎖律",
+        "ヤコビ行列",
+        "シュワルツの定理",
+        "ヘッセ行列",
+        "多変数テイラー",
+        "二次形式"
+      ],
+      "videoIds": [
+        "calculus_08_1",
+        "calculus_08_2",
+        "calculus_08_3"
+      ],
+      "experimentIds": [
+        "neural_network_lab"
+      ],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Chain rule and multivariable Taylor",
+      "formula": "J_{G\\circ F}(x)=J_G(F(x))\\,J_F(x)"
+    },
+    {
+      "id": "extrema_lagrange",
+      "title": "極値・陰関数定理・ラグランジュの未定乗数法",
+      "description": "$\\nabla f=0$ とヘッセ行列の固有値による極値判定（正定値で極小・負定値で極大・不定で鞍点）。陰関数定理・逆関数定理。条件付き極値のラグランジュの未定乗数法（例：$x^2+y^2=1$ 上の $x+y$ の最大 $\\sqrt2$）。",
+      "category": "univ_math",
+      "field": "analysis_multi",
+      "level": 3,
+      "tags": [
+        "極値",
+        "鞍点",
+        "ヘッセ行列",
+        "陰関数定理",
+        "逆関数定理",
+        "ラグランジュの未定乗数法",
+        "最適化"
+      ],
+      "videoIds": [
+        "calculus_09a_1",
+        "calculus_09a_2",
+        "calculus_09b_1",
+        "calculus_09b_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Extrema and Lagrange multipliers",
+      "formula": "\\nabla f=\\lambda\\nabla g"
+    },
+    {
+      "id": "multiple_integral",
+      "title": "重積分とフビニの定理",
+      "description": "長方形・面積確定な集合上の2重積分、フビニの定理による累次積分と積分順序の交換、3重積分、広義2重積分（ガウス積分の証明で使う）。",
+      "category": "univ_math",
+      "field": "analysis_multi",
+      "level": 3,
+      "tags": [
+        "重積分",
+        "2重積分",
+        "累次積分",
+        "フビニの定理",
+        "積分順序の交換",
+        "3重積分"
+      ],
+      "videoIds": [
+        "calculus_10_1",
+        "calculus_10_2",
+        "calculus_10_3"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Multiple integrals"
+    },
+    {
+      "id": "change_of_variables",
+      "title": "変数変換とヤコビアン",
+      "description": "1次変換の面積拡大率 $|\\det A|$ から変数変換公式へ。極座標 $r$、円柱座標 $\\rho$、球座標 $r^2\\sin\\theta$。球の体積 $4\\pi a^3/3$。",
+      "category": "univ_math",
+      "field": "analysis_multi",
+      "level": 3,
+      "tags": [
+        "変数変換",
+        "ヤコビアン",
+        "極座標",
+        "円柱座標",
+        "球座標"
+      ],
+      "videoIds": [
+        "calculus_11a_1",
+        "calculus_11a_2",
+        "calculus_11b_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Change of variables",
+      "formula": "\\iint_D f\\,dx\\,dy=\\iint_E f(\\varphi(u,v))\\,|\\det J|\\,du\\,dv"
+    },
+    {
+      "id": "parametric_integral",
+      "title": "パラメータ付き積分とディリクレ積分",
+      "description": "積分記号下の微分（仮定つき）とライプニッツ則。$I(t)=\\int_0^\\infty e^{-tx}\\frac{\\sin x}{x}dx=\\frac\\pi2-\\arctan t$ からディリクレ積分 $\\int_0^\\infty\\frac{\\sin x}{x}dx=\\frac\\pi2$ を回収する。",
+      "category": "univ_math",
+      "field": "analysis1",
+      "level": 4,
+      "tags": [
+        "パラメータ付き積分",
+        "積分記号下の微分",
+        "ディリクレ積分",
+        "ライプニッツ則"
+      ],
+      "videoIds": [
+        "calculus_12a_1",
+        "calculus_12a_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Integrals with parameters",
+      "formula": "\\int_0^\\infty\\frac{\\sin x}{x}\\,dx=\\frac{\\pi}{2}"
+    },
+    {
+      "id": "ode_intro",
+      "title": "常微分方程式の入口",
+      "description": "解の存在と一意性（リプシッツ条件、主張のみ）、変数分離形 $y'=xy$、1階線形 $y'+y=x$ と積分因子。",
+      "category": "univ_math",
+      "field": "analysis1",
+      "level": 2,
+      "tags": [
+        "常微分方程式",
+        "変数分離形",
+        "1階線形",
+        "積分因子"
+      ],
+      "videoIds": [
+        "calculus_12b_1",
+        "calculus_12b_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Introduction to ODEs",
+      "formula": "y'=xy \\Rightarrow y=Ce^{x^2/2}"
+    },
+    {
+      "id": "calculus_map",
+      "title": "微分積分シリーズの地図",
+      "description": "全12回の総まとめ。微分積分が線型代数・複素関数・フーリエ解析・ベクトル解析・物理とどうつながるかを見渡し、総合確認問題で振り返る。",
+      "category": "univ_math",
+      "field": "analysis1",
+      "level": 2,
+      "tags": [
+        "まとめ",
+        "総合問題",
+        "学習の地図"
+      ],
+      "videoIds": [
+        "calculus_12b_3"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Map of calculus"
+    },
+    {
+      "id": "linear_algebra_matrix",
+      "title": "行列と線形写像・逆行列",
+      "description": "線形写像は標準基底の像で決まり行列で一意に表され、行列の積は写像の合成（結合法則・非可換性）。逆行列と基本行列、$[A\\,|\\,I]\\to[I\\,|\\,A^{-1}]$ の根拠、正則性の同値条件。多変数の微分（ヤコビ行列）の土台。",
+      "category": "univ_math",
+      "field": "linear_algebra",
+      "level": 2,
+      "tags": [
+        "線型代数",
+        "行列",
+        "線形写像",
+        "行列の積",
+        "逆行列",
+        "基本行列",
+        "正則"
+      ],
+      "videoIds": [
+        "linear_algebra_03_1",
+        "linear_algebra_04_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Matrices, linear maps and determinants"
+    },
+    {
+      "id": "eigen_quadratic_form",
+      "title": "固有値・対角化とスペクトル定理（二次形式）",
+      "description": "固有値・固有ベクトルと特性多項式、対角化可能性（重複度の一致）と $A^n$ の計算（フィボナッチ数列）。実対称行列は直交行列で対角化できる（スペクトル定理）ことを証明し、二次形式の主軸変換・二次曲線の分類・正定値性の判定に使う。ヘッセ行列による極値判定に直結する。",
+      "category": "univ_math",
+      "field": "linear_algebra",
+      "level": 3,
+      "tags": [
+        "線型代数",
+        "固有値",
+        "対角化",
+        "対称行列",
+        "二次形式",
+        "正定値"
+      ],
+      "videoIds": [
+        "linear_algebra_10_1",
+        "linear_algebra_10_2",
+        "linear_algebra_12_1",
+        "linear_algebra_12_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Eigenvalues and quadratic forms"
+    },
+    {
+      "id": "vector_analysis",
+      "title": "ベクトル解析の総まとめ（曲線座標とマクスウェル方程式）",
+      "description": "円柱座標・球座標（スケール因子）での勾配・発散・ラプラシアン、$\\Delta(1/r)=0$。発散定理・ストークスの定理でマクスウェル方程式の積分形と微分形を結び、grad・rot・div と3つの積分定理の対応表で全12回をまとめる。",
+      "category": "univ_math",
+      "field": "vector_analysis",
+      "level": 3,
+      "tags": [
+        "ベクトル解析",
+        "勾配",
+        "発散",
+        "回転",
+        "グリーンの定理",
+        "ガウスの発散定理",
+        "ストークスの定理"
+      ],
+      "videoIds": [
+        "vector_analysis_12_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Vector calculus",
+      "formula": "\\iint_{\\partial V}F\\cdot n\\,dS=\\iiint_V \\nabla\\cdot F\\,dV"
+    },
+    {
+      "id": "fourier_analysis",
+      "title": "フーリエ解析（波を分解するという考え方）",
+      "description": "周期・振幅・周波数・位相と、正弦波の重ね合わせ。関数を三角関数（波）に分解するフーリエ解析の入口で、フーリエ級数・フーリエ変換・畳み込み・FFT・熱方程式へ続く。",
+      "category": "univ_math",
+      "field": "fourier",
+      "level": 3,
+      "tags": [
+        "フーリエ級数",
+        "フーリエ変換",
+        "直交性",
+        "畳み込み",
+        "FFT",
+        "熱方程式"
+      ],
+      "videoIds": [
+        "fourier_01_1",
+        "fourier_01_2",
+        "fourier_01_3"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Fourier analysis",
+      "formula": "f(x)\\sim\\frac{a_0}{2}+\\sum_{n=1}^{\\infty}(a_n\\cos nx+b_n\\sin nx)"
+    },
+    {
+      "id": "complex_analysis",
+      "title": "複素関数論の総まとめ（偏角の原理・ルーシェの定理・等角写像）",
+      "description": "対数微分の留数から偏角の原理、ルーシェの定理で零点を数える（代数学の基本定理の別証明）。正則関数の等角性と一次分数変換・単位円板の自己同型。正則 → 積分定理 → 積分公式 → 級数 → 留数とシリーズ全体をまとめる。",
+      "category": "univ_math",
+      "field": "complex",
+      "level": 4,
+      "tags": [
+        "複素関数",
+        "正則関数",
+        "コーシー＝リーマン方程式",
+        "コーシーの積分定理",
+        "留数定理",
+        "ローラン展開"
+      ],
+      "videoIds": [
+        "complex_12_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Complex analysis",
+      "formula": "\\oint_C f(z)\\,dz=2\\pi i\\sum \\operatorname{Res}f"
+    },
+    {
+      "id": "riemann_zeta",
+      "title": "リーマンゼータ関数とリーマン予想",
+      "description": "$\\zeta(s)=\\sum 1/n^s$ はオイラー積で素数とつながり、解析接続で複素平面へ広がる。非自明な零点がすべて $\\operatorname{Re}s=1/2$ 上にあるというリーマン予想は、素数の数え上げの誤差 $|\\pi(x)-\\mathrm{Li}(x)|$ が $\\sqrt x\\ln x$ 程度に収まることと同じ（未解決、ミレニアム懸賞問題）。",
+      "category": "unsolved",
+      "field": "number_theory",
+      "level": 5,
+      "tags": [
+        "ゼータ関数",
+        "リーマン予想",
+        "素数",
+        "オイラー積",
+        "バーゼル問題",
+        "解析接続"
+      ],
+      "videoIds": [
+        "mysterious_math_11_1",
+        "mysterious_math_12_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Riemann zeta function",
+      "formula": "\\zeta(s)=\\sum_{n=1}^{\\infty}\\frac{1}{n^s}=\\prod_{p}\\frac{1}{1-p^{-s}}"
+    },
+    {
+      "id": "special_relativity",
+      "title": "特殊相対性理論（光速不変と相対性原理）",
+      "description": "相対性理論は「何でも相対的」という意味ではない。マイケルソン＝モーリー実験と、特殊相対性理論の二つの原理（相対性原理・真空中の光速一定）。光速不変からローレンツ因子 $\\gamma=1/\\sqrt{1-v^2/c^2}$ が現れ、動く時計は遅れる。速度合成の式は日常の速さでは近似的にふつうの足し算に戻る。",
+      "category": "physics",
+      "field": "relativity",
+      "level": 3,
+      "tags": [
+        "相対性理論",
+        "ローレンツ因子",
+        "時間の遅れ",
+        "速度合成",
+        "近似"
+      ],
+      "videoIds": [
+        "relativity_r01_1",
+        "relativity_r01_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published",
+      "titleEn": "Special relativity",
+      "formula": "\\gamma=\\frac{1}{\\sqrt{1-v^2/c^2}}\\approx 1+\\frac{v^2}{2c^2}"
+    },
+    {
+      "id": "la_vectors_linear_systems",
+      "title": "ベクトル・線形結合と連立一次方程式",
+      "titleEn": "Vectors, linear combinations and linear systems",
+      "category": "univ_math",
+      "field": "linear_algebra",
+      "level": 2,
+      "tags": [
+        "線型代数",
+        "数ベクトル",
+        "線形結合",
+        "張る空間",
+        "掃き出し法",
+        "簡約階段形"
+      ],
+      "description": "数ベクトルの和・スカラー倍、線形結合と張る空間（span）。拡大係数行列を行基本変形で簡約階段形にし、主成分と自由変数から解なし・唯一解・無数の解を判定する。解は「特殊解＋同次方程式の解」の形。",
+      "videoIds": [
+        "linear_algebra_01_1",
+        "linear_algebra_01_2",
+        "linear_algebra_02_1",
+        "linear_algebra_02_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "vector_space_basis",
+      "title": "ベクトル空間・基底・次元",
+      "titleEn": "Vector spaces, bases and dimension",
+      "category": "univ_math",
+      "field": "linear_algebra",
+      "level": 3,
+      "tags": [
+        "線型代数",
+        "ベクトル空間",
+        "部分空間",
+        "一次独立",
+        "基底",
+        "次元"
+      ],
+      "description": "体上のベクトル空間の公理と例（数ベクトル・多項式・行列・関数・数列の空間）、部分空間の判定。一次独立と基底、交換定理による次元の一意性、$\\dim(W_1+W_2)=\\dim W_1+\\dim W_2-\\dim(W_1\\cap W_2)$。",
+      "videoIds": [
+        "linear_algebra_05_1",
+        "linear_algebra_06_1",
+        "linear_algebra_06_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "kernel_image_rank",
+      "title": "核・像と次元定理",
+      "titleEn": "Kernel, image and the rank–nullity theorem",
+      "category": "univ_math",
+      "field": "linear_algebra",
+      "level": 3,
+      "tags": [
+        "線型代数",
+        "核",
+        "像",
+        "次元定理",
+        "階数",
+        "単射"
+      ],
+      "description": "線形写像の核と像は部分空間。単射 ⇔ 核が 0。核の基底を延長して次元定理を証明し、行列の階数・列階数と行階数・連立方程式の可解性に使う。",
+      "formula": "\\dim V=\\dim\\operatorname{Ker}f+\\dim\\operatorname{Im}f",
+      "videoIds": [
+        "linear_algebra_07_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "change_of_basis",
+      "title": "表現行列と基底変換",
+      "titleEn": "Matrix representation and change of basis",
+      "category": "univ_math",
+      "field": "linear_algebra",
+      "level": 3,
+      "tags": [
+        "線型代数",
+        "表現行列",
+        "基底変換",
+        "相似",
+        "座標写像"
+      ],
+      "description": "座標写像で $V\\cong K^n$ とし、一般の基底で線形写像を行列で表す（列が基底の像の座標）。基底変換行列 $P$ と表現行列の変換公式、相似と相似不変量（階数・トレース・行列式）。",
+      "formula": "B=P^{-1}AP",
+      "videoIds": [
+        "linear_algebra_08_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "determinant",
+      "title": "行列式",
+      "titleEn": "Determinant",
+      "category": "univ_math",
+      "field": "linear_algebra",
+      "level": 3,
+      "tags": [
+        "線型代数",
+        "行列式",
+        "置換",
+        "余因子展開",
+        "クラメルの公式",
+        "正則"
+      ],
+      "description": "面積・体積の符号付き拡大率を動機に、置換と符号・ライプニッツの公式、多重線形・交代・$\\det I=1$ による特徴づけ。積公式、$\\det A\\neq0\\iff$ 正則、余因子展開・余因子行列と逆行列・クラメルの公式。",
+      "formula": "\\det(AB)=\\det A\\,\\det B",
+      "videoIds": [
+        "linear_algebra_09_1",
+        "linear_algebra_09_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "inner_product_orthogonal",
+      "title": "内積空間と直交化・最小二乗法",
+      "titleEn": "Inner product spaces and orthogonalization",
+      "category": "univ_math",
+      "field": "linear_algebra",
+      "level": 3,
+      "tags": [
+        "線型代数",
+        "内積",
+        "コーシー・シュワルツの不等式",
+        "グラム・シュミット",
+        "直交射影",
+        "最小二乗法"
+      ],
+      "description": "内積の公理とノルム、コーシー・シュワルツの不等式と三角不等式。グラム・シュミットの直交化、直交補空間 $V=W\\oplus W^\\perp$、直交射影と最良近似、最小二乗法の正規方程式、直交行列。",
+      "formula": "A^{\\mathsf T}A\\,x=A^{\\mathsf T}b",
+      "videoIds": [
+        "linear_algebra_11_1",
+        "linear_algebra_11_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "va_vector_products",
+      "title": "内積・外積とスカラー三重積",
+      "titleEn": "Dot, cross and scalar triple products",
+      "category": "univ_math",
+      "field": "vector_analysis",
+      "level": 2,
+      "tags": [
+        "ベクトル解析",
+        "内積",
+        "外積",
+        "スカラー三重積",
+        "右手系"
+      ],
+      "description": "$\\mathbb R^3$ の内積 $|a||b|\\cos\\theta$ と射影、外積の成分表示・向き（右手系）・大きさ $|a||b|\\sin\\theta$、反可換性。スカラー三重積は行列式で平行六面体の体積。ベクトル三重積の公式を成分で証明。",
+      "formula": "a\\times(b\\times c)=(a\\cdot c)\\,b-(a\\cdot b)\\,c",
+      "videoIds": [
+        "vector_analysis_01_1",
+        "vector_analysis_01_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "space_curves",
+      "title": "空間曲線（弧長・曲率・フレネ＝セレの公式）",
+      "titleEn": "Space curves and the Frenet–Serret formulas",
+      "category": "univ_math",
+      "field": "vector_analysis",
+      "level": 3,
+      "tags": [
+        "ベクトル解析",
+        "ベクトル値関数",
+        "弧長",
+        "曲率",
+        "捩率",
+        "フレネ＝セレ"
+      ],
+      "description": "ベクトル値関数の微分と積の微分公式、$|r(t)|$ 一定なら $r\\perp r'$。速度・加速度、弧長パラメータ、単位接ベクトル $T$・主法線 $N$・従法線 $B$、曲率 $\\kappa$ と捩率 $\\tau$、フレネ＝セレの公式。",
+      "videoIds": [
+        "vector_analysis_02_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "gradient",
+      "title": "スカラー場と勾配",
+      "titleEn": "Scalar fields and the gradient",
+      "category": "univ_math",
+      "field": "vector_analysis",
+      "level": 3,
+      "tags": [
+        "ベクトル解析",
+        "勾配",
+        "方向微分",
+        "等位面",
+        "接平面",
+        "ナブラ"
+      ],
+      "description": "スカラー場・ベクトル場と等位面。方向微分 $D_u f=\\nabla f\\cdot u$ の証明、$\\nabla f$ は最大増加方向で大きさが最大の変化率、等位面の法線。接平面の式とナブラ演算子の導入。",
+      "formula": "D_u f=\\nabla f\\cdot u",
+      "videoIds": [
+        "vector_analysis_03_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "divergence_curl",
+      "title": "発散・回転とナブラの公式",
+      "titleEn": "Divergence, curl and vector identities",
+      "category": "univ_math",
+      "field": "vector_analysis",
+      "level": 3,
+      "tags": [
+        "ベクトル解析",
+        "発散",
+        "回転",
+        "ラプラシアン",
+        "ナブラ",
+        "エディントンのイプシロン"
+      ],
+      "description": "発散 $\\nabla\\cdot F$（湧き出し）と回転 $\\nabla\\times F$（渦・循環）の定義と意味。例：放射場・回転場・せん断流。積の公式、$\\operatorname{rot}\\operatorname{grad} f=0$・$\\operatorname{div}\\operatorname{rot}F=0$、ラプラシアン、クロネッカーのデルタとエディントンのイプシロンによる証明。",
+      "formula": "\\nabla\\times(\\nabla f)=0,\\quad \\nabla\\cdot(\\nabla\\times F)=0",
+      "videoIds": [
+        "vector_analysis_04_1",
+        "vector_analysis_05_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "line_integral_conservative",
+      "title": "線積分と保存場（ポテンシャル）",
+      "titleEn": "Line integrals and conservative fields",
+      "category": "univ_math",
+      "field": "vector_analysis",
+      "level": 3,
+      "tags": [
+        "ベクトル解析",
+        "線積分",
+        "仕事",
+        "保存場",
+        "ポテンシャル",
+        "単連結"
+      ],
+      "description": "スカラー場の線積分 $\\int f\\,ds$ とベクトル場の線積分 $\\int F\\cdot dr$（仕事）。パラメータによらず向きで符号が変わる。経路独立 ⇔ 閉曲線で 0 ⇔ 勾配場、勾配場なら $\\operatorname{rot}F=0$、逆は単連結領域で成立（反例 $(-y,x)/(x^2+y^2)$）。",
+      "formula": "\\int_C \\nabla f\\cdot dr=f(B)-f(A)",
+      "videoIds": [
+        "vector_analysis_06_1",
+        "vector_analysis_07_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "green_theorem",
+      "title": "グリーンの定理",
+      "titleEn": "Green's theorem",
+      "category": "univ_math",
+      "field": "vector_analysis",
+      "level": 3,
+      "tags": [
+        "ベクトル解析",
+        "グリーンの定理",
+        "境界の向き",
+        "面積公式"
+      ],
+      "description": "境界の正の向き（領域を左に見る）。縦線・横線領域での証明と分割による一般化、穴のある領域、面積公式 $\\frac12\\oint(x\\,dy-y\\,dx)$、回転形と発散形。仮定（$C^1$ が領域全体）が破れる例。",
+      "formula": "\\oint_{\\partial D}P\\,dx+Q\\,dy=\\iint_D\\Big(\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y}\\Big)dx\\,dy",
+      "videoIds": [
+        "vector_analysis_08_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "surface_integral",
+      "title": "曲面と面積分（流束）",
+      "titleEn": "Surfaces and surface integrals (flux)",
+      "category": "univ_math",
+      "field": "vector_analysis",
+      "level": 3,
+      "tags": [
+        "ベクトル解析",
+        "パラメータ曲面",
+        "面積要素",
+        "流束",
+        "向き付け"
+      ],
+      "description": "パラメータ曲面 $r(u,v)$ の接ベクトルと法線 $r_u\\times r_v$、面積要素 $dS=|r_u\\times r_v|\\,du\\,dv$。球面・円柱面・グラフ曲面、向き付け可能性（メビウスの帯は不可）、流束 $\\iint F\\cdot n\\,dS$。",
+      "videoIds": [
+        "vector_analysis_09_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "gauss_divergence_theorem",
+      "title": "ガウスの発散定理",
+      "titleEn": "Gauss's divergence theorem",
+      "category": "univ_math",
+      "field": "vector_analysis",
+      "level": 3,
+      "tags": [
+        "ベクトル解析",
+        "発散定理",
+        "流束",
+        "ガウスの法則",
+        "連続の方程式"
+      ],
+      "description": "有界閉領域の境界を出る流束は発散の体積積分に等しい。縦線型領域での証明、発散の座標によらない定義、$r/|r|^3$ の流束 $4\\pi$、ガウスの法則と連続の方程式。",
+      "formula": "\\iint_{\\partial V}F\\cdot n\\,dS=\\iiint_V\\nabla\\cdot F\\,dV",
+      "videoIds": [
+        "vector_analysis_10_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "stokes_theorem",
+      "title": "ストークスの定理",
+      "titleEn": "Stokes' theorem",
+      "category": "univ_math",
+      "field": "vector_analysis",
+      "level": 4,
+      "tags": [
+        "ベクトル解析",
+        "ストークスの定理",
+        "循環",
+        "右ねじ",
+        "アンペールの法則"
+      ],
+      "description": "曲面の向きと境界の向き（右ねじ）。グラフ曲面での証明（グリーンの定理へ帰着）、境界が同じなら曲面によらない、回転の座標によらない意味、単連結領域で $\\operatorname{rot}F=0$ なら保存場、アンペールの法則。",
+      "formula": "\\oint_{\\partial S}F\\cdot dr=\\iint_S(\\nabla\\times F)\\cdot n\\,dS",
+      "videoIds": [
+        "vector_analysis_11_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "fourier_series",
+      "title": "直交性とフーリエ級数",
+      "titleEn": "Orthogonality and Fourier series",
+      "category": "univ_math",
+      "field": "fourier",
+      "level": 3,
+      "tags": [
+        "フーリエ級数",
+        "直交性",
+        "フーリエ係数",
+        "関数の内積",
+        "偶関数",
+        "奇関数"
+      ],
+      "description": "関数の内積と三角関数の直交性から、フーリエ係数の公式を導く。偶奇性・周期延長を使った実フーリエ級数の具体計算。",
+      "formula": "a_n=\\frac1\\pi\\int_{-\\pi}^{\\pi}f(x)\\cos nx\\,dx,\\quad b_n=\\frac1\\pi\\int_{-\\pi}^{\\pi}f(x)\\sin nx\\,dx",
+      "videoIds": [
+        "fourier_02_1",
+        "fourier_02_2",
+        "fourier_02_3",
+        "fourier_03_1",
+        "fourier_03_2",
+        "fourier_03_3"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "fourier_convergence_gibbs",
+      "title": "フーリエ級数の収束とギブス現象",
+      "titleEn": "Convergence of Fourier series and the Gibbs phenomenon",
+      "category": "univ_math",
+      "field": "fourier",
+      "level": 3,
+      "tags": [
+        "フーリエ級数",
+        "点ごとの収束",
+        "ディリクレ条件",
+        "ギブス現象"
+      ],
+      "description": "点ごとの収束とディリクレ型の十分条件。不連続点ではフーリエ級数が左右の極限の平均に収束し、その近くで行き過ぎ（ギブス現象）が残る。",
+      "videoIds": [
+        "fourier_04_1",
+        "fourier_04_2",
+        "fourier_04_3"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "complex_fourier_parseval",
+      "title": "複素フーリエ級数とパーセバル等式",
+      "titleEn": "Complex Fourier series and Parseval's identity",
+      "category": "univ_math",
+      "field": "fourier",
+      "level": 3,
+      "tags": [
+        "複素フーリエ級数",
+        "オイラーの公式",
+        "ベッセルの不等式",
+        "パーセバルの等式",
+        "エネルギー"
+      ],
+      "description": "オイラーの公式で三角関数を $e^{inx}$ にまとめた複素フーリエ級数と複素係数。係数の2乗和とエネルギーの関係（ベッセルの不等式とパーセバルの等式）。",
+      "formula": "c_n=\\frac1{2\\pi}\\int_{-\\pi}^{\\pi}f(x)e^{-inx}dx",
+      "videoIds": [
+        "fourier_05_1",
+        "fourier_05_2",
+        "fourier_05_3"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "fourier_transform",
+      "title": "フーリエ変換とその性質",
+      "titleEn": "The Fourier transform and its properties",
+      "category": "univ_math",
+      "field": "fourier",
+      "level": 3,
+      "tags": [
+        "フーリエ変換",
+        "逆変換",
+        "周波数スペクトル",
+        "平行移動",
+        "変調",
+        "微分"
+      ],
+      "description": "周期を延ばす極限としてフーリエ変換・逆変換を導入し、周波数スペクトルを読む。線形性・平行移動・変調・拡大縮小・微分の性質。",
+      "formula": "\\hat f(\\xi)=\\int_{-\\infty}^{\\infty}f(x)e^{-i\\xi x}dx",
+      "videoIds": [
+        "fourier_06_1",
+        "fourier_06_2",
+        "fourier_06_3",
+        "fourier_07_1",
+        "fourier_07_2",
+        "fourier_07_3"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "convolution_filter",
+      "title": "畳み込みとフィルター",
+      "titleEn": "Convolution and filters",
+      "category": "univ_math",
+      "field": "fourier",
+      "level": 3,
+      "tags": [
+        "畳み込み",
+        "畳み込み定理",
+        "インパルス応答",
+        "線形時不変系",
+        "フィルター"
+      ],
+      "description": "畳み込み定理（畳み込みはフーリエ変換で積になる）、インパルス応答、線形時不変系としてのフィルター。",
+      "formula": "\\widehat{f*g}=\\hat f\\,\\hat g",
+      "videoIds": [
+        "fourier_08_1",
+        "fourier_08_2",
+        "fourier_08_3"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "dft_fft",
+      "title": "離散フーリエ変換（DFT）と FFT",
+      "titleEn": "Discrete Fourier transform and FFT",
+      "category": "univ_math",
+      "field": "fourier",
+      "level": 3,
+      "tags": [
+        "DFT",
+        "FFT",
+        "標本列",
+        "窓関数",
+        "スペクトル漏れ",
+        "ゼロ詰め"
+      ],
+      "description": "標本列と有限次元の直交基底による DFT・逆 DFT。偶奇分割による FFT と計算量、実務での窓関数・スペクトル漏れ・ゼロ詰め。",
+      "formula": "X_k=\\sum_{n=0}^{N-1}x_n e^{-2\\pi i kn/N}",
+      "videoIds": [
+        "fourier_09_1",
+        "fourier_09_2",
+        "fourier_09_3",
+        "fourier_10_1",
+        "fourier_10_2",
+        "fourier_10_3"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "sampling_theorem",
+      "title": "標本化定理とエイリアシング",
+      "titleEn": "Sampling theorem and aliasing",
+      "category": "univ_math",
+      "field": "fourier",
+      "level": 3,
+      "tags": [
+        "標本化定理",
+        "ナイキスト",
+        "エイリアシング",
+        "sinc",
+        "帯域制限"
+      ],
+      "description": "帯域制限された信号はナイキスト条件を満たす間隔で標本化すれば sinc 関数で再構成できる。条件を破るとエイリアシングが起こるため前置フィルターを使う。",
+      "videoIds": [
+        "fourier_11_1",
+        "fourier_11_2",
+        "fourier_11_3"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "heat_equation",
+      "title": "熱方程式とフーリエ級数",
+      "titleEn": "The heat equation via Fourier series",
+      "category": "univ_math",
+      "field": "fourier",
+      "level": 3,
+      "tags": [
+        "熱方程式",
+        "変数分離",
+        "偏微分方程式",
+        "フーリエ級数"
+      ],
+      "description": "変数分離とフーリエ級数で熱方程式を解く。音・画像への接続と総合演習。",
+      "formula": "\\frac{\\partial u}{\\partial t}=k\\frac{\\partial^2u}{\\partial x^2}",
+      "videoIds": [
+        "fourier_12_1",
+        "fourier_12_2",
+        "fourier_12_3"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "complex_plane_mapping",
+      "title": "複素平面と複素関数の写像",
+      "titleEn": "The complex plane and complex mappings",
+      "category": "univ_math",
+      "field": "complex",
+      "level": 2,
+      "tags": [
+        "複素数",
+        "極形式",
+        "ド・モアブル",
+        "リーマン球面",
+        "一次分数変換",
+        "写像"
+      ],
+      "description": "複素数の四則・絶対値・偏角・極形式、積は絶対値の積・偏角の和、ド・モアブルの公式と 1 の $n$ 乗根、リーマン球面。複素関数 $w=f(z)$ を平面から平面への写像として見て、極限・連続を扱う。一次分数変換は円を円に移す。",
+      "videoIds": [
+        "complex_01_1",
+        "complex_01_2",
+        "complex_02_1",
+        "complex_02_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "holomorphic_cauchy_riemann",
+      "title": "複素微分とコーシー＝リーマン方程式",
+      "titleEn": "Complex differentiability and the Cauchy–Riemann equations",
+      "category": "univ_math",
+      "field": "complex",
+      "level": 3,
+      "tags": [
+        "複素微分",
+        "正則関数",
+        "コーシー＝リーマン方程式",
+        "調和関数"
+      ],
+      "description": "複素微分の定義と公式、$\\bar z$ や $|z|^2$ の微分可能性。実軸方向と虚軸方向の極限からコーシー＝リーマン方程式を導き、逆（$C^1$ なら正則）を証明。$u,v$ は調和関数、調和共役の求め方。",
+      "formula": "u_x=v_y,\\quad u_y=-v_x",
+      "videoIds": [
+        "complex_03_1",
+        "complex_03_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "complex_elementary_functions",
+      "title": "複素の指数・三角・対数関数と多価性",
+      "titleEn": "Elementary complex functions and multivaluedness",
+      "category": "univ_math",
+      "field": "complex",
+      "level": 3,
+      "tags": [
+        "指数関数",
+        "オイラーの公式",
+        "対数関数",
+        "多価性",
+        "分枝",
+        "主値"
+      ],
+      "description": "$e^z=e^x(\\cos y+i\\sin y)$ と周期 $2\\pi i$、$e^{i\\pi}=-1$。$\\sin z,\\cos z$ は有界でない。$\\log z$ の多価性と主値 $\\operatorname{Log}z$・分枝切断、$z^\\alpha=e^{\\alpha\\log z}$ と $i^i$。",
+      "formula": "e^{i\\pi}=-1",
+      "videoIds": [
+        "complex_04_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "cauchy_integral_theorem",
+      "title": "複素積分とコーシーの積分定理",
+      "titleEn": "Complex integration and Cauchy's integral theorem",
+      "category": "univ_math",
+      "field": "complex",
+      "level": 3,
+      "tags": [
+        "複素積分",
+        "ML不等式",
+        "コーシーの積分定理",
+        "グルサの定理",
+        "経路の変形"
+      ],
+      "description": "曲線に沿った複素積分と ML 不等式、$\\oint(z-a)^n dz$（$n=-1$ で $2\\pi i$）。単連結領域で正則なら閉曲線に沿った積分は 0：グリーンの定理による証明とグルサの方法、経路の変形、穴のある領域の反例 $1/z$。",
+      "formula": "\\oint_C f(z)\\,dz=0",
+      "videoIds": [
+        "complex_05_1",
+        "complex_06_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "cauchy_integral_formula",
+      "title": "コーシーの積分公式とその帰結",
+      "titleEn": "Cauchy's integral formula and its consequences",
+      "category": "univ_math",
+      "field": "complex",
+      "level": 4,
+      "tags": [
+        "コーシーの積分公式",
+        "リウヴィルの定理",
+        "代数学の基本定理",
+        "最大値原理",
+        "モレラの定理"
+      ],
+      "description": "コーシーの積分公式と導関数の積分公式（正則関数は何回でも微分できる）。コーシーの評価式からリウヴィルの定理・代数学の基本定理、モレラの定理、最大値原理。",
+      "formula": "f(a)=\\frac{1}{2\\pi i}\\oint_C\\frac{f(z)}{z-a}\\,dz",
+      "videoIds": [
+        "complex_07_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "complex_taylor_identity",
+      "title": "複素べき級数・テイラー展開と一致の定理",
+      "titleEn": "Complex power series, Taylor expansion and the identity theorem",
+      "category": "univ_math",
+      "field": "complex",
+      "level": 4,
+      "tags": [
+        "べき級数",
+        "収束半径",
+        "コーシー＝アダマール",
+        "テイラー展開",
+        "一致の定理"
+      ],
+      "description": "ワイエルシュトラスの M 判定法、収束円とコーシー＝アダマールの公式。正則関数は最も近い特異点までの円でテイラー展開できる。$1/(1+x^2)$ の収束半径が 1 である理由（$\\pm i$）、零点の孤立性と一致の定理。",
+      "videoIds": [
+        "complex_08_1",
+        "complex_08_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "laurent_singularities",
+      "title": "ローラン展開と孤立特異点",
+      "titleEn": "Laurent series and isolated singularities",
+      "category": "univ_math",
+      "field": "complex",
+      "level": 4,
+      "tags": [
+        "ローラン展開",
+        "孤立特異点",
+        "極",
+        "真性特異点",
+        "カゾラーティ＝ワイエルシュトラス"
+      ],
+      "description": "円環領域でのローラン展開（主要部と正則部）、領域ごとに展開が変わる例。孤立特異点を除去可能・極・真性に分類し、極の位数の判定、真性特異点 $e^{1/z}$ とカゾラーティ＝ワイエルシュトラスの定理。",
+      "videoIds": [
+        "complex_09_1",
+        "complex_09_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "residue_theorem",
+      "title": "留数定理と実積分の計算",
+      "titleEn": "The residue theorem and real integrals",
+      "category": "univ_math",
+      "field": "complex",
+      "level": 4,
+      "tags": [
+        "留数",
+        "留数定理",
+        "ジョルダンの補題",
+        "実積分",
+        "主値積分"
+      ],
+      "description": "留数 $\\operatorname{Res}(f,a)=c_{-1}$ とその計算法、留数定理の証明。$\\int_0^{2\\pi}R(\\cos\\theta,\\sin\\theta)d\\theta$ 型、有理関数の積分、ジョルダンの補題、$\\int_0^\\infty\\frac{\\sin x}{x}dx=\\frac\\pi2$。",
+      "formula": "\\oint_C f(z)\\,dz=2\\pi i\\sum_k\\operatorname{Res}(f,a_k)",
+      "videoIds": [
+        "complex_10_1",
+        "complex_10_2",
+        "complex_11_1",
+        "complex_11_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "prime_counting",
+      "title": "素数の分布と素数定理",
+      "titleEn": "Distribution of primes and the prime number theorem",
+      "category": "univ_math",
+      "field": "number_theory",
+      "level": 2,
+      "tags": [
+        "素数",
+        "エラトステネスのふるい",
+        "素数定理",
+        "π(x)",
+        "自然対数"
+      ],
+      "description": "素数を実際に数え、素数の個数 $\\pi(x)$ と $x/\\ln x$ の比が大きな $x$ で 1 に近づくこと（素数定理の主張）を数値実験から見る。",
+      "formula": "\\pi(x)\\sim\\frac{x}{\\ln x}",
+      "videoIds": [
+        "mysterious_math_01_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "euler_product",
+      "title": "オイラー積とゼータ関数",
+      "titleEn": "Euler product and the zeta function",
+      "category": "univ_math",
+      "field": "number_theory",
+      "level": 2,
+      "tags": [
+        "オイラー積",
+        "ゼータ関数",
+        "素因数分解の一意性",
+        "等比級数"
+      ],
+      "description": "素数ごとの等比級数の積を展開すると、素因数分解の一意性からすべての自然数が1回ずつ現れる（オイラー積）。$\\zeta(s)=\\sum 1/n^s$ を $s$ の関数として眺め、$s>1$ で収束、$s\\to1$ で発散。互いに素である確率 $6/\\pi^2$。",
+      "formula": "\\sum_{n=1}^{\\infty}\\frac1{n^s}=\\prod_p\\frac{1}{1-p^{-s}}\\quad(s>1)",
+      "videoIds": [
+        "mysterious_math_02_1",
+        "mysterious_math_03_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "basel_problem",
+      "title": "バーゼル問題 ζ(2) = π²/6",
+      "titleEn": "The Basel problem",
+      "category": "univ_math",
+      "field": "number_theory",
+      "level": 2,
+      "tags": [
+        "バーゼル問題",
+        "ζ(2)",
+        "オイラー",
+        "sin の無限積"
+      ],
+      "description": "$\\sin x$ の零点から $\\sin x/x$ を無限積で表すオイラーの発想と、$x^2$ の係数比較で $\\zeta(2)=\\pi^2/6$ を導く（厳密な正当化は省く）。$\\zeta(4)=\\pi^4/90$、$\\zeta(3)$ はアペリーが無理数と証明。",
+      "formula": "\\zeta(2)=1+\\frac1{4}+\\frac1{9}+\\cdots=\\frac{\\pi^2}{6}",
+      "videoIds": [
+        "mysterious_math_04_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "zeta_analytic_continuation",
+      "title": "複素数のゼータと解析接続（−1/12 の正体）",
+      "titleEn": "Complex zeta and analytic continuation",
+      "category": "univ_math",
+      "field": "number_theory",
+      "level": 3,
+      "tags": [
+        "ゼータ関数",
+        "複素数",
+        "解析接続",
+        "イータ関数",
+        "−1/12"
+      ],
+      "description": "$s=\\sigma+it$ で $1/n^s$ は大きさ $1/n^\\sigma$ と回転に分かれ、部分和はらせんを描く。和の式が使える範囲と関数そのものを区別し、交代和 $\\eta(s)$ で $\\zeta$ を延ばす（一致の定理）。$\\zeta(-1)=-1/12$ は和の答えではなく延ばした関数の値。",
+      "formula": "\\eta(s)=(1-2^{1-s})\\,\\zeta(s)",
+      "videoIds": [
+        "mysterious_math_05_1",
+        "mysterious_math_06_1",
+        "mysterious_math_07_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "zeta_zeros",
+      "title": "ゼータ関数の零点（自明な零点と臨界線）",
+      "titleEn": "Zeros of the zeta function",
+      "category": "univ_math",
+      "field": "number_theory",
+      "level": 4,
+      "tags": [
+        "零点",
+        "関数等式",
+        "自明な零点",
+        "臨界帯",
+        "臨界線",
+        "ハーディのZ関数"
+      ],
+      "description": "関数等式を「$s$ と $1-s$ をつなぐ鏡」として紹介し、自明な零点 $-2,-4,\\dots$ と臨界帯 $0<\\operatorname{Re}s<1$ の非自明な零点を区別する。臨界線上で最初の零点 $\\tfrac12+14.1347\\ldots i$ を数値で探す。",
+      "videoIds": [
+        "mysterious_math_08_1",
+        "mysterious_math_09_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "explicit_formula",
+      "title": "明示公式：零点の波が素数を数える",
+      "titleEn": "The explicit formula",
+      "category": "univ_math",
+      "field": "number_theory",
+      "level": 4,
+      "tags": [
+        "明示公式",
+        "チェビシェフ関数",
+        "リーマン・フォン・マンゴルト",
+        "零点"
+      ],
+      "description": "素数の数え上げ $\\psi(x)$ が「$x$ から零点ごとの波を引いた形」で書ける（リーマン・フォン・マンゴルトの明示公式。式の形だけ紹介）。零点を増やすと階段に近づく。",
+      "formula": "\\psi(x)=x-\\sum_{\\rho}\\frac{x^{\\rho}}{\\rho}-\\ln 2\\pi-\\tfrac12\\ln(1-x^{-2})",
+      "videoIds": [
+        "mysterious_math_10_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "relativity_of_simultaneity",
+      "title": "同時性の相対性",
+      "titleEn": "Relativity of simultaneity",
+      "category": "physics",
+      "field": "relativity",
+      "level": 2,
+      "tags": [
+        "相対性理論",
+        "同時性",
+        "光信号",
+        "因果"
+      ],
+      "description": "離れた場所の時計を光信号で合わせるという同時の定義。列車と雷の思考実験で、同時かどうかが観測者によって異なりうることを見る。因果の順序は入れ替わらない。",
+      "videoIds": [
+        "relativity_r02_1",
+        "relativity_r02_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "length_contraction",
+      "title": "長さの収縮（ローレンツ収縮）",
+      "titleEn": "Length contraction",
+      "category": "physics",
+      "field": "relativity",
+      "level": 3,
+      "tags": [
+        "相対性理論",
+        "固有の長さ",
+        "ローレンツ収縮",
+        "ミューオン"
+      ],
+      "description": "固有の長さと、動いている物差しが縮むこと（ローレンツ収縮）。時間の遅れと整合的に、ミューオンから見た大気の厚さで説明する。",
+      "formula": "L=\\frac{L_0}{\\gamma}",
+      "videoIds": [
+        "relativity_r04_1",
+        "relativity_r04_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "wave_particle_duality",
+      "title": "粒と波の二重性（二重スリット）",
+      "titleEn": "Wave–particle duality",
+      "category": "physics",
+      "field": "quantum",
+      "level": 2,
+      "tags": [
+        "量子力学",
+        "二重スリット",
+        "干渉",
+        "電子",
+        "確率分布"
+      ],
+      "description": "粒と波の二重スリットの予想を比べ、電子を1個ずつ送ると1回は1点に当たり、蓄積で干渉縞が現れることを見る。経路情報が残ると干渉が消える（意識は不要）。",
+      "videoIds": [
+        "quantum_q01_1",
+        "quantum_q01_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "wave_function_probability",
+      "title": "波動関数と確率",
+      "titleEn": "Wave function and probability",
+      "category": "physics",
+      "field": "quantum",
+      "level": 2,
+      "tags": [
+        "量子力学",
+        "波動関数",
+        "振幅",
+        "確率",
+        "絶対値の2乗"
+      ],
+      "description": "波動関数の振幅と検出確率の関係：確率は振幅の絶対値の2乗。複素数の予告。",
+      "formula": "P\\propto|\\psi|^2",
+      "videoIds": [
+        "quantum_q02_1",
+        "quantum_q02_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "measurement_decoherence",
+      "title": "観測と干渉・デコヒーレンス",
+      "titleEn": "Measurement and decoherence",
+      "category": "physics",
+      "field": "quantum",
+      "level": 3,
+      "tags": [
+        "量子力学",
+        "観測",
+        "どの道実験",
+        "デコヒーレンス"
+      ],
+      "description": "どの道実験：経路の情報が残ると干渉が消える。環境との相互作用としてのデコヒーレンスの考え方。",
+      "videoIds": [
+        "quantum_q03_1",
+        "quantum_q03_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "bound_states",
+      "title": "束縛状態とエネルギー準位",
+      "titleEn": "Bound states and energy levels",
+      "category": "physics",
+      "field": "quantum",
+      "level": 3,
+      "tags": [
+        "量子力学",
+        "原子",
+        "束縛状態",
+        "エネルギー準位",
+        "最低エネルギー"
+      ],
+      "description": "古典的には電子が原子核に落ちてしまう問題。束縛状態と最低エネルギーの考え方で、原子がつぶれない理由を説明する。",
+      "videoIds": [
+        "quantum_q04_1",
+        "quantum_q04_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "galois_intro",
+      "title": "方程式と体の対称性（ガロア理論への導入）",
+      "titleEn": "Equations and symmetries of fields",
+      "category": "univ_math",
+      "field": "algebra",
+      "level": 3,
+      "tags": [
+        "ガロア理論",
+        "体",
+        "拡大体",
+        "自己同型",
+        "分解体"
+      ],
+      "description": "体と拡大体、元を添加して作る体 $\\mathbb Q(\\sqrt2)$ とベクトル空間としての拡大体。基礎体を固定する自己同型は群をなし、$\\mathbb Q(\\sqrt2)$ ではちょうど2つ。実立方根の体では根が足りず、すべての根を含む分解体へ。",
+      "videoIds": [
+        "galois_01_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "group_basics",
+      "title": "群・部分群・正規部分群・商群",
+      "titleEn": "Groups, subgroups, normal subgroups and quotients",
+      "category": "univ_math",
+      "field": "algebra",
+      "level": 3,
+      "tags": [
+        "群",
+        "部分群",
+        "剰余類",
+        "ラグランジュの定理",
+        "正規部分群",
+        "商群"
+      ],
+      "description": "自己同型から群の定義へ。巡回群 $C_3$ と置換群 $S_3$、部分群判定法、剰余類による分割とラグランジュの定理。正規部分群と商群（代表元によらないことの証明）、準同型の核は正規部分群。",
+      "formula": "|G|=|H|\\,[G:H]",
+      "videoIds": [
+        "galois_02_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "rings_ideals_polynomials",
+      "title": "環・イデアルと既約多項式",
+      "titleEn": "Rings, ideals and irreducible polynomials",
+      "category": "univ_math",
+      "field": "algebra",
+      "level": 3,
+      "tags": [
+        "環",
+        "イデアル",
+        "剰余環",
+        "多項式環",
+        "ユークリッドの互除法",
+        "既約多項式"
+      ],
+      "description": "群の商から環の商へ：可換環・整域、イデアルと剰余環。多項式の除法とユークリッドの互除法・ベズーの等式。既約多項式で割った剰余環は体になり、評価写像で $\\mathbb Q[x]/(x^2-2)\\cong\\mathbb Q(\\sqrt2)$。",
+      "videoIds": [
+        "galois_03_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "algebraic_extension",
+      "title": "代数拡大・最小多項式・拡大次数",
+      "titleEn": "Algebraic extensions, minimal polynomials and degree",
+      "category": "univ_math",
+      "field": "algebra",
+      "level": 3,
+      "tags": [
+        "代数拡大",
+        "最小多項式",
+        "拡大次数",
+        "塔の法則",
+        "単拡大"
+      ],
+      "description": "代数的な元と超越的な元、最小多項式の存在・一意性・既約性。単拡大の基底、有限拡大なら代数拡大、塔の法則。例：$[\\mathbb Q(\\sqrt2,\\sqrt3):\\mathbb Q]=4$。",
+      "formula": "[M:K]=[M:L]\\,[L:K]",
+      "videoIds": [
+        "galois_04_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "splitting_field_normal_separable",
+      "title": "分解体・正規拡大・分離拡大",
+      "titleEn": "Splitting fields, normal and separable extensions",
+      "category": "univ_math",
+      "field": "algebra",
+      "level": 4,
+      "tags": [
+        "分解体",
+        "代数閉包",
+        "埋め込み",
+        "分離拡大",
+        "正規拡大",
+        "形式微分"
+      ],
+      "description": "分解体の存在と一意性（埋め込み延長補題）、例 $x^3-2$ の分解体は次数6。代数閉体と代数閉包。埋め込みの個数が減る原因として重根（形式微分で判定）と非正規性を調べ、有限正規拡大 ⇔ 分解体。",
+      "videoIds": [
+        "galois_05_1",
+        "galois_06_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "galois_group",
+      "title": "ガロア拡大とガロア群",
+      "titleEn": "Galois extensions and Galois groups",
+      "category": "univ_math",
+      "field": "algebra",
+      "level": 4,
+      "tags": [
+        "ガロア拡大",
+        "ガロア群",
+        "固定体",
+        "自己同型群"
+      ],
+      "description": "$K$-自己同型群と固定体。$|\\operatorname{Aut}(L/K)|=[L:K]$ ⇔ 正規かつ分離 ⇔ 分離多項式の分解体（有限ガロア拡大）。反例と、$\\mathbb Q(\\sqrt[3]2,\\omega)/\\mathbb Q$ のガロア群は $S_3$。",
+      "formula": "|\\operatorname{Gal}(L/K)|=[L:K]",
+      "videoIds": [
+        "galois_07_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "galois_fundamental_theorem",
+      "title": "ガロア理論の基本定理",
+      "titleEn": "Fundamental theorem of Galois theory",
+      "category": "univ_math",
+      "field": "algebra",
+      "level": 4,
+      "tags": [
+        "ガロア理論の基本定理",
+        "アルティンの定理",
+        "中間体",
+        "部分群",
+        "ハッセ図"
+      ],
+      "description": "アルティンの定理から、中間体と部分群が包含を逆にして1対1に対応すること、拡大次数と指数、正規部分群と正規中間拡大・商群との同型を証明。双二次拡大と $S_3$ 拡大で中間体の図を描く。",
+      "videoIds": [
+        "galois_08_1",
+        "galois_09_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "finite_fields",
+      "title": "有限体とフロベニウス自己同型",
+      "titleEn": "Finite fields and the Frobenius automorphism",
+      "category": "univ_math",
+      "field": "algebra",
+      "level": 4,
+      "tags": [
+        "有限体",
+        "標数",
+        "フロベニウス",
+        "巡回群"
+      ],
+      "description": "有限体の位数は $p^n$、$x^{p^n}-x$ の分解体として存在し一意。乗法群は巡回群。フロベニウス自己同型が生成するガロア群 $\\mathbb Z/n\\mathbb Z$ と、部分体と約数の対応。",
+      "formula": "\\operatorname{Gal}(\\mathbb F_{p^n}/\\mathbb F_p)\\cong\\mathbb Z/n\\mathbb Z",
+      "videoIds": [
+        "galois_10a_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "cyclotomic_fields",
+      "title": "円分体と円分多項式",
+      "titleEn": "Cyclotomic fields and polynomials",
+      "category": "univ_math",
+      "field": "algebra",
+      "level": 4,
+      "tags": [
+        "円分体",
+        "円分多項式",
+        "1の原始n乗根",
+        "既約性",
+        "アイゼンシュタイン"
+      ],
+      "description": "1 の原始 $n$ 乗根と円分多項式 $\\Phi_n(x)\\in\\mathbb Z[x]$。$\\Phi_n$ の既約性の証明（素数の場合はアイゼンシュタイン、一般は mod $p$ の議論）から $\\operatorname{Gal}(\\mathbb Q(\\zeta_n)/\\mathbb Q)\\cong(\\mathbb Z/n\\mathbb Z)^\\times$。",
+      "formula": "\\operatorname{Gal}(\\mathbb Q(\\zeta_n)/\\mathbb Q)\\cong(\\mathbb Z/n\\mathbb Z)^{\\times}",
+      "videoIds": [
+        "galois_10b_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "solvable_groups",
+      "title": "正規列と可解群",
+      "titleEn": "Normal series and solvable groups",
+      "category": "univ_math",
+      "field": "algebra",
+      "level": 4,
+      "tags": [
+        "可解群",
+        "正規列",
+        "組成列",
+        "交換子部分群",
+        "導来列"
+      ],
+      "description": "正規列・組成列と可解群の定義、交換子部分群と導来列。部分群・商群・拡大で可解性が保たれること。$S_3$・$S_4$ は可解（クラインの四元群）。",
+      "videoIds": [
+        "galois_11a_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "solvability_by_radicals",
+      "title": "根号拡大とガロアの可解性定理",
+      "titleEn": "Radical extensions and Galois's solvability theorem",
+      "category": "univ_math",
+      "field": "algebra",
+      "level": 4,
+      "tags": [
+        "根号拡大",
+        "可解性",
+        "クンマー理論",
+        "デデキントの補題",
+        "ラグランジュの分解式"
+      ],
+      "description": "根号で解けることを根号拡大で定義し、1 の根を含む体上の $x^n-a$ は巡回拡大（デデキントの補題・クンマーの定理）。標数 0 で「根号で可解 ⇔ ガロア群が可解」を証明する。",
+      "videoIds": [
+        "galois_11b_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "quintic_insolvability",
+      "title": "5次方程式の非可解性",
+      "titleEn": "Insolvability of the quintic",
+      "category": "univ_math",
+      "field": "algebra",
+      "level": 4,
+      "tags": [
+        "5次方程式",
+        "A₅の単純性",
+        "S₅",
+        "アーベル＝ルフィニの定理"
+      ],
+      "description": "$A_5$ の共役類と類等式 $60=1+15+20+12+12$ から単純性を示し、$S_5$ は可解でない。一般の5次方程式のガロア群は $S_5$。$x^5-4x+2$ は根号で解けない（互換と5-サイクルが $S_5$ を生成）。",
+      "videoIds": [
+        "galois_12a_1",
+        "galois_12b_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs1_polynomials",
+      "title": "式の展開と因数分解",
+      "titleEn": "Expansion and factorization",
+      "category": "hs_math",
+      "field": "hs_algebra",
+      "level": 1,
+      "tags": [
+        "数学Ⅰ",
+        "乗法公式",
+        "因数分解",
+        "たすき掛け",
+        "指数法則"
+      ],
+      "description": "単項式と多項式、次数と係数、同類項の整理と指数法則、乗法公式。たすき掛け・置き換え・複2次式・最も次数の低い文字で整理する因数分解、$a^3\\pm b^3$ の公式。",
+      "videoIds": [
+        "hs_math1_01_1",
+        "hs_math1_02_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs1_real_numbers",
+      "title": "実数・根号と1次不等式",
+      "titleEn": "Real numbers, radicals and linear inequalities",
+      "category": "hs_math",
+      "field": "hs_algebra",
+      "level": 1,
+      "tags": [
+        "数学Ⅰ",
+        "実数",
+        "有理数",
+        "絶対値",
+        "根号",
+        "1次不等式"
+      ],
+      "description": "有理数・無理数と実数、循環小数、絶対値と $\\sqrt{a^2}=|a|$、根号の計算と有理化。不等式の性質、1次不等式・連立不等式、$|x-a|<r$ を距離として読む。",
+      "videoIds": [
+        "hs_math1_03_1",
+        "hs_math1_04_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs1_sets_logic",
+      "title": "集合と命題（必要条件・十分条件）",
+      "titleEn": "Sets and propositions",
+      "category": "hs_math",
+      "field": "hs_algebra",
+      "level": 1,
+      "tags": [
+        "数学Ⅰ",
+        "集合",
+        "ド・モルガンの法則",
+        "命題",
+        "必要条件",
+        "十分条件",
+        "背理法"
+      ],
+      "description": "集合と要素・部分集合・共通部分・和集合・補集合、ド・モルガンの法則。命題の真偽と反例、条件と集合の包含、必要条件・十分条件。",
+      "videoIds": [
+        "hs_math1_05_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs1_quadratic_functions",
+      "title": "2次関数のグラフと最大・最小",
+      "titleEn": "Quadratic functions and their extrema",
+      "category": "hs_math",
+      "field": "hs_analysis",
+      "level": 1,
+      "tags": [
+        "数学Ⅰ",
+        "2次関数",
+        "平方完成",
+        "頂点",
+        "最大・最小",
+        "場合分け"
+      ],
+      "description": "関数と定義域・値域、平方完成で頂点と軸を求め、グラフの平行移動・対称移動。定義域が限られたときの最大・最小と、軸が動く場合の場合分け。",
+      "formula": "y=a(x-p)^2+q",
+      "videoIds": [
+        "hs_math1_06_1",
+        "hs_math1_07_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs1_quadratic_equations",
+      "title": "2次方程式・判別式と2次不等式",
+      "titleEn": "Quadratic equations, discriminant and inequalities",
+      "category": "hs_math",
+      "field": "hs_algebra",
+      "level": 1,
+      "tags": [
+        "数学Ⅰ",
+        "2次方程式",
+        "解の公式",
+        "判別式",
+        "2次不等式"
+      ],
+      "description": "平方完成で解の公式を導き、判別式 $D=b^2-4ac$ で実数解の個数とグラフと $x$ 軸の共有点を調べる。グラフの上下で2次不等式を解き、すべての $x$ で成り立つ条件を求める。",
+      "formula": "x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}",
+      "videoIds": [
+        "hs_math1_08_1",
+        "hs_math1_09_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs1_trig_ratios",
+      "title": "三角比と正弦定理・余弦定理",
+      "titleEn": "Trigonometric ratios and the laws of sines and cosines",
+      "category": "hs_math",
+      "field": "hs_geometry",
+      "level": 1,
+      "tags": [
+        "数学Ⅰ",
+        "三角比",
+        "正弦定理",
+        "余弦定理",
+        "三角形の面積",
+        "図形の計量"
+      ],
+      "description": "直角三角形での三角比と単位円による $0^\\circ\\le\\theta\\le180^\\circ$ への拡張、相互関係。正弦定理（外接円）と余弦定理の証明、三角形の面積・内接円・円に内接する四角形・空間図形の計量。",
+      "formula": "\\frac{a}{\\sin A}=2R,\\quad a^2=b^2+c^2-2bc\\cos A",
+      "videoIds": [
+        "hs_math1_10_1",
+        "hs_math1_11_1",
+        "hs_math1_12_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs1_data_analysis",
+      "title": "データの分析（散らばり・相関・仮説検定の考え方）",
+      "titleEn": "Data analysis",
+      "category": "hs_math",
+      "field": "hs_stats",
+      "level": 1,
+      "tags": [
+        "数学Ⅰ",
+        "四分位数",
+        "箱ひげ図",
+        "分散",
+        "標準偏差",
+        "相関係数",
+        "仮説検定"
+      ],
+      "description": "度数分布とヒストグラム、代表値、四分位数と箱ひげ図、分散・標準偏差。散布図・共分散・相関係数（相関と因果の区別）、コイン投げの実験で仮説検定の考え方。",
+      "videoIds": [
+        "hs_math1_13_1",
+        "hs_math1_14_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs2_polynomials_identities",
+      "title": "二項定理・整式の除法・恒等式",
+      "titleEn": "Binomial theorem, polynomial division and identities",
+      "category": "hs_math",
+      "field": "hs_algebra",
+      "level": 1,
+      "tags": [
+        "数学Ⅱ",
+        "二項定理",
+        "パスカルの三角形",
+        "整式の除法",
+        "分数式",
+        "恒等式",
+        "部分分数分解"
+      ],
+      "description": "3次の乗法公式とパスカルの三角形・二項定理。整式の割り算 $A=BQ+R$ と分数式。恒等式の係数比較法・数値代入法、部分分数分解の係数決定、等式の証明。",
+      "formula": "(a+b)^n=\\sum_{r=0}^{n}{}_n\\mathrm C_r\\,a^{n-r}b^r",
+      "videoIds": [
+        "hs_math2_01_1",
+        "hs_math2_01_2",
+        "hs_math2_02_1",
+        "hs_math2_02_2",
+        "hs_math2_03_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs2_inequality_proof",
+      "title": "不等式の証明と相加平均・相乗平均",
+      "titleEn": "Proving inequalities and AM–GM",
+      "category": "hs_math",
+      "field": "hs_algebra",
+      "level": 1,
+      "tags": [
+        "数学Ⅱ",
+        "不等式の証明",
+        "相加平均",
+        "相乗平均",
+        "等号成立条件"
+      ],
+      "description": "$A-B>0$ を示す型、$(実数)^2\\ge0$ と平方完成、根号・絶対値を含む不等式、相加平均・相乗平均の関係と等号が成り立つ条件。",
+      "formula": "\\frac{a+b}{2}\\ge\\sqrt{ab}\\quad(a,b>0)",
+      "videoIds": [
+        "hs_math2_04_1",
+        "hs_math2_04_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs2_complex_equations",
+      "title": "複素数と高次方程式",
+      "titleEn": "Complex numbers and higher-degree equations",
+      "category": "hs_math",
+      "field": "hs_algebra",
+      "level": 1,
+      "tags": [
+        "数学Ⅱ",
+        "複素数",
+        "虚数",
+        "解と係数の関係",
+        "剰余の定理",
+        "因数定理",
+        "高次方程式"
+      ],
+      "description": "虚数単位 $i$ と複素数の四則、2次方程式の虚数解と判別式。解と係数の関係と対称式。剰余の定理・因数定理・組立除法で3次以上の方程式を解く。",
+      "formula": "\\alpha+\\beta=-\\frac ba,\\quad \\alpha\\beta=\\frac ca",
+      "videoIds": [
+        "hs_math2_05_1",
+        "hs_math2_06_1",
+        "hs_math2_07_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs2_coordinate_geometry",
+      "title": "図形と方程式（直線・円・軌跡と領域）",
+      "titleEn": "Coordinate geometry",
+      "category": "hs_math",
+      "field": "hs_geometry",
+      "level": 1,
+      "tags": [
+        "数学Ⅱ",
+        "内分点",
+        "直線の方程式",
+        "点と直線の距離",
+        "円の方程式",
+        "軌跡",
+        "領域"
+      ],
+      "description": "2点間の距離・内分点と外分点・重心、直線の方程式と平行・垂直条件、点と直線の距離。円の方程式と円と直線の位置関係、軌跡の求め方（アポロニウスの円）と不等式の表す領域。",
+      "formula": "d=\\frac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}",
+      "videoIds": [
+        "hs_math2_08_1",
+        "hs_math2_09_1",
+        "hs_math2_10_1",
+        "hs_math2_11_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs2_trig_functions",
+      "title": "三角関数（弧度法・グラフ・方程式）",
+      "titleEn": "Trigonometric functions",
+      "category": "hs_math",
+      "field": "hs_analysis",
+      "level": 1,
+      "tags": [
+        "数学Ⅱ",
+        "一般角",
+        "弧度法",
+        "三角関数",
+        "周期",
+        "グラフ"
+      ],
+      "description": "一般角と弧度法（$180^\\circ=\\pi$）、扇形の弧長と面積、単位円による三角関数の定義。$\\sin,\\cos,\\tan$ のグラフと周期・振幅・平行移動、三角関数の方程式・不等式。",
+      "videoIds": [
+        "hs_math2_12_1",
+        "hs_math2_13_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs2_trig_addition",
+      "title": "加法定理と三角関数の合成",
+      "titleEn": "Addition formulas and harmonic addition",
+      "category": "hs_math",
+      "field": "hs_analysis",
+      "level": 1,
+      "tags": [
+        "数学Ⅱ",
+        "加法定理",
+        "2倍角の公式",
+        "半角の公式",
+        "三角関数の合成"
+      ],
+      "description": "単位円上の2点間の距離を2通りに表して $\\cos(\\alpha-\\beta)$ を証明し、加法定理を導く。2倍角・半角の公式、三角関数の合成 $a\\sin\\theta+b\\cos\\theta=\\sqrt{a^2+b^2}\\sin(\\theta+\\alpha)$。",
+      "formula": "\\cos(\\alpha-\\beta)=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta",
+      "videoIds": [
+        "hs_math2_14_1",
+        "hs_math2_15_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs2_exp_log",
+      "title": "指数関数・対数関数",
+      "titleEn": "Exponential and logarithmic functions",
+      "category": "hs_math",
+      "field": "hs_analysis",
+      "level": 1,
+      "tags": [
+        "数学Ⅱ",
+        "指数の拡張",
+        "累乗根",
+        "指数関数",
+        "対数",
+        "底の変換",
+        "常用対数"
+      ],
+      "description": "指数を0・負の整数・有理数・実数へ拡張し、指数関数のグラフと方程式・不等式。対数の定義と性質・底の変換公式、対数関数のグラフ。常用対数で桁数を求める。",
+      "formula": "a^x=M\\iff x=\\log_a M",
+      "videoIds": [
+        "hs_math2_16_1",
+        "hs_math2_17_1",
+        "hs_math2_18_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs2_differential",
+      "title": "微分の考え（導関数・増減・極値）",
+      "titleEn": "Introduction to differentiation",
+      "category": "hs_math",
+      "field": "hs_analysis",
+      "level": 1,
+      "tags": [
+        "数学Ⅱ",
+        "平均変化率",
+        "微分係数",
+        "導関数",
+        "接線",
+        "増減表",
+        "極値"
+      ],
+      "description": "平均変化率から極限の考えで微分係数と接線の傾き、導関数 $(x^n)'=nx^{n-1}$。接線の方程式、導関数の符号と増減表・極値、区間での最大・最小と方程式・不等式への応用。",
+      "formula": "f'(a)=\\lim_{h\\to0}\\frac{f(a+h)-f(a)}{h}",
+      "videoIds": [
+        "hs_math2_19_1",
+        "hs_math2_20_1",
+        "hs_math2_21_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs2_integral",
+      "title": "積分の考え（定積分と面積）",
+      "titleEn": "Introduction to integration",
+      "category": "hs_math",
+      "field": "hs_analysis",
+      "level": 1,
+      "tags": [
+        "数学Ⅱ",
+        "不定積分",
+        "定積分",
+        "面積"
+      ],
+      "description": "微分の逆としての不定積分と積分定数、定積分 $[F(x)]_a^b$。曲線と $x$ 軸・2曲線の間の面積。",
+      "formula": "\\int_a^b f(x)\\,dx=F(b)-F(a)",
+      "videoIds": [
+        "hs_math2_22_1",
+        "hs_math2_23_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs3_functions_inverse",
+      "title": "分数関数・無理関数と逆関数・合成関数",
+      "titleEn": "Rational, irrational, inverse and composite functions",
+      "category": "hs_math",
+      "field": "hs_analysis",
+      "level": 1,
+      "tags": [
+        "数学Ⅲ",
+        "分数関数",
+        "無理関数",
+        "漸近線",
+        "逆関数",
+        "合成関数"
+      ],
+      "description": "分数関数 $y=k/(x-p)+q$ のグラフと漸近線、無理関数 $y=\\sqrt{ax+b}$。1対1の関数の逆関数（グラフは $y=x$ に関して対称）と合成関数。",
+      "videoIds": [
+        "hs_math3_01_1",
+        "hs_math3_01_2",
+        "hs_math3_02_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs3_differentiation",
+      "title": "微分法（いろいろな関数の導関数）",
+      "titleEn": "Differentiation of various functions",
+      "category": "hs_math",
+      "field": "hs_analysis",
+      "level": 1,
+      "tags": [
+        "数学Ⅲ",
+        "微分可能性",
+        "積の微分",
+        "合成関数の微分",
+        "逆関数の微分",
+        "ネイピア数",
+        "陰関数",
+        "媒介変数"
+      ],
+      "description": "微分可能なら連続（逆は不成立）、積・商・合成関数・逆関数の微分。加法定理と $\\lim\\sin x/x=1$ から $(\\sin x)'=\\cos x$、ネイピア数 $e$ と $(\\log x)'=1/x$・$(e^x)'=e^x$。高次導関数、陰関数・媒介変数表示の微分。",
+      "formula": "\\frac{dy}{dx}=\\frac{dy}{du}\\,\\frac{du}{dx}",
+      "videoIds": [
+        "hs_math3_07_1",
+        "hs_math3_07_2",
+        "hs_math3_08_1",
+        "hs_math3_08_2",
+        "hs_math3_09_1",
+        "hs_math3_09_2",
+        "hs_math3_10_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs3_derivative_applications",
+      "title": "微分法の応用（平均値の定理・グラフ・速度）",
+      "titleEn": "Applications of derivatives",
+      "category": "hs_math",
+      "field": "hs_analysis",
+      "level": 1,
+      "tags": [
+        "数学Ⅲ",
+        "接線",
+        "法線",
+        "平均値の定理",
+        "凹凸",
+        "変曲点",
+        "漸近線",
+        "速度",
+        "近似式"
+      ],
+      "description": "接線と法線、ロルの定理と平均値の定理。増減・極値と第2次導関数による凹凸・変曲点、漸近線を含むグラフのかき方。不等式の証明・実数解の個数・速度と加速度・近似式。",
+      "videoIds": [
+        "hs_math3_11_1",
+        "hs_math3_12_1",
+        "hs_math3_13_1",
+        "hs_math3_14_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs3_integration_methods",
+      "title": "積分法（置換積分・部分積分）",
+      "titleEn": "Integration techniques (high school)",
+      "category": "hs_math",
+      "field": "hs_analysis",
+      "level": 1,
+      "tags": [
+        "数学Ⅲ",
+        "不定積分",
+        "置換積分",
+        "部分積分",
+        "定積分"
+      ],
+      "description": "いろいろな関数の不定積分、合成関数の微分の逆としての置換積分、積の微分から導く部分積分。定積分の置換積分（区間も変える）と部分積分、$\\int_0^a\\sqrt{a^2-x^2}\\,dx=\\pi a^2/4$。",
+      "formula": "\\int f(x)g'(x)\\,dx=f(x)g(x)-\\int f'(x)g(x)\\,dx",
+      "videoIds": [
+        "hs_math3_15_1",
+        "hs_math3_16_1",
+        "hs_math3_17_1",
+        "hs_math3_18_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "hs3_integral_applications",
+      "title": "積分法の応用（区分求積・面積・体積・曲線の長さ）",
+      "titleEn": "Applications of integrals",
+      "category": "hs_math",
+      "field": "hs_analysis",
+      "level": 1,
+      "tags": [
+        "数学Ⅲ",
+        "区分求積法",
+        "面積",
+        "体積",
+        "回転体",
+        "曲線の長さ",
+        "道のり"
+      ],
+      "description": "定積分で表された関数の微分、区分求積法と数列の和の極限、定積分と不等式。面積（媒介変数表示を含む）、断面積と体積・回転体、曲線の長さと道のり。",
+      "formula": "\\lim_{n\\to\\infty}\\frac1n\\sum_{k=1}^{n}f\\Big(\\frac kn\\Big)=\\int_0^1 f(x)\\,dx",
+      "videoIds": [
+        "hs_math3_19_1",
+        "hs_math3_20_1",
+        "hs_math3_21_1",
+        "hs_math3_22_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "ma_counting",
+      "title": "場合の数（順列・組合せ）",
+      "titleEn": "Counting: permutations and combinations",
+      "category": "hs_math",
+      "field": "hs_stats",
+      "level": 1,
+      "tags": [
+        "数学A",
+        "集合の要素の個数",
+        "和の法則",
+        "積の法則",
+        "順列",
+        "円順列",
+        "組合せ"
+      ],
+      "description": "集合の要素の個数（もれなく・重複なく）、和の法則・積の法則、順列 ${}_n\\mathrm P_r$ と階乗、円順列・じゅず順列・重複順列、組合せ ${}_n\\mathrm C_r$、同じものを含む順列・組分け・最短経路。",
+      "formula": "{}_n\\mathrm C_r=\\frac{n!}{r!\\,(n-r)!}",
+      "videoIds": [
+        "math_a_01_1",
+        "math_a_01_2",
+        "math_a_02_1",
+        "math_a_02_2",
+        "math_a_03_1",
+        "math_a_03_2",
+        "math_a_04_1",
+        "math_a_04_2",
+        "math_a_05_1",
+        "math_a_05_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "ma_probability",
+      "title": "確率と独立な試行",
+      "titleEn": "Probability and independent trials",
+      "category": "hs_math",
+      "field": "hs_stats",
+      "level": 1,
+      "tags": [
+        "数学A",
+        "確率",
+        "排反事象",
+        "余事象",
+        "独立な試行",
+        "反復試行"
+      ],
+      "description": "試行と事象、同様に確からしいこと、和事象・積事象と排反事象の加法定理、余事象。独立な試行の確率は積、反復試行の確率と「少なくとも1回」。",
+      "formula": "{}_n\\mathrm C_r\\,p^r(1-p)^{n-r}",
+      "videoIds": [
+        "math_a_06_1",
+        "math_a_06_2",
+        "math_a_07_1",
+        "math_a_07_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "ma_conditional_probability",
+      "title": "条件付き確率",
+      "titleEn": "Conditional probability",
+      "category": "hs_math",
+      "field": "hs_stats",
+      "level": 1,
+      "tags": [
+        "数学A",
+        "条件付き確率",
+        "乗法定理",
+        "原因の確率",
+        "検査の陽性"
+      ],
+      "description": "「A が起こったとわかったときの B の確率」と乗法定理、くじ引きの公平さ。原因の確率を樹形図と人数の表で整理し、「陽性でも病気とは限らない」理由を見る。",
+      "formula": "P_A(B)=\\frac{P(A\\cap B)}{P(A)}",
+      "videoIds": [
+        "math_a_08_1",
+        "math_a_08_2",
+        "math_a_09_1",
+        "math_a_09_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "ma_triangle_properties",
+      "title": "三角形の性質（五心・チェバ・メネラウス）",
+      "titleEn": "Properties of triangles",
+      "category": "hs_math",
+      "field": "hs_geometry",
+      "level": 1,
+      "tags": [
+        "数学A",
+        "角の二等分線",
+        "外心",
+        "内心",
+        "重心",
+        "垂心",
+        "チェバの定理",
+        "メネラウスの定理"
+      ],
+      "description": "線分の内分・外分と角の二等分線の定理。外心・内心・重心・垂心の性質（重心は中線を $2:1$ に内分）。チェバの定理（面積比）とメネラウスの定理（平行線）。",
+      "videoIds": [
+        "math_a_10_1",
+        "math_a_10_2",
+        "math_a_11_1",
+        "math_a_11_2",
+        "math_a_12_1",
+        "math_a_12_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "ma_circle_properties",
+      "title": "円の性質と作図",
+      "titleEn": "Properties of circles and constructions",
+      "category": "hs_math",
+      "field": "hs_geometry",
+      "level": 1,
+      "tags": [
+        "数学A",
+        "円周角",
+        "円に内接する四角形",
+        "接弦定理",
+        "方べきの定理",
+        "作図"
+      ],
+      "description": "円周角の定理とその逆、円に内接する四角形、接線の長さ・接弦定理・方べきの定理、2つの円の位置関係と共通接線。定規とコンパスによる作図（内分点・$\\sqrt a$ の作図）。",
+      "videoIds": [
+        "math_a_13_1",
+        "math_a_13_2",
+        "math_a_14_1",
+        "math_a_14_2",
+        "math_a_15_1",
+        "math_a_15_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "ma_solid_figures",
+      "title": "空間図形と多面体",
+      "titleEn": "Solid figures and polyhedra",
+      "category": "hs_math",
+      "field": "hs_geometry",
+      "level": 1,
+      "tags": [
+        "数学A",
+        "空間図形",
+        "ねじれの位置",
+        "三垂線の定理",
+        "多面体",
+        "オイラーの多面体定理"
+      ],
+      "description": "空間の2直線の位置関係となす角、直線と平面の垂直、2平面のなす角。正多面体とオイラーの多面体定理 $v-e+f=2$。",
+      "videoIds": [
+        "math_a_16_1",
+        "math_a_16_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "ma_integers",
+      "title": "整数の性質（素因数分解・最大公約数・余り）",
+      "titleEn": "Integers: factorization, gcd and remainders",
+      "category": "hs_math",
+      "field": "hs_algebra",
+      "level": 1,
+      "tags": [
+        "数学A",
+        "約数",
+        "倍数",
+        "素因数分解",
+        "最大公約数",
+        "最小公倍数",
+        "余りによる分類"
+      ],
+      "description": "約数と倍数・倍数の判定法、素数と素因数分解（ただ1通り）と約数の個数。最大公約数・最小公倍数と互いに素、$ab=gl$。割り算の式 $a=bq+r$、余りの計算と余りによる整数の分類。",
+      "videoIds": [
+        "math_a_17_1",
+        "math_a_17_2",
+        "math_a_18_1",
+        "math_a_18_2",
+        "math_a_19_1",
+        "math_a_19_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "ma_euclid_diophantine",
+      "title": "ユークリッドの互除法と1次不定方程式",
+      "titleEn": "Euclidean algorithm and linear Diophantine equations",
+      "category": "hs_math",
+      "field": "hs_algebra",
+      "level": 1,
+      "tags": [
+        "数学A",
+        "ユークリッドの互除法",
+        "1次不定方程式",
+        "最大公約数"
+      ],
+      "description": "$a=bq+r$ のとき $a,b$ の最大公約数は $b,r$ の最大公約数に等しい理由と互除法（長方形を正方形で切り取る図）。互除法で1次不定方程式 $ax+by=c$ の整数解を求める。",
+      "videoIds": [
+        "math_a_20_1",
+        "math_a_20_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "ma_base_n",
+      "title": "n 進法",
+      "titleEn": "Base-n numeral systems",
+      "category": "hs_math",
+      "field": "hs_algebra",
+      "level": 1,
+      "tags": [
+        "数学A",
+        "n進法",
+        "2進法",
+        "位取り"
+      ],
+      "description": "10進法の位取りの意味、2進法・$n$ 進法の表し方。$n$ 進法から10進法へ（位の重みの和）、10進法から $n$ 進法へ（割り算の余りを下から読む）。",
+      "videoIds": [
+        "math_a_21_1",
+        "math_a_21_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "ma_math_activities",
+      "title": "座標・ゲーム・パズルと数学Aのまとめ",
+      "titleEn": "Coordinates, games and puzzles",
+      "category": "hs_math",
+      "field": "hs_geometry",
+      "level": 1,
+      "tags": [
+        "数学A",
+        "空間座標",
+        "石取りゲーム",
+        "パズル"
+      ],
+      "description": "平面の座標から空間の座標へ、座標空間の2点間の距離。石取りゲーム（後ろから考えて必ず勝てる数）などのパズルと、数学Aのまとめ。",
+      "videoIds": [
+        "math_a_22_1",
+        "math_a_22_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "mb_sequences",
+      "title": "等差数列・等比数列",
+      "titleEn": "Arithmetic and geometric sequences",
+      "category": "hs_math",
+      "field": "hs_analysis",
+      "level": 1,
+      "tags": [
+        "数学B",
+        "数列",
+        "等差数列",
+        "等比数列",
+        "数列の和"
+      ],
+      "description": "数列と一般項、等差数列の一般項と和（逆順に並べて足す）、等比数列の一般項と和（$S_n-rS_n$）。",
+      "formula": "S_n=\\frac{a(1-r^n)}{1-r}\\quad(r\\neq1)",
+      "videoIds": [
+        "math_b_01_1",
+        "math_b_01_2",
+        "math_b_02_1",
+        "math_b_02_2",
+        "math_b_03_1",
+        "math_b_03_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "mb_sigma_sums",
+      "title": "Σ と階差数列・いろいろな数列の和",
+      "titleEn": "Sigma notation and sums",
+      "category": "hs_math",
+      "field": "hs_analysis",
+      "level": 1,
+      "tags": [
+        "数学B",
+        "Σ",
+        "累乗の和",
+        "階差数列",
+        "部分分数"
+      ],
+      "description": "Σ 記号と性質、$\\sum k$・$\\sum k^2$・$\\sum k^3$（$(k+1)^3-k^3$ を足し合わせる証明）。階差数列と一般項、和 $S_n$ から一般項、部分分数で途中を消す和。",
+      "formula": "\\sum_{k=1}^{n}k^2=\\frac{n(n+1)(2n+1)}{6}",
+      "videoIds": [
+        "math_b_04_1",
+        "math_b_05_1",
+        "math_b_05_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "mb_recurrence",
+      "title": "漸化式",
+      "titleEn": "Recurrence relations",
+      "category": "hs_math",
+      "field": "hs_analysis",
+      "level": 1,
+      "tags": [
+        "数学B",
+        "漸化式",
+        "特性方程式",
+        "隣接3項間"
+      ],
+      "description": "漸化式は「前の項から次の項を決める規則」。等差型・等比型・階差型、$a_{n+1}=pa_n+q$ 型、逆数をとる型、$S_n$ を含む型、隣接3項間の漸化式。",
+      "formula": "a_{n+1}=pa_n+q",
+      "videoIds": [
+        "math_b_06_1",
+        "math_b_07_1",
+        "math_b_07_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "mb_induction",
+      "title": "数学的帰納法",
+      "titleEn": "Mathematical induction",
+      "category": "hs_math",
+      "field": "hs_analysis",
+      "level": 1,
+      "tags": [
+        "数学B",
+        "数学的帰納法",
+        "証明"
+      ],
+      "description": "ドミノ倒しのたとえ（$n=1$ で成立、$n=k$ で成り立てば $n=k+1$ でも成立）。等式・整数の性質・不等式・漸化式で決まる数列の一般項の証明。",
+      "videoIds": [
+        "math_b_08_1",
+        "math_b_08_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "mb_random_variables",
+      "title": "確率変数・期待値・分散",
+      "titleEn": "Random variables, expectation and variance",
+      "category": "hs_math",
+      "field": "hs_stats",
+      "level": 1,
+      "tags": [
+        "数学B",
+        "確率変数",
+        "確率分布",
+        "期待値",
+        "分散",
+        "標準偏差",
+        "独立"
+      ],
+      "description": "確率変数と確率分布、期待値 $E(X)$、分散 $V(X)=E(X^2)-\\{E(X)\\}^2$ と標準偏差、$aX+b$ の期待値・分散。同時分布、$E(X+Y)=E(X)+E(Y)$、独立なら $V(X+Y)=V(X)+V(Y)$。",
+      "formula": "V(X)=E(X^2)-\\{E(X)\\}^2",
+      "videoIds": [
+        "math_b_09_1",
+        "math_b_10_1",
+        "math_b_11_1"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "mb_binomial_normal",
+      "title": "二項分布と正規分布",
+      "titleEn": "Binomial and normal distributions",
+      "category": "hs_math",
+      "field": "hs_stats",
+      "level": 1,
+      "tags": [
+        "数学B",
+        "二項分布",
+        "正規分布",
+        "標準化",
+        "確率密度関数"
+      ],
+      "description": "反復試行の回数の分布 $B(n,p)$ と $E(X)=np$・$V(X)=npq$。連続型確率変数と確率密度関数、正規分布 $N(m,\\sigma^2)$ と標準化 $Z=(X-m)/\\sigma$、二項分布の正規分布による近似。",
+      "formula": "Z=\\frac{X-m}{\\sigma}",
+      "videoIds": [
+        "math_b_12_1",
+        "math_b_12_2",
+        "math_b_13_1",
+        "math_b_13_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "mb_statistical_inference",
+      "title": "標本調査・推定・仮説検定",
+      "titleEn": "Sampling, estimation and hypothesis testing",
+      "category": "hs_math",
+      "field": "hs_stats",
+      "level": 1,
+      "tags": [
+        "数学B",
+        "母集団",
+        "標本平均",
+        "信頼区間",
+        "仮説検定",
+        "有意水準"
+      ],
+      "description": "母集団と標本、標本平均の分布（期待値 $m$・標準偏差 $\\sigma/\\sqrt n$）。母平均の信頼度95%の信頼区間、帰無仮説・有意水準・棄却域による仮説検定。",
+      "formula": "\\bar X\\pm1.96\\frac{\\sigma}{\\sqrt n}",
+      "videoIds": [
+        "math_b_14_1",
+        "math_b_14_2",
+        "math_b_15_1",
+        "math_b_15_2",
+        "math_b_16_1",
+        "math_b_16_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "mb_math_society",
+      "title": "数学と社会生活（数理モデル）",
+      "titleEn": "Mathematics in society",
+      "category": "hs_math",
+      "field": "hs_stats",
+      "level": 1,
+      "tags": [
+        "数学B",
+        "数理モデル",
+        "漸化式",
+        "社会生活"
+      ],
+      "description": "現実の問題に仮定を置いて数式にし（数理モデル）、計算した結果を現実に戻して見直す流れ。増え方・減り方を漸化式で表す例。",
+      "videoIds": [
+        "math_b_17_1",
+        "math_b_17_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "mc_plane_vectors",
+      "title": "平面ベクトルと内積",
+      "titleEn": "Plane vectors and the dot product",
+      "category": "hs_math",
+      "field": "hs_geometry",
+      "level": 1,
+      "tags": [
+        "数学C",
+        "ベクトル",
+        "成分",
+        "内積",
+        "なす角",
+        "垂直条件"
+      ],
+      "description": "向きと大きさをもつ量としてのベクトル、和・差・実数倍、成分表示と大きさ、平行条件。内積 $a\\cdot b=|a||b|\\cos\\theta$ と成分表示（余弦定理による証明）、なす角・垂直条件、三角形の面積。",
+      "formula": "a\\cdot b=|a||b|\\cos\\theta=a_1b_1+a_2b_2",
+      "videoIds": [
+        "math_c_01_1",
+        "math_c_01_2",
+        "math_c_02_1",
+        "math_c_02_2",
+        "math_c_03_1",
+        "math_c_03_2",
+        "math_c_04_1",
+        "math_c_04_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "mc_vector_figures",
+      "title": "位置ベクトルとベクトル方程式",
+      "titleEn": "Position vectors and vector equations",
+      "category": "hs_math",
+      "field": "hs_geometry",
+      "level": 1,
+      "tags": [
+        "数学C",
+        "位置ベクトル",
+        "内分点",
+        "重心",
+        "ベクトル方程式",
+        "法線ベクトル"
+      ],
+      "description": "位置ベクトルと内分点・外分点・重心、3点が一直線上にある条件、2直線の交点（1次独立なので係数比較）。直線・円のベクトル方程式と媒介変数表示、法線ベクトル。",
+      "formula": "p=a+t\\,u",
+      "videoIds": [
+        "math_c_05_1",
+        "math_c_05_2",
+        "math_c_06_1",
+        "math_c_06_2",
+        "math_c_07_1",
+        "math_c_07_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "mc_space_vectors",
+      "title": "空間ベクトルと図形（直線・平面・球面）",
+      "titleEn": "Space vectors and figures",
+      "category": "hs_math",
+      "field": "hs_geometry",
+      "level": 1,
+      "tags": [
+        "数学C",
+        "空間座標",
+        "空間ベクトル",
+        "内積",
+        "四面体",
+        "平面の方程式",
+        "球面の方程式"
+      ],
+      "description": "座標空間と2点間の距離、空間ベクトルの成分と内積・両方に垂直なベクトル。点が平面上にある条件と四面体の問題。球面・空間の直線・平面の方程式。",
+      "videoIds": [
+        "math_c_08_1",
+        "math_c_08_2",
+        "math_c_09_1",
+        "math_c_09_2",
+        "math_c_10_1",
+        "math_c_10_2",
+        "math_c_11_1",
+        "math_c_11_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "mc_complex_plane",
+      "title": "複素数平面（極形式・ド・モアブルの定理）",
+      "titleEn": "The complex number plane",
+      "category": "hs_math",
+      "field": "hs_geometry",
+      "level": 1,
+      "tags": [
+        "数学C",
+        "複素数平面",
+        "極形式",
+        "偏角",
+        "ド・モアブルの定理",
+        "1のn乗根",
+        "回転"
+      ],
+      "description": "複素数を平面の点とみて共役・絶対値・和差を図示。極形式と積・商（絶対値をかけて偏角を足す）、回転。ド・モアブルの定理と 1 の $n$ 乗根、複素数で表す円・垂直二等分線・角。",
+      "formula": "(\\cos\\theta+i\\sin\\theta)^n=\\cos n\\theta+i\\sin n\\theta",
+      "videoIds": [
+        "math_c_12_1",
+        "math_c_12_2",
+        "math_c_13_1",
+        "math_c_13_2",
+        "math_c_14_1",
+        "math_c_14_2",
+        "math_c_15_1",
+        "math_c_15_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "mc_conic_sections",
+      "title": "2次曲線（放物線・楕円・双曲線）",
+      "titleEn": "Conic sections",
+      "category": "hs_math",
+      "field": "hs_geometry",
+      "level": 1,
+      "tags": [
+        "数学C",
+        "2次曲線",
+        "放物線",
+        "楕円",
+        "双曲線",
+        "焦点",
+        "準線",
+        "漸近線"
+      ],
+      "description": "円錐の切り口としての2次曲線。焦点と準線による放物線、2焦点からの距離の和が一定の楕円、差が一定の双曲線と漸近線。平行移動と直線との共有点・接線。",
+      "formula": "\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1",
+      "videoIds": [
+        "math_c_16_1",
+        "math_c_16_2",
+        "math_c_17_1",
+        "math_c_17_2",
+        "math_c_18_1",
+        "math_c_18_2",
+        "math_c_19_1",
+        "math_c_19_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "mc_parametric_polar",
+      "title": "媒介変数表示と極座標",
+      "titleEn": "Parametric equations and polar coordinates",
+      "category": "hs_math",
+      "field": "hs_geometry",
+      "level": 1,
+      "tags": [
+        "数学C",
+        "媒介変数表示",
+        "サイクロイド",
+        "極座標",
+        "極方程式"
+      ],
+      "description": "媒介変数表示（時刻 $t$ の点の位置）と媒介変数の消去、円・楕円・双曲線の媒介変数表示。極座標と直交座標の変換、極方程式で表す円・直線・2次曲線。",
+      "formula": "x=r\\cos\\theta,\\quad y=r\\sin\\theta",
+      "videoIds": [
+        "math_c_20_1",
+        "math_c_20_2",
+        "math_c_21_1",
+        "math_c_21_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    },
+    {
+      "id": "mc_matrices_graphs",
+      "title": "数学的な表現の工夫（行列・離散グラフ）",
+      "titleEn": "Mathematical representations: matrices and graphs",
+      "category": "hs_math",
+      "field": "hs_algebra",
+      "level": 1,
+      "tags": [
+        "数学C",
+        "行列",
+        "行列の積",
+        "離散グラフ",
+        "一筆書き"
+      ],
+      "description": "表を行列で表す（行列の和・実数倍・積と「価格×個数」の意味）、離散グラフ（頂点と辺・次数・一筆書きできる条件）。数学Cのまとめ。",
+      "videoIds": [
+        "math_c_22_1",
+        "math_c_22_2"
+      ],
+      "experimentIds": [],
+      "proofIds": [],
+      "resources": [],
+      "status": "published"
+    }
+  ]
+}

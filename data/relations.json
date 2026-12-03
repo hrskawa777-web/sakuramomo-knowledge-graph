@@ -1,0 +1,2006 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-03",
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "hs_calculus",
+      "target": "real_number_completeness",
+      "type": "prerequisite",
+      "description": "高校の極限を、上限と実数の連続性から厳密に作り直す",
+      "basis": "大学微分積分 schedule.json 第01回 prerequisite「高校数学Ⅲ（数列の極限・関数の極限）」"
+    },
+    {
+      "id": "rel_002",
+      "source": "hs3_integration_methods",
+      "target": "riemann_integral",
+      "type": "prerequisite",
+      "description": "高校の定積分の計算を、ダルブー和による定義から見直す",
+      "basis": "大学微分積分 schedule.json 第04回 prerequisite「高校数学Ⅲの積分」"
+    },
+    {
+      "id": "rel_003",
+      "source": "real_number_completeness",
+      "target": "epsilon_delta",
+      "type": "prerequisite",
+      "description": "ε-N 論法は実数の連続性の公理と同じ回で導入し、01b で ε-δ へ進む",
+      "basis": "大学微分積分 schedule.json 第01回 content（ε-N → ε-δ）、parts 01a中編・01b前編"
+    },
+    {
+      "id": "rel_004",
+      "source": "real_number_completeness",
+      "target": "bolzano_weierstrass_cauchy",
+      "type": "prerequisite",
+      "description": "B-W の定理は「山の補題＋単調有界数列の収束」で証明する",
+      "basis": "大学微分積分 schedule.json 第01回 content「部分列とボルツァーノ＝ワイエルシュトラスの定理（山の補題＋単調有界で証明）」"
+    },
+    {
+      "id": "rel_005",
+      "source": "real_number_completeness",
+      "target": "continuous_function",
+      "type": "prerequisite",
+      "description": "中間値の定理を上限（S={x | f(x)<0} の sup）で証明する",
+      "basis": "大学微分積分 schedule.json 第02回 content「中間値の定理（上限による証明）」"
+    },
+    {
+      "id": "rel_006",
+      "source": "epsilon_delta",
+      "target": "continuous_function",
+      "type": "prerequisite",
+      "description": "関数の連続性を ε-δ で定義する",
+      "basis": "大学微分積分 schedule.json 第02回 content「関数の連続性（ε-δ）」"
+    },
+    {
+      "id": "rel_007",
+      "source": "bolzano_weierstrass_cauchy",
+      "target": "continuous_function",
+      "type": "prerequisite",
+      "description": "最大値・最小値の定理とハイネ＝カントールの定理を B-W で証明する",
+      "basis": "大学微分積分 schedule.json 第01回 content「第02a回の最大値・最小値の定理で使う」、第02回 content"
+    },
+    {
+      "id": "rel_008",
+      "source": "continuous_function",
+      "target": "mean_value_theorem",
+      "type": "prerequisite",
+      "description": "ロルの定理の証明に最大値・最小値の定理を使う",
+      "basis": "大学微分積分 schedule.json parts 02b前編 content「ロルの定理（3つの仮定と最大値定理による証明）」"
+    },
+    {
+      "id": "rel_009",
+      "source": "mean_value_theorem",
+      "target": "taylor_theorem",
+      "type": "prerequisite",
+      "description": "ラグランジュ剰余をコーシーの平均値の定理で証明する",
+      "basis": "大学微分積分 schedule.json 第03回 content「テイラーの定理（ラグランジュ剰余、コーシーの平均値の定理による証明）」"
+    },
+    {
+      "id": "rel_010",
+      "source": "continuous_function",
+      "target": "riemann_integral",
+      "type": "prerequisite",
+      "description": "連続関数が積分可能であることの証明に一様連続（ハイネ＝カントール）を使う",
+      "basis": "大学微分積分 schedule.json 第02回 content「一様連続とハイネ＝カントールの定理（…第04a回で使う）」"
+    },
+    {
+      "id": "rel_011",
+      "source": "riemann_integral",
+      "target": "integration_techniques",
+      "type": "sequence",
+      "description": "基本定理で原始関数から定積分が求まるので、次に原始関数の求め方を学ぶ",
+      "basis": "大学微分積分 schedule.json 第04回 content（04a 基本定理 → 04b 部分分数分解・置換）"
+    },
+    {
+      "id": "rel_012",
+      "source": "riemann_integral",
+      "target": "improper_integral",
+      "type": "prerequisite",
+      "description": "広義積分はリーマン積分の極限として定義する",
+      "basis": "大学微分積分 schedule.json 第05回 prerequisite「第04回」"
+    },
+    {
+      "id": "rel_013",
+      "source": "improper_integral",
+      "target": "gaussian_integral",
+      "type": "example",
+      "description": "ガウス積分は収束する広義積分の代表例（第05回で紹介）",
+      "basis": "大学微分積分 schedule.json 第05回 content「ガウス積分 ∫e^(−x²)dx=√π…の紹介（証明は第11回）」"
+    },
+    {
+      "id": "rel_014",
+      "source": "improper_integral",
+      "target": "gamma_beta",
+      "type": "prerequisite",
+      "description": "ガンマ関数は広義積分で定義され、s>0 で収束する",
+      "basis": "大学微分積分 schedule.json 第05回 content「ガンマ関数 Γ(s)=∫₀^∞ x^(s−1)e^(−x)dx の収束（s>0）」"
+    },
+    {
+      "id": "rel_015",
+      "source": "improper_integral",
+      "target": "series_convergence",
+      "type": "prerequisite",
+      "description": "正項級数の比較判定は広義積分の比較判定法と同じ考え方（積分判定）",
+      "basis": "大学微分積分 schedule.json 第06回 prerequisite「第03〜05回」・content「正項級数の比較・比・根判定法」"
+    },
+    {
+      "id": "rel_016",
+      "source": "series_convergence",
+      "target": "uniform_convergence",
+      "type": "prerequisite",
+      "description": "M 判定法は数値級数（例 Σ1/n²）の収束に帰着させる",
+      "basis": "大学微分積分 schedule.json 第06回 content「ワイエルシュトラスの M 判定法（例 Σ sin(nx)/n² ≦ Σ1/n²=π²/6）」"
+    },
+    {
+      "id": "rel_017",
+      "source": "uniform_convergence",
+      "target": "power_series",
+      "type": "prerequisite",
+      "description": "収束円の内側の閉区間で一様収束するので項別微分・項別積分ができる",
+      "basis": "大学微分積分 schedule.json 第06回 content「収束円の内側の閉区間での一様収束、項別微分・項別積分の応用」"
+    },
+    {
+      "id": "rel_018",
+      "source": "taylor_theorem",
+      "target": "power_series",
+      "type": "extension",
+      "description": "log(1+x) の −1<x<0 での展開を、項別積分で回収する",
+      "basis": "大学微分積分 schedule.json 第03回 content「−1<x<0 は第06回の項別積分で回収」、第06回 content"
+    },
+    {
+      "id": "rel_019",
+      "source": "uniform_convergence",
+      "target": "continuous_function",
+      "type": "related",
+      "description": "至る所微分不可能な連続関数（ワイエルシュトラス関数）を M 判定法で作る",
+      "basis": "大学微分積分 schedule.json 第02回 review④・第06回 content「第02回の回収」"
+    },
+    {
+      "id": "rel_020",
+      "source": "epsilon_delta",
+      "target": "total_differential",
+      "type": "prerequisite",
+      "description": "多変数の極限・連続を ε-δ（ユークリッド距離）で定義する",
+      "basis": "大学微分積分 schedule.json 第07回 prerequisite「第01〜02回」"
+    },
+    {
+      "id": "rel_021",
+      "source": "total_differential",
+      "target": "chain_rule_taylor",
+      "type": "prerequisite",
+      "description": "連鎖律は全微分可能性を仮定する（偏微分可能だけでは不可）",
+      "basis": "大学微分積分 schedule.json 第08回 content・prerequisite「第07回」"
+    },
+    {
+      "id": "rel_022",
+      "source": "taylor_theorem",
+      "target": "chain_rule_taylor",
+      "type": "prerequisite",
+      "description": "多変数のテイラーの定理は1変数に帰着させて証明する",
+      "basis": "大学微分積分 schedule.json 第08回 content「多変数のテイラーの定理（1変数に帰着）」・prerequisite「第03回」"
+    },
+    {
+      "id": "rel_023",
+      "source": "chain_rule_taylor",
+      "target": "extrema_lagrange",
+      "type": "prerequisite",
+      "description": "極値の判定にヘッセ行列（2次の項）を使う",
+      "basis": "大学微分積分 schedule.json 第09回 prerequisite「第08回」"
+    },
+    {
+      "id": "rel_024",
+      "source": "riemann_integral",
+      "target": "multiple_integral",
+      "type": "prerequisite",
+      "description": "2重積分もダルブー和で定義する",
+      "basis": "大学微分積分 schedule.json 第10回 content「長方形上の2重積分（ダルブー和）」・prerequisite「第04回」"
+    },
+    {
+      "id": "rel_025",
+      "source": "total_differential",
+      "target": "multiple_integral",
+      "type": "prerequisite",
+      "description": "R^n の集合（面積確定な集合・境界）の扱いを使う",
+      "basis": "大学微分積分 schedule.json 第10回 prerequisite「第07回」"
+    },
+    {
+      "id": "rel_026",
+      "source": "multiple_integral",
+      "target": "change_of_variables",
+      "type": "prerequisite",
+      "description": "変数変換公式は重積分の公式",
+      "basis": "大学微分積分 schedule.json 第11回 prerequisite「第10回」"
+    },
+    {
+      "id": "rel_027",
+      "source": "change_of_variables",
+      "target": "gaussian_integral",
+      "type": "application",
+      "description": "極座標に変換してガウス積分を証明する（広義2重積分を使う）",
+      "basis": "大学微分積分 schedule.json 第11回 content「ガウス積分の証明（…(∫e^(−x²))²=∫∫e^(−r²) r dr dθ=π）」"
+    },
+    {
+      "id": "rel_028",
+      "source": "multiple_integral",
+      "target": "gaussian_integral",
+      "type": "prerequisite",
+      "description": "広義2重積分（増加列による近似）がガウス積分の証明に要る",
+      "basis": "大学微分積分 schedule.json 第10回 content「広義2重積分（…第11a回のガウス積分で使う）」"
+    },
+    {
+      "id": "rel_029",
+      "source": "change_of_variables",
+      "target": "gamma_beta",
+      "type": "application",
+      "description": "B(p,q)=Γ(p)Γ(q)/Γ(p+q) を変数変換で証明する（第05回の回収）",
+      "basis": "大学微分積分 schedule.json 第11回 content「B(p,q)=Γ(p)Γ(q)/Γ(p+q) の証明（第05回の回収）」"
+    },
+    {
+      "id": "rel_030",
+      "source": "uniform_convergence",
+      "target": "parametric_integral",
+      "type": "prerequisite",
+      "description": "広義積分で積分記号下の微分をするには一様収束（または優関数）が要る",
+      "basis": "大学微分積分 schedule.json 第12回 content「広義積分では一様収束または優関数が仮定」"
+    },
+    {
+      "id": "rel_031",
+      "source": "improper_integral",
+      "target": "parametric_integral",
+      "type": "extension",
+      "description": "第05回で紹介したディリクレ積分を、パラメータ付き積分で回収する",
+      "basis": "大学微分積分 schedule.json 第05回 content「ディリクレ積分は第12回で回収」、第12回 content"
+    },
+    {
+      "id": "rel_032",
+      "source": "riemann_integral",
+      "target": "ode_intro",
+      "type": "prerequisite",
+      "description": "変数分離形・1階線形は積分で解く",
+      "basis": "大学微分積分 schedule.json 第12回 content「変数分離形 y′=xy → e^(x²/2)、1階線形 y′+y=x、積分因子」"
+    },
+    {
+      "id": "rel_033",
+      "source": "ode_intro",
+      "target": "calculus_map",
+      "type": "sequence",
+      "description": "シリーズ最後の本で全体の地図と総合問題",
+      "basis": "大学微分積分 schedule.json 第12b回 parts（前編・中編 → 後編）"
+    },
+    {
+      "id": "rel_034",
+      "source": "linear_algebra_matrix",
+      "target": "total_differential",
+      "type": "prerequisite",
+      "description": "全微分は線形写像（ヤコビ行列）による一次近似",
+      "basis": "大学微分積分 schedule.json 第07回 prerequisite「線型代数（行列と線形写像）」"
+    },
+    {
+      "id": "rel_035",
+      "source": "linear_algebra_matrix",
+      "target": "change_of_variables",
+      "type": "prerequisite",
+      "description": "1次変換の面積拡大率 |det A| が変数変換公式の出発点",
+      "basis": "大学微分積分 schedule.json 第11回 content「1次変換による面積の拡大率 |det A|（線型代数 第09回）」・prerequisite「線型代数 第09回（行列式）」"
+    },
+    {
+      "id": "rel_036",
+      "source": "linear_algebra_matrix",
+      "target": "eigen_quadratic_form",
+      "type": "prerequisite",
+      "description": "固有値は特性多項式 det(A−λI) で求める",
+      "basis": "線型代数 schedule.json 第10回 prerequisite「第8〜9回」"
+    },
+    {
+      "id": "rel_037",
+      "source": "eigen_quadratic_form",
+      "target": "chain_rule_taylor",
+      "type": "prerequisite",
+      "description": "ヘッセ行列が定める2次形式を使う",
+      "basis": "大学微分積分 schedule.json 第08回 prerequisite「線型代数 第12回（二次形式）」"
+    },
+    {
+      "id": "rel_038",
+      "source": "eigen_quadratic_form",
+      "target": "extrema_lagrange",
+      "type": "prerequisite",
+      "description": "ヘッセ行列の固有値（正定値・負定値・不定）で極値を判定する",
+      "basis": "大学微分積分 schedule.json 第09回 content・prerequisite「線型代数 第10〜12回（固有値・二次形式）」"
+    },
+    {
+      "id": "rel_039",
+      "source": "total_differential",
+      "target": "vector_analysis",
+      "type": "prerequisite",
+      "description": "方向微分 ∇f·u と勾配はベクトル解析の出発点",
+      "basis": "ベクトル解析 schedule.json 第03回 prerequisite「偏微分」・content「方向微分 D_u f=∇f·u」"
+    },
+    {
+      "id": "rel_040",
+      "source": "multiple_integral",
+      "target": "vector_analysis",
+      "type": "prerequisite",
+      "description": "グリーンの定理・ガウスの発散定理は重積分・3重積分で書かれる",
+      "basis": "ベクトル解析 schedule.json 第08回 prerequisite「重積分」・第10回 prerequisite「三重積分」"
+    },
+    {
+      "id": "rel_041",
+      "source": "change_of_variables",
+      "target": "vector_analysis",
+      "type": "prerequisite",
+      "description": "面積分は重積分の変数変換を使い、円柱・球座標で grad・div を書く",
+      "basis": "ベクトル解析 schedule.json 第09回 prerequisite「重積分の変数変換」・第12回 content"
+    },
+    {
+      "id": "rel_042",
+      "source": "riemann_integral",
+      "target": "fourier_analysis",
+      "type": "prerequisite",
+      "description": "フーリエ係数は定積分（関数の内積）で計算する",
+      "basis": "フーリエ解析 schedule.json 第02回 prerequisite「定積分・部分積分」"
+    },
+    {
+      "id": "rel_043",
+      "source": "improper_integral",
+      "target": "fourier_analysis",
+      "type": "prerequisite",
+      "description": "フーリエ変換は無限区間の広義積分",
+      "basis": "フーリエ解析 schedule.json 第06回 prerequisite「広義積分」"
+    },
+    {
+      "id": "rel_044",
+      "source": "multiple_integral",
+      "target": "fourier_analysis",
+      "type": "prerequisite",
+      "description": "畳み込み定理の証明で積分の順序を交換する（フビニ）",
+      "basis": "フーリエ解析 schedule.json 第08回 prerequisite「積分の順序交換」"
+    },
+    {
+      "id": "rel_045",
+      "source": "ode_intro",
+      "target": "fourier_analysis",
+      "type": "extension",
+      "description": "変数分離の考え方を偏微分方程式（熱方程式）へ広げ、フーリエ級数で解く",
+      "basis": "フーリエ解析 schedule.json 第12回 content「変数分離、フーリエ級数による熱方程式の解」"
+    },
+    {
+      "id": "rel_046",
+      "source": "total_differential",
+      "target": "complex_analysis",
+      "type": "prerequisite",
+      "description": "コーシー＝リーマン方程式は実部・虚部の偏微分の関係",
+      "basis": "複素関数 schedule.json 第03回 prerequisite「偏微分」"
+    },
+    {
+      "id": "rel_047",
+      "source": "power_series",
+      "target": "complex_analysis",
+      "type": "extension",
+      "description": "収束半径の理由（1/(1+x²) は ±i で決まる）は複素数で初めて見える",
+      "basis": "複素関数 schedule.json 第08回 content「コーシー＝アダマールの公式…実数では見えない収束半径の理由（1/(1+x²) は ±i）」"
+    },
+    {
+      "id": "rel_048",
+      "source": "vector_analysis",
+      "target": "complex_analysis",
+      "type": "prerequisite",
+      "description": "コーシーの積分定理をグリーンの定理で証明する",
+      "basis": "複素関数 schedule.json 第06回 prerequisite「グリーンの定理（ベクトル解析シリーズ）」"
+    },
+    {
+      "id": "rel_049",
+      "source": "parametric_integral",
+      "target": "complex_analysis",
+      "type": "related",
+      "description": "同じディリクレ積分 ∫sin x/x dx=π/2 を、パラメータ付き積分と留数定理の2通りで求める",
+      "basis": "大学微分積分 schedule.json 第12回 content、複素関数 schedule.json 第11回 content「∫₀^∞ sin x/x dx=π/2（へこませた経路）」"
+    },
+    {
+      "id": "rel_050",
+      "source": "improper_integral",
+      "target": "riemann_zeta",
+      "type": "prerequisite",
+      "description": "ζ(s) が s>1 で収束する理由は ∫x^(−s)dx との面積比較",
+      "basis": "大学微分積分 schedule.json 第05回 content「∫₁^∞ x^(−p)dx の収束条件」、不思議な数学 schedule.json 第03回 content「s > 1 で収束する理由（面積との比較）」"
+    },
+    {
+      "id": "rel_051",
+      "source": "series_convergence",
+      "target": "riemann_zeta",
+      "type": "prerequisite",
+      "description": "ζ(s) は正項級数。比較判定で収束を確かめる",
+      "basis": "不思議な数学 schedule.json 第03回 content「ζ(s) の定義（s > 1 の実数）」"
+    },
+    {
+      "id": "rel_052",
+      "source": "taylor_theorem",
+      "target": "riemann_zeta",
+      "type": "related",
+      "description": "sin x の展開の x² の係数を比べて ζ(2)=π²/6（バーゼル問題）",
+      "basis": "不思議な数学 schedule.json 第04回 content「x² の係数を比べて 1/6 = (1 + 1/4 + 1/9 + …)/π²」"
+    },
+    {
+      "id": "rel_053",
+      "source": "gamma_beta",
+      "target": "riemann_zeta",
+      "type": "related",
+      "description": "ゼータ関数の関数等式に Γ(1−s) が現れる",
+      "basis": "不思議な数学 schedule.json 第08回 content「関数等式 ζ(s) = 2ˢ π^(s−1) sin(πs/2) Γ(1−s) ζ(1−s)」"
+    },
+    {
+      "id": "rel_054",
+      "source": "complex_analysis",
+      "target": "riemann_zeta",
+      "type": "prerequisite",
+      "description": "解析接続の一意性は一致の定理（正則関数）による",
+      "basis": "不思議な数学 schedule.json 第06回 content「正則な関数の延ばし方は1通り（一致の定理）」、複素関数 第08回 content「一致の定理」"
+    },
+    {
+      "id": "rel_055",
+      "source": "taylor_theorem",
+      "target": "special_relativity",
+      "type": "application",
+      "description": "(1+x)^α の展開で、日常の速さでは相対論の式がふつうの式に近づくことを確かめる",
+      "basis": "大学微分積分 schedule.json 第03回 content「(1+x)^α」、物理 schedule.json R06 content「日常の速度での近似」"
+    },
+    {
+      "id": "rel_056",
+      "source": "calculus_map",
+      "target": "linear_algebra_matrix",
+      "type": "related",
+      "description": "シリーズの地図：線型代数との対応",
+      "basis": "大学微分積分 schedule.json 第12回 content「全シリーズの地図（線型代数・複素関数・フーリエ解析・Vector解析・物理との対応）」"
+    },
+    {
+      "id": "rel_057",
+      "source": "calculus_map",
+      "target": "complex_analysis",
+      "type": "related",
+      "description": "シリーズの地図：複素関数との対応",
+      "basis": "大学微分積分 schedule.json 第12回 content「全シリーズの地図」"
+    },
+    {
+      "id": "rel_058",
+      "source": "calculus_map",
+      "target": "fourier_analysis",
+      "type": "related",
+      "description": "シリーズの地図：フーリエ解析との対応",
+      "basis": "大学微分積分 schedule.json 第12回 content「全シリーズの地図」"
+    },
+    {
+      "id": "rel_059",
+      "source": "calculus_map",
+      "target": "vector_analysis",
+      "type": "related",
+      "description": "シリーズの地図：ベクトル解析との対応",
+      "basis": "大学微分積分 schedule.json 第12回 content「全シリーズの地図」"
+    },
+    {
+      "id": "rel_060",
+      "source": "calculus_map",
+      "target": "special_relativity",
+      "type": "related",
+      "description": "シリーズの地図：物理との対応",
+      "basis": "大学微分積分 schedule.json 第12回 content「全シリーズの地図」"
+    },
+    {
+      "id": "rel_101",
+      "source": "la_vectors_linear_systems",
+      "target": "linear_algebra_matrix",
+      "type": "prerequisite",
+      "description": "線形結合と連立方程式から、行列を線形写像として読む",
+      "basis": "線型代数 schedule.json 第03回 prerequisite「第1〜2回」"
+    },
+    {
+      "id": "rel_102",
+      "source": "linear_algebra_matrix",
+      "target": "vector_space_basis",
+      "type": "prerequisite",
+      "description": "数ベクトルと行列の計算を、公理的なベクトル空間へ一般化する",
+      "basis": "線型代数 schedule.json 第05回 prerequisite「第1〜3回」"
+    },
+    {
+      "id": "rel_103",
+      "source": "la_vectors_linear_systems",
+      "target": "vector_space_basis",
+      "type": "prerequisite",
+      "description": "一次独立の判定に掃き出し法を使う",
+      "basis": "線型代数 schedule.json 第06回 prerequisite「第2回、第5回」"
+    },
+    {
+      "id": "rel_104",
+      "source": "vector_space_basis",
+      "target": "kernel_image_rank",
+      "type": "prerequisite",
+      "description": "核の基底を延長して次元定理を証明する",
+      "basis": "線型代数 schedule.json 第07回 prerequisite「第3回、第6回」・content「核の基底の延長」"
+    },
+    {
+      "id": "rel_105",
+      "source": "linear_algebra_matrix",
+      "target": "kernel_image_rank",
+      "type": "prerequisite",
+      "description": "線形写像の核と像を考える",
+      "basis": "線型代数 schedule.json 第07回 prerequisite「第3回」"
+    },
+    {
+      "id": "rel_106",
+      "source": "kernel_image_rank",
+      "target": "change_of_basis",
+      "type": "prerequisite",
+      "description": "一般の基底で線形写像を行列表示する",
+      "basis": "線型代数 schedule.json 第08回 prerequisite「第3回、第6〜7回」"
+    },
+    {
+      "id": "rel_107",
+      "source": "linear_algebra_matrix",
+      "target": "determinant",
+      "type": "prerequisite",
+      "description": "逆行列・正則性を行列式で判定する",
+      "basis": "線型代数 schedule.json 第09回 prerequisite「第4回、第7回」・content「det A≠0 ⇔ 正則」"
+    },
+    {
+      "id": "rel_108",
+      "source": "change_of_basis",
+      "target": "eigen_quadratic_form",
+      "type": "prerequisite",
+      "description": "相似不変量として特性多項式を扱う",
+      "basis": "線型代数 schedule.json 第10回 prerequisite「第8〜9回」・content「特性多項式と相似不変性」"
+    },
+    {
+      "id": "rel_109",
+      "source": "determinant",
+      "target": "eigen_quadratic_form",
+      "type": "prerequisite",
+      "description": "固有値を特性多項式 det(A−λI) から求める",
+      "basis": "線型代数 schedule.json 第10回 prerequisite「第8〜9回」"
+    },
+    {
+      "id": "rel_110",
+      "source": "vector_space_basis",
+      "target": "inner_product_orthogonal",
+      "type": "prerequisite",
+      "description": "基底を正規直交基底に取り直す",
+      "basis": "線型代数 schedule.json 第11回 prerequisite「第6〜7回」"
+    },
+    {
+      "id": "rel_111",
+      "source": "inner_product_orthogonal",
+      "target": "eigen_quadratic_form",
+      "type": "prerequisite",
+      "description": "実対称行列の直交対角化（スペクトル定理）",
+      "basis": "線型代数 schedule.json 第12回 prerequisite「第10〜11回」"
+    },
+    {
+      "id": "rel_112",
+      "source": "determinant",
+      "target": "change_of_variables",
+      "type": "prerequisite",
+      "description": "1次変換の面積の拡大率 |det A| がヤコビアンになる",
+      "basis": "大学微分積分 schedule.json 第11回 prerequisite「線型代数 第09回（行列式）」・content「|det A|」"
+    },
+    {
+      "id": "rel_113",
+      "source": "determinant",
+      "target": "va_vector_products",
+      "type": "prerequisite",
+      "description": "スカラー三重積を3×3の行列式で表す",
+      "basis": "ベクトル解析 schedule.json 第01回 prerequisite「2×2・3×3 行列式（線型代数 第9回程度）」"
+    },
+    {
+      "id": "rel_114",
+      "source": "inner_product_orthogonal",
+      "target": "fourier_series",
+      "type": "related",
+      "description": "関数の内積と直交性（有限次元の内積空間との対応）",
+      "basis": "フーリエ解析 schedule.json 第02回 content「関数の内積、三角関数の直交性」、線型代数 schedule.json 第11回 content「内積の公理・正規直交基底」"
+    },
+    {
+      "id": "rel_115",
+      "source": "va_vector_products",
+      "target": "space_curves",
+      "type": "prerequisite",
+      "description": "外積・内積の微分公式で曲線の性質を調べる",
+      "basis": "ベクトル解析 schedule.json 第02回 prerequisite「第1回」・content「積の微分公式（内積・外積）」"
+    },
+    {
+      "id": "rel_116",
+      "source": "space_curves",
+      "target": "gradient",
+      "type": "prerequisite",
+      "description": "曲線に沿った変化から方向微分へ",
+      "basis": "ベクトル解析 schedule.json 第03回 prerequisite「第1〜2回」"
+    },
+    {
+      "id": "rel_117",
+      "source": "total_differential",
+      "target": "gradient",
+      "type": "prerequisite",
+      "description": "偏微分・全微分可能性から勾配と方向微分を定義する",
+      "basis": "ベクトル解析 schedule.json 第03回 prerequisite「偏微分」・content「方向微分 D_u f=∇f·u」"
+    },
+    {
+      "id": "rel_118",
+      "source": "gradient",
+      "target": "divergence_curl",
+      "type": "prerequisite",
+      "description": "ナブラ演算子を内積・外積に使って発散・回転を作る",
+      "basis": "ベクトル解析 schedule.json 第04回 prerequisite「第3回」"
+    },
+    {
+      "id": "rel_119",
+      "source": "space_curves",
+      "target": "line_integral_conservative",
+      "type": "prerequisite",
+      "description": "曲線のパラメータ表示に沿って積分する",
+      "basis": "ベクトル解析 schedule.json 第06回 prerequisite「第2〜4回、置換積分」"
+    },
+    {
+      "id": "rel_120",
+      "source": "gradient",
+      "target": "line_integral_conservative",
+      "type": "prerequisite",
+      "description": "勾配場の線積分は端点の値の差",
+      "basis": "ベクトル解析 schedule.json 第07回 content「∫∇f·dr=f(B)−f(A)」"
+    },
+    {
+      "id": "rel_121",
+      "source": "line_integral_conservative",
+      "target": "green_theorem",
+      "type": "prerequisite",
+      "description": "閉曲線に沿った線積分を領域の積分に直す",
+      "basis": "ベクトル解析 schedule.json 第08回 prerequisite「第6〜7回、重積分」"
+    },
+    {
+      "id": "rel_122",
+      "source": "multiple_integral",
+      "target": "green_theorem",
+      "type": "prerequisite",
+      "description": "縦線・横線領域の重積分で証明する",
+      "basis": "ベクトル解析 schedule.json 第08回 prerequisite「重積分」"
+    },
+    {
+      "id": "rel_123",
+      "source": "va_vector_products",
+      "target": "surface_integral",
+      "type": "prerequisite",
+      "description": "法線 r_u×r_v と面積要素 |r_u×r_v|",
+      "basis": "ベクトル解析 schedule.json 第09回 prerequisite「第1・2・8回」・content「接ベクトル r_u, r_v と法線 r_u×r_v」"
+    },
+    {
+      "id": "rel_124",
+      "source": "change_of_variables",
+      "target": "surface_integral",
+      "type": "prerequisite",
+      "description": "パラメータによらないこと（変数変換）",
+      "basis": "ベクトル解析 schedule.json 第09回 prerequisite「重積分の変数変換」"
+    },
+    {
+      "id": "rel_125",
+      "source": "divergence_curl",
+      "target": "gauss_divergence_theorem",
+      "type": "prerequisite",
+      "description": "発散の体積積分＝境界を出る流束",
+      "basis": "ベクトル解析 schedule.json 第10回 prerequisite「第4・9回、三重積分」"
+    },
+    {
+      "id": "rel_126",
+      "source": "surface_integral",
+      "target": "gauss_divergence_theorem",
+      "type": "prerequisite",
+      "description": "流束（面積分）を発散の体積積分で計算する",
+      "basis": "ベクトル解析 schedule.json 第10回 prerequisite「第4・9回」"
+    },
+    {
+      "id": "rel_127",
+      "source": "green_theorem",
+      "target": "stokes_theorem",
+      "type": "prerequisite",
+      "description": "グラフ曲面の場合をグリーンの定理へ帰着して証明",
+      "basis": "ベクトル解析 schedule.json 第11回 prerequisite「第7・8・9回」・content「グリーンの定理へ帰着」"
+    },
+    {
+      "id": "rel_128",
+      "source": "surface_integral",
+      "target": "stokes_theorem",
+      "type": "prerequisite",
+      "description": "回転の面積分",
+      "basis": "ベクトル解析 schedule.json 第11回 prerequisite「第7・8・9回」"
+    },
+    {
+      "id": "rel_129",
+      "source": "line_integral_conservative",
+      "target": "stokes_theorem",
+      "type": "extension",
+      "description": "単連結領域で rot F=0 ⇒ 保存場（第7回の回収）",
+      "basis": "ベクトル解析 schedule.json 第11回 content「単連結領域で rot F=0 ⇒ 保存場（第7回の回収）」"
+    },
+    {
+      "id": "rel_130",
+      "source": "gauss_divergence_theorem",
+      "target": "vector_analysis",
+      "type": "prerequisite",
+      "description": "積分定理でマクスウェル方程式の積分形と微分形を結ぶ",
+      "basis": "ベクトル解析 schedule.json 第12回 prerequisite「第1〜11回」・content「マクスウェル方程式の積分形 ⇔ 微分形（発散定理・ストークスの定理）」"
+    },
+    {
+      "id": "rel_131",
+      "source": "stokes_theorem",
+      "target": "vector_analysis",
+      "type": "prerequisite",
+      "description": "積分定理でマクスウェル方程式の積分形と微分形を結ぶ",
+      "basis": "ベクトル解析 schedule.json 第12回 prerequisite「第1〜11回」"
+    },
+    {
+      "id": "rel_132",
+      "source": "mc_space_vectors",
+      "target": "va_vector_products",
+      "type": "prerequisite",
+      "description": "高校の空間ベクトル（成分・内積）から外積へ",
+      "basis": "ベクトル解析 schedule.json 第01回 prerequisite「高校のベクトル」、数学C schedule.json 第08〜09回 content"
+    },
+    {
+      "id": "rel_133",
+      "source": "fourier_analysis",
+      "target": "fourier_series",
+      "type": "prerequisite",
+      "description": "波の重ね合わせの係数を直交性で求める",
+      "basis": "フーリエ解析 schedule.json 第02回 prerequisite「第1回・定積分・部分積分」"
+    },
+    {
+      "id": "rel_134",
+      "source": "integration_techniques",
+      "target": "fourier_series",
+      "type": "prerequisite",
+      "description": "部分積分でフーリエ係数を計算する",
+      "basis": "フーリエ解析 schedule.json 第02回 prerequisite「定積分・部分積分」"
+    },
+    {
+      "id": "rel_135",
+      "source": "fourier_series",
+      "target": "fourier_convergence_gibbs",
+      "type": "prerequisite",
+      "description": "具体的なフーリエ級数がどこへ収束するか",
+      "basis": "フーリエ解析 schedule.json 第04回 prerequisite「第3回・極限」"
+    },
+    {
+      "id": "rel_136",
+      "source": "fourier_series",
+      "target": "complex_fourier_parseval",
+      "type": "prerequisite",
+      "description": "実フーリエ級数をオイラーの公式で複素形にする",
+      "basis": "フーリエ解析 schedule.json 第05回 prerequisite「第2〜4回・複素数」"
+    },
+    {
+      "id": "rel_137",
+      "source": "fourier_convergence_gibbs",
+      "target": "complex_fourier_parseval",
+      "type": "prerequisite",
+      "description": "収束の議論のうえでエネルギーの等式を扱う",
+      "basis": "フーリエ解析 schedule.json 第05回 prerequisite「第2〜4回」"
+    },
+    {
+      "id": "rel_138",
+      "source": "complex_fourier_parseval",
+      "target": "fourier_transform",
+      "type": "prerequisite",
+      "description": "周期を延ばす極限で級数から変換へ",
+      "basis": "フーリエ解析 schedule.json 第06回 prerequisite「第5回・広義積分」"
+    },
+    {
+      "id": "rel_139",
+      "source": "improper_integral",
+      "target": "fourier_transform",
+      "type": "prerequisite",
+      "description": "無限区間の積分としてフーリエ変換を定義する",
+      "basis": "フーリエ解析 schedule.json 第06回 prerequisite「広義積分」"
+    },
+    {
+      "id": "rel_140",
+      "source": "fourier_transform",
+      "target": "convolution_filter",
+      "type": "prerequisite",
+      "description": "畳み込みはフーリエ変換で積になる",
+      "basis": "フーリエ解析 schedule.json 第08回 prerequisite「第7回・積分の順序交換」"
+    },
+    {
+      "id": "rel_141",
+      "source": "multiple_integral",
+      "target": "convolution_filter",
+      "type": "prerequisite",
+      "description": "畳み込み定理の証明で積分の順序を交換する",
+      "basis": "フーリエ解析 schedule.json 第08回 prerequisite「積分の順序交換」"
+    },
+    {
+      "id": "rel_142",
+      "source": "complex_fourier_parseval",
+      "target": "dft_fft",
+      "type": "prerequisite",
+      "description": "有限個の標本で同じ直交分解を行う",
+      "basis": "フーリエ解析 schedule.json 第09回 prerequisite「第5〜6回・有限和」"
+    },
+    {
+      "id": "rel_143",
+      "source": "fourier_transform",
+      "target": "sampling_theorem",
+      "type": "prerequisite",
+      "description": "帯域制限とスペクトルの周期化",
+      "basis": "フーリエ解析 schedule.json 第11回 prerequisite「第6・9〜10回」"
+    },
+    {
+      "id": "rel_144",
+      "source": "dft_fft",
+      "target": "sampling_theorem",
+      "type": "prerequisite",
+      "description": "標本化された信号のスペクトル",
+      "basis": "フーリエ解析 schedule.json 第11回 prerequisite「第6・9〜10回」"
+    },
+    {
+      "id": "rel_145",
+      "source": "fourier_series",
+      "target": "heat_equation",
+      "type": "application",
+      "description": "フーリエ級数で熱方程式を解く",
+      "basis": "フーリエ解析 schedule.json 第12回 prerequisite「第3・5・7〜8回」・content「フーリエ級数による熱方程式の解」"
+    },
+    {
+      "id": "rel_146",
+      "source": "convolution_filter",
+      "target": "heat_equation",
+      "type": "prerequisite",
+      "description": "音・画像への接続（フィルター）",
+      "basis": "フーリエ解析 schedule.json 第12回 prerequisite「第3・5・7〜8回」"
+    },
+    {
+      "id": "rel_147",
+      "source": "total_differential",
+      "target": "heat_equation",
+      "type": "prerequisite",
+      "description": "偏微分方程式としての熱方程式",
+      "basis": "フーリエ解析 schedule.json 第12回 prerequisite「偏微分の導入」"
+    },
+    {
+      "id": "rel_148",
+      "source": "ode_intro",
+      "target": "heat_equation",
+      "type": "extension",
+      "description": "変数分離を偏微分方程式へ広げる",
+      "basis": "フーリエ解析 schedule.json 第12回 content「変数分離」、大学微分積分 schedule.json 第12回 content「変数分離形」"
+    },
+    {
+      "id": "rel_149",
+      "source": "hs2_trig_functions",
+      "target": "fourier_analysis",
+      "type": "prerequisite",
+      "description": "三角関数の周期・振幅・位相",
+      "basis": "フーリエ解析 schedule.json 第01回 prerequisite「三角関数・微積分の復習」・content「周期・振幅・周波数・位相」"
+    },
+    {
+      "id": "rel_150",
+      "source": "complex_plane_mapping",
+      "target": "holomorphic_cauchy_riemann",
+      "type": "prerequisite",
+      "description": "複素関数の極限から複素微分を定義する",
+      "basis": "複素関数 schedule.json 第03回 prerequisite「第02回、偏微分」"
+    },
+    {
+      "id": "rel_151",
+      "source": "total_differential",
+      "target": "holomorphic_cauchy_riemann",
+      "type": "prerequisite",
+      "description": "実部・虚部の偏微分でコーシー＝リーマン方程式を書く",
+      "basis": "複素関数 schedule.json 第03回 prerequisite「偏微分」"
+    },
+    {
+      "id": "rel_152",
+      "source": "holomorphic_cauchy_riemann",
+      "target": "complex_elementary_functions",
+      "type": "prerequisite",
+      "description": "初等関数の正則性と導関数",
+      "basis": "複素関数 schedule.json 第04回 prerequisite「第03回」"
+    },
+    {
+      "id": "rel_153",
+      "source": "complex_elementary_functions",
+      "target": "cauchy_integral_theorem",
+      "type": "prerequisite",
+      "description": "1/z と log の多価性が積分の値に現れる",
+      "basis": "複素関数 schedule.json 第05回 prerequisite「第04回」・content「1/z は単位円を含む領域で原始関数を持たない」"
+    },
+    {
+      "id": "rel_154",
+      "source": "line_integral_conservative",
+      "target": "cauchy_integral_theorem",
+      "type": "prerequisite",
+      "description": "線積分と経路独立性を複素関数で考える",
+      "basis": "複素関数 schedule.json 第05回 prerequisite「ベクトル解析の線積分（あれば）」"
+    },
+    {
+      "id": "rel_155",
+      "source": "green_theorem",
+      "target": "cauchy_integral_theorem",
+      "type": "prerequisite",
+      "description": "f′ 連続を仮定した証明はグリーンの定理による",
+      "basis": "複素関数 schedule.json 第06回 prerequisite「グリーンの定理（ベクトル解析シリーズ）」"
+    },
+    {
+      "id": "rel_156",
+      "source": "cauchy_integral_theorem",
+      "target": "cauchy_integral_formula",
+      "type": "prerequisite",
+      "description": "小円への経路の変形で積分公式を証明する",
+      "basis": "複素関数 schedule.json 第07回 prerequisite「第06回」・content「小円への変形」"
+    },
+    {
+      "id": "rel_157",
+      "source": "cauchy_integral_formula",
+      "target": "complex_taylor_identity",
+      "type": "prerequisite",
+      "description": "積分公式からテイラー展開を導く",
+      "basis": "複素関数 schedule.json 第08回 prerequisite「第07回」・content「テイラー展開定理（積分公式から）」"
+    },
+    {
+      "id": "rel_158",
+      "source": "uniform_convergence",
+      "target": "complex_taylor_identity",
+      "type": "prerequisite",
+      "description": "一様収束とワイエルシュトラスの M 判定法",
+      "basis": "複素関数 schedule.json 第08回 content「一様収束とワイエルシュトラスの M 判定法」・prerequisite「実数の級数と収束判定」"
+    },
+    {
+      "id": "rel_159",
+      "source": "power_series",
+      "target": "complex_taylor_identity",
+      "type": "extension",
+      "description": "実数では見えない収束半径の理由が複素数で見える",
+      "basis": "複素関数 schedule.json 第08回 content「実数では見えない収束半径の理由（1/(1+x²) は ±i）」"
+    },
+    {
+      "id": "rel_160",
+      "source": "complex_taylor_identity",
+      "target": "laurent_singularities",
+      "type": "prerequisite",
+      "description": "円環領域への展開（負べきを許す）",
+      "basis": "複素関数 schedule.json 第09回 prerequisite「第08回」"
+    },
+    {
+      "id": "rel_161",
+      "source": "laurent_singularities",
+      "target": "residue_theorem",
+      "type": "prerequisite",
+      "description": "留数はローラン展開の c₋₁",
+      "basis": "複素関数 schedule.json 第10回 prerequisite「第09回」・content「Res(f,a)=c₋₁」"
+    },
+    {
+      "id": "rel_162",
+      "source": "improper_integral",
+      "target": "residue_theorem",
+      "type": "application",
+      "description": "実軸上の広義積分を留数で計算する",
+      "basis": "複素関数 schedule.json 第11回 content「∫₋∞^∞ P/Q dx 型」"
+    },
+    {
+      "id": "rel_163",
+      "source": "parametric_integral",
+      "target": "residue_theorem",
+      "type": "related",
+      "description": "∫₀^∞ sin x/x dx = π/2 を別の方法で",
+      "basis": "複素関数 schedule.json 第11回 content「∫₀^∞ sin x/x dx=π/2」、大学微分積分 schedule.json 第12回 content"
+    },
+    {
+      "id": "rel_164",
+      "source": "residue_theorem",
+      "target": "complex_analysis",
+      "type": "prerequisite",
+      "description": "対数微分の留数から偏角の原理へ",
+      "basis": "複素関数 schedule.json 第12回 prerequisite「第11回」・content「対数微分 f′/f の留数」"
+    },
+    {
+      "id": "rel_165",
+      "source": "hs2_trig_addition",
+      "target": "complex_plane_mapping",
+      "type": "prerequisite",
+      "description": "積の偏角が和になることを加法定理で示す",
+      "basis": "複素関数 schedule.json 第01回 prerequisite「三角関数と加法定理、平面ベクトル」・content「加法定理から証明」"
+    },
+    {
+      "id": "rel_166",
+      "source": "mc_complex_plane",
+      "target": "complex_plane_mapping",
+      "type": "extension",
+      "description": "高校の複素数平面（極形式・ド・モアブル）から複素関数へ",
+      "basis": "複素関数 schedule.json 第01回 content「極形式・ド・モアブルの公式・1 の n 乗根」、数学C schedule.json 第13〜14回 content"
+    },
+    {
+      "id": "rel_167",
+      "source": "prime_counting",
+      "target": "euler_product",
+      "type": "prerequisite",
+      "description": "素数だけの掛け算からすべての自然数が現れる",
+      "basis": "不思議な数学 schedule.json 第02回 prerequisite「第01回（素数・π(x)）」"
+    },
+    {
+      "id": "rel_168",
+      "source": "series_convergence",
+      "target": "euler_product",
+      "type": "prerequisite",
+      "description": "ζ(s) が s>1 で収束する理由（面積との比較）",
+      "basis": "不思議な数学 schedule.json 第03回 content「s > 1 で収束する理由（面積との比較）」"
+    },
+    {
+      "id": "rel_169",
+      "source": "ma_integers",
+      "target": "euler_product",
+      "type": "prerequisite",
+      "description": "素因数分解の一意性がオイラー積の展開を支える",
+      "basis": "不思議な数学 schedule.json 第02回 content「素因数分解の一意性」、数学A schedule.json 第17回 content「素因数分解（ただ1通り）」"
+    },
+    {
+      "id": "rel_170",
+      "source": "euler_product",
+      "target": "basel_problem",
+      "type": "prerequisite",
+      "description": "ζ(2) の値を求める",
+      "basis": "不思議な数学 schedule.json 第04回 prerequisite「第03回」"
+    },
+    {
+      "id": "rel_171",
+      "source": "taylor_theorem",
+      "target": "basel_problem",
+      "type": "related",
+      "description": "sin x の展開の x² の係数を比べる",
+      "basis": "不思議な数学 schedule.json 第04回 content「x² の係数を比べて 1/6 = (1 + 1/4 + 1/9 + …)/π²」"
+    },
+    {
+      "id": "rel_172",
+      "source": "euler_product",
+      "target": "zeta_analytic_continuation",
+      "type": "prerequisite",
+      "description": "s を複素数にした ζ(s)",
+      "basis": "不思議な数学 schedule.json 第05回 prerequisite「第03回」"
+    },
+    {
+      "id": "rel_173",
+      "source": "complex_taylor_identity",
+      "target": "zeta_analytic_continuation",
+      "type": "prerequisite",
+      "description": "正則な関数の延ばし方は1通り（一致の定理）",
+      "basis": "不思議な数学 schedule.json 第06回 content「正則な関数の延ばし方は1通り（一致の定理、証明は省く）」、複素関数 schedule.json 第08回 content「一致の定理」"
+    },
+    {
+      "id": "rel_174",
+      "source": "hs2_complex_equations",
+      "target": "zeta_analytic_continuation",
+      "type": "prerequisite",
+      "description": "複素数の基礎（i²=−1）",
+      "basis": "不思議な数学 schedule.json 第05回 prerequisite「複素数の基礎（数学Ⅱ程度、動画内で復習）」"
+    },
+    {
+      "id": "rel_175",
+      "source": "zeta_analytic_continuation",
+      "target": "zeta_zeros",
+      "type": "prerequisite",
+      "description": "延ばした ζ の零点の場所を調べる",
+      "basis": "不思議な数学 schedule.json 第08回 prerequisite「第05〜07回」"
+    },
+    {
+      "id": "rel_176",
+      "source": "gamma_beta",
+      "target": "zeta_zeros",
+      "type": "related",
+      "description": "関数等式にガンマ関数が現れる",
+      "basis": "不思議な数学 schedule.json 第08回 content「関数等式 ζ(s) = 2ˢ π^(s−1) sin(πs/2) Γ(1−s) ζ(1−s)」"
+    },
+    {
+      "id": "rel_177",
+      "source": "zeta_zeros",
+      "target": "explicit_formula",
+      "type": "prerequisite",
+      "description": "零点ごとの波を足して素数を数える",
+      "basis": "不思議な数学 schedule.json 第10回 prerequisite「第01・08・09回」"
+    },
+    {
+      "id": "rel_178",
+      "source": "prime_counting",
+      "target": "explicit_formula",
+      "type": "prerequisite",
+      "description": "素数の数え上げ ψ(x)",
+      "basis": "不思議な数学 schedule.json 第10回 prerequisite「第01・08・09回」"
+    },
+    {
+      "id": "rel_179",
+      "source": "explicit_formula",
+      "target": "riemann_zeta",
+      "type": "prerequisite",
+      "description": "零点の位置が素数定理の誤差を決める",
+      "basis": "不思議な数学 schedule.json 第11回 prerequisite「第01・10回」"
+    },
+    {
+      "id": "rel_180",
+      "source": "zeta_zeros",
+      "target": "riemann_zeta",
+      "type": "prerequisite",
+      "description": "非自明な零点はすべて Re s = 1/2 上か",
+      "basis": "不思議な数学 schedule.json 第11回 content「リーマン予想（非自明な零点はすべて Re s = 1/2 の上）」・第12回 prerequisite"
+    },
+    {
+      "id": "rel_181",
+      "source": "prime_counting",
+      "target": "riemann_zeta",
+      "type": "prerequisite",
+      "description": "素数定理の誤差としてのリーマン予想",
+      "basis": "不思議な数学 schedule.json 第11回 prerequisite「第01・10回」・content「Li(x) と誤差」"
+    },
+    {
+      "id": "rel_182",
+      "source": "special_relativity",
+      "target": "relativity_of_simultaneity",
+      "type": "prerequisite",
+      "description": "光速一定から同時性を見直す",
+      "basis": "物理 schedule.json R02 prerequisite「R01」"
+    },
+    {
+      "id": "rel_183",
+      "source": "special_relativity",
+      "target": "length_contraction",
+      "type": "prerequisite",
+      "description": "光速一定（R01）→ 時間の遅れ（R03）→ 長さの収縮",
+      "basis": "物理 schedule.json R03 prerequisite「R01」、R04 prerequisite「R03」・content「ローレンツ収縮」"
+    },
+    {
+      "id": "rel_184",
+      "source": "relativity_of_simultaneity",
+      "target": "length_contraction",
+      "type": "related",
+      "description": "同時性と長さの測り方",
+      "basis": "物理 schedule.json R05 prerequisite「R02〜R04」（双子のパラドックスで両方を使う）"
+    },
+    {
+      "id": "rel_185",
+      "source": "wave_particle_duality",
+      "target": "wave_function_probability",
+      "type": "prerequisite",
+      "description": "干渉縞の確率を振幅で表す",
+      "basis": "物理 schedule.json Q02 prerequisite「Q01」"
+    },
+    {
+      "id": "rel_186",
+      "source": "wave_function_probability",
+      "target": "measurement_decoherence",
+      "type": "prerequisite",
+      "description": "経路情報と干渉",
+      "basis": "物理 schedule.json Q03 prerequisite「Q01〜Q02」"
+    },
+    {
+      "id": "rel_187",
+      "source": "wave_particle_duality",
+      "target": "measurement_decoherence",
+      "type": "prerequisite",
+      "description": "経路情報が残ると干渉が消える",
+      "basis": "物理 schedule.json Q01 content「経路情報と相互作用」、Q03 content「どの道実験」"
+    },
+    {
+      "id": "rel_188",
+      "source": "measurement_decoherence",
+      "target": "bound_states",
+      "type": "prerequisite",
+      "description": "量子の考え方で原子の安定性を説明する",
+      "basis": "物理 schedule.json Q04 prerequisite「Q01〜Q03」"
+    },
+    {
+      "id": "rel_189",
+      "source": "hs2_trig_functions",
+      "target": "wave_function_probability",
+      "type": "prerequisite",
+      "description": "波の振幅（三角関数の初歩）",
+      "basis": "物理 schedule.json Q02 prerequisite「Q01、三角関数の初歩」"
+    },
+    {
+      "id": "rel_190",
+      "source": "galois_intro",
+      "target": "group_basics",
+      "type": "prerequisite",
+      "description": "体の自己同型の集まりから群へ",
+      "basis": "ガロア理論 第02回_対話シナリオ.md「1. 自己同型から群へ」、第01回「自己同型は合成について群をなす」"
+    },
+    {
+      "id": "rel_191",
+      "source": "group_basics",
+      "target": "rings_ideals_polynomials",
+      "type": "prerequisite",
+      "description": "群の商から環の商（剰余環）へ",
+      "basis": "ガロア理論 lecture03_content.json 場面「群の商から、環の商へ」"
+    },
+    {
+      "id": "rel_192",
+      "source": "rings_ideals_polynomials",
+      "target": "algebraic_extension",
+      "type": "prerequisite",
+      "description": "既約多項式による剰余環と評価写像で単拡大を表す",
+      "basis": "ガロア理論 lecture04_content.json 場面「評価準同型と、その像」「最小多項式は既約である」"
+    },
+    {
+      "id": "rel_193",
+      "source": "vector_space_basis",
+      "target": "algebraic_extension",
+      "type": "prerequisite",
+      "description": "拡大体をベクトル空間とみて基底と次元（塔の法則）",
+      "basis": "ガロア理論 lecture04_content.json 場面「単拡大の基底：一次独立性」「塔の法則の証明」、第01回_対話シナリオ.md「ベクトル空間としての拡大体」"
+    },
+    {
+      "id": "rel_194",
+      "source": "algebraic_extension",
+      "target": "splitting_field_normal_separable",
+      "type": "prerequisite",
+      "description": "一つの根から、すべての根へ",
+      "basis": "ガロア理論 lecture04_content.json 場面「まとめと次回：一つの根から、すべての根へ」、lecture05_content.json 冒頭"
+    },
+    {
+      "id": "rel_195",
+      "source": "splitting_field_normal_separable",
+      "target": "galois_group",
+      "type": "prerequisite",
+      "description": "分離かつ正規なら自己同型が拡大次数個そろう",
+      "basis": "ガロア理論 lecture07_content.json 場面「自己同型が拡大次数個そろうとき」「埋め込みの個数の上界（第6回の復習）」"
+    },
+    {
+      "id": "rel_196",
+      "source": "group_basics",
+      "target": "galois_group",
+      "type": "prerequisite",
+      "description": "自己同型群と根の置換（S₃）",
+      "basis": "ガロア理論 lecture07_content.json 場面「Q(∛2, ω)/Q のガロア群は S₃ と同型」"
+    },
+    {
+      "id": "rel_197",
+      "source": "galois_group",
+      "target": "galois_fundamental_theorem",
+      "type": "prerequisite",
+      "description": "固定体とガロア群の対応",
+      "basis": "ガロア理論 lecture08_content.json 場面「第7回の確認問題から基本定理へ」"
+    },
+    {
+      "id": "rel_198",
+      "source": "galois_fundamental_theorem",
+      "target": "finite_fields",
+      "type": "application",
+      "description": "巡回ガロア群の代表例として基本定理で読む",
+      "basis": "ガロア理論 lecture10a_content.json 場面「巡回ガロア群の代表例：有限体へ」「基本定理で読む」"
+    },
+    {
+      "id": "rel_199",
+      "source": "finite_fields",
+      "target": "cyclotomic_fields",
+      "type": "prerequisite",
+      "description": "mod p の議論で円分多項式の既約性を示す",
+      "basis": "ガロア理論 lecture10b_content.json 場面「第10a回から円分体へ：mod p が開く扉」"
+    },
+    {
+      "id": "rel_200",
+      "source": "group_basics",
+      "target": "solvable_groups",
+      "type": "prerequisite",
+      "description": "正規部分群と商群の列",
+      "basis": "ガロア理論 lecture11a_content.json 場面「正規列と組成列の概念」「基本補題：G/N が可換 ⇔ [G, G] ⊂ N」"
+    },
+    {
+      "id": "rel_201",
+      "source": "cyclotomic_fields",
+      "target": "solvable_groups",
+      "type": "sequence",
+      "description": "円分体から「方程式の可解性」へ",
+      "basis": "ガロア理論 lecture11a_content.json 場面「円分体から「方程式の可解性」へ」"
+    },
+    {
+      "id": "rel_202",
+      "source": "solvable_groups",
+      "target": "solvability_by_radicals",
+      "type": "prerequisite",
+      "description": "可解群と「根号で解く」を結ぶ",
+      "basis": "ガロア理論 lecture11b_content.json 場面「可解群と「根号で解く」を結ぶ」"
+    },
+    {
+      "id": "rel_203",
+      "source": "cyclotomic_fields",
+      "target": "solvability_by_radicals",
+      "type": "prerequisite",
+      "description": "1 の根の添加",
+      "basis": "ガロア理論 lecture11b_content.json 場面「主定理の証明（⇐ 前半）：1 の根の添加」"
+    },
+    {
+      "id": "rel_204",
+      "source": "galois_fundamental_theorem",
+      "target": "solvability_by_radicals",
+      "type": "prerequisite",
+      "description": "根号塔とガロア群の正規列を対応させる",
+      "basis": "ガロア理論 lecture11b_content.json 場面「主定理の証明（⇒ 後半）：Gal(E/K) の可解性」"
+    },
+    {
+      "id": "rel_205",
+      "source": "solvability_by_radicals",
+      "target": "quintic_insolvability",
+      "type": "prerequisite",
+      "description": "ガロア群 S₅ は可解でないので根号で解けない",
+      "basis": "ガロア理論 lecture12b_content.json 場面「一般の 5 次方程式の非可解性（アーベル＝ルフィニの定理）」"
+    },
+    {
+      "id": "rel_206",
+      "source": "solvable_groups",
+      "target": "quintic_insolvability",
+      "type": "prerequisite",
+      "description": "A₅ の単純性から S₅ の非可解性",
+      "basis": "ガロア理論 lecture11a_content.json 場面「注意：S₅ の非可解性（第12回への予告）」、lecture12a_content.json「A₅ と S₅ の非可解性」"
+    },
+    {
+      "id": "rel_207",
+      "source": "ma_euclid_diophantine",
+      "target": "rings_ideals_polynomials",
+      "type": "related",
+      "description": "ユークリッドの互除法とベズーの等式（整数 → 多項式）",
+      "basis": "ガロア理論 lecture03_content.json 場面「ユークリッドの互除法」「ベズーの等式」、数学A schedule.json 第20回 content"
+    },
+    {
+      "id": "rel_208",
+      "source": "mc_complex_plane",
+      "target": "cyclotomic_fields",
+      "type": "related",
+      "description": "1 の n 乗根（単位円上の正 n 角形）",
+      "basis": "数学C schedule.json 第14回 content「1の n 乗根」、ガロア理論 lecture10b_content.json 場面「1 の原始 n 乗根と根の巡回群」"
+    },
+    {
+      "id": "rel_209",
+      "source": "hs1_polynomials",
+      "target": "hs1_quadratic_functions",
+      "type": "prerequisite",
+      "description": "展開と平方完成",
+      "basis": "数学Ⅰ（高校数学）schedule.json 第06回 prerequisite「第1回の展開」"
+    },
+    {
+      "id": "rel_210",
+      "source": "hs1_real_numbers",
+      "target": "hs1_sets_logic",
+      "type": "prerequisite",
+      "description": "有理数・無理数で命題と証明を考える",
+      "basis": "数学Ⅰ（高校数学）schedule.json 第05回 prerequisite「第3回の有理数・無理数」"
+    },
+    {
+      "id": "rel_211",
+      "source": "hs1_quadratic_functions",
+      "target": "hs1_quadratic_equations",
+      "type": "prerequisite",
+      "description": "グラフと x 軸の共有点",
+      "basis": "数学Ⅰ（高校数学）schedule.json 第08回 prerequisite「第6回」"
+    },
+    {
+      "id": "rel_212",
+      "source": "hs1_real_numbers",
+      "target": "hs1_quadratic_equations",
+      "type": "prerequisite",
+      "description": "1次不等式から2次不等式へ",
+      "basis": "数学Ⅰ（高校数学）schedule.json 第09回 prerequisite「第4回、第8回」"
+    },
+    {
+      "id": "rel_213",
+      "source": "hs1_data_analysis",
+      "target": "mb_statistical_inference",
+      "type": "sequence",
+      "description": "仮説検定の考え方から正式な検定へ",
+      "basis": "数学B schedule.json 第16回 prerequisite「数学Ⅰ第14回（仮説検定の考え方）」"
+    },
+    {
+      "id": "rel_214",
+      "source": "hs1_polynomials",
+      "target": "hs2_polynomials_identities",
+      "type": "prerequisite",
+      "description": "乗法公式・因数分解の続き",
+      "basis": "数学Ⅱ schedule.json 第01回 prerequisite「数学Ⅰ第01回・第02回」"
+    },
+    {
+      "id": "rel_215",
+      "source": "ma_counting",
+      "target": "hs2_polynomials_identities",
+      "type": "prerequisite",
+      "description": "組合せ nCr で二項係数を数える",
+      "basis": "数学Ⅱ schedule.json 第01回 prerequisite「数学A の組合せ nCr」"
+    },
+    {
+      "id": "rel_216",
+      "source": "hs1_sets_logic",
+      "target": "hs2_polynomials_identities",
+      "type": "prerequisite",
+      "description": "必要条件として求めて確かめる（数値代入法）",
+      "basis": "数学Ⅱ schedule.json 第03回 prerequisite「数学Ⅰ第05回（必要条件・十分条件）」"
+    },
+    {
+      "id": "rel_217",
+      "source": "hs1_real_numbers",
+      "target": "hs2_inequality_proof",
+      "type": "prerequisite",
+      "description": "絶対値・根号と不等式の性質",
+      "basis": "数学Ⅱ schedule.json 第04回 prerequisite「数学Ⅰ第03回・第04回」"
+    },
+    {
+      "id": "rel_218",
+      "source": "hs1_quadratic_functions",
+      "target": "hs2_inequality_proof",
+      "type": "prerequisite",
+      "description": "平方完成で (実数)²≧0 の形にする",
+      "basis": "数学Ⅱ schedule.json 第04回 prerequisite「数学Ⅰ第06回（平方完成）」"
+    },
+    {
+      "id": "rel_219",
+      "source": "hs1_quadratic_equations",
+      "target": "hs2_complex_equations",
+      "type": "prerequisite",
+      "description": "「実数解をもたない」を虚数解に言い換える",
+      "basis": "数学Ⅱ schedule.json 第05回 prerequisite「数学Ⅰ第08回（判別式）」"
+    },
+    {
+      "id": "rel_220",
+      "source": "hs2_polynomials_identities",
+      "target": "hs2_complex_equations",
+      "type": "prerequisite",
+      "description": "整式の除法から剰余の定理へ",
+      "basis": "数学Ⅱ schedule.json 第07回 prerequisite「第02回（整式の除法）」"
+    },
+    {
+      "id": "rel_221",
+      "source": "hs1_quadratic_functions",
+      "target": "hs2_coordinate_geometry",
+      "type": "prerequisite",
+      "description": "座標とグラフ",
+      "basis": "数学Ⅱ schedule.json 第08回 prerequisite「数学Ⅰ第06回（座標とグラフ）」"
+    },
+    {
+      "id": "rel_222",
+      "source": "hs1_quadratic_equations",
+      "target": "hs2_coordinate_geometry",
+      "type": "prerequisite",
+      "description": "判別式で円と直線の位置関係を調べる",
+      "basis": "数学Ⅱ schedule.json 第10回 prerequisite「数学Ⅰ第06回（平方完成）・第08回（判別式）」"
+    },
+    {
+      "id": "rel_223",
+      "source": "hs1_trig_ratios",
+      "target": "hs2_trig_functions",
+      "type": "prerequisite",
+      "description": "0°〜180° の三角比を一般角へ拡張する",
+      "basis": "数学Ⅱ schedule.json 第12回 prerequisite「数学Ⅰ第10回（三角比とその拡張・相互関係）」"
+    },
+    {
+      "id": "rel_224",
+      "source": "hs2_trig_functions",
+      "target": "hs2_trig_addition",
+      "type": "prerequisite",
+      "description": "単位円で加法定理を証明する",
+      "basis": "数学Ⅱ schedule.json 第14回 prerequisite「第12・13回」"
+    },
+    {
+      "id": "rel_225",
+      "source": "hs2_coordinate_geometry",
+      "target": "hs2_trig_addition",
+      "type": "prerequisite",
+      "description": "単位円上の2点間の距離を2通りに表す",
+      "basis": "数学Ⅱ schedule.json 第14回 prerequisite「第08回（2点間の距離）」・content「cos(α−β) の証明」"
+    },
+    {
+      "id": "rel_226",
+      "source": "hs1_trig_ratios",
+      "target": "hs2_trig_addition",
+      "type": "prerequisite",
+      "description": "余弦定理",
+      "basis": "数学Ⅱ schedule.json 第14回 prerequisite「数学Ⅰ第11回（余弦定理）」"
+    },
+    {
+      "id": "rel_227",
+      "source": "hs1_real_numbers",
+      "target": "hs2_exp_log",
+      "type": "prerequisite",
+      "description": "根号と指数法則から指数を拡張する",
+      "basis": "数学Ⅱ schedule.json 第16回 prerequisite「数学Ⅰ第01回（指数法則）・第03回（根号）」"
+    },
+    {
+      "id": "rel_228",
+      "source": "hs1_quadratic_functions",
+      "target": "hs2_differential",
+      "type": "prerequisite",
+      "description": "2次関数のグラフと接線の傾き",
+      "basis": "数学Ⅱ schedule.json 第19回 prerequisite「数学Ⅰ第06回（2次関数のグラフ）」"
+    },
+    {
+      "id": "rel_229",
+      "source": "hs2_coordinate_geometry",
+      "target": "hs2_differential",
+      "type": "prerequisite",
+      "description": "直線の傾きから微分係数へ",
+      "basis": "数学Ⅱ schedule.json 第19回 prerequisite「第08回（直線の傾き）」"
+    },
+    {
+      "id": "rel_230",
+      "source": "hs2_differential",
+      "target": "hs2_integral",
+      "type": "prerequisite",
+      "description": "微分の逆としての積分",
+      "basis": "数学Ⅱ schedule.json 第22回 prerequisite「第19・20回」"
+    },
+    {
+      "id": "rel_231",
+      "source": "hs2_polynomials_identities",
+      "target": "hs3_functions_inverse",
+      "type": "prerequisite",
+      "description": "整式の除法で分数関数を標準形に直す",
+      "basis": "数学Ⅲ schedule.json 第01回 prerequisite「数学Ⅱ第02回（整式の除法・分数式）」"
+    },
+    {
+      "id": "rel_232",
+      "source": "hs2_exp_log",
+      "target": "hs3_functions_inverse",
+      "type": "prerequisite",
+      "description": "指数関数と対数関数は互いに逆関数",
+      "basis": "数学Ⅲ schedule.json 第02回 prerequisite「数学Ⅱ第16・17回」"
+    },
+    {
+      "id": "rel_233",
+      "source": "mb_sequences",
+      "target": "hs_calculus",
+      "type": "prerequisite",
+      "description": "等比数列と漸化式から数列の極限へ",
+      "basis": "数学Ⅲ schedule.json 第03回 prerequisite「数学B「数列」（等比数列と漸化式を冒頭で短く示す）」"
+    },
+    {
+      "id": "rel_234",
+      "source": "hs2_differential",
+      "target": "hs_calculus",
+      "type": "prerequisite",
+      "description": "極限の考えを厳密にする",
+      "basis": "数学Ⅲ schedule.json 第05回 prerequisite「数学Ⅱ第12回・第19回（極限の考え）」"
+    },
+    {
+      "id": "rel_235",
+      "source": "hs2_trig_functions",
+      "target": "hs_calculus",
+      "type": "prerequisite",
+      "description": "弧度法と扇形の面積で lim sin x/x を示す",
+      "basis": "数学Ⅲ schedule.json 第05回 prerequisite「数学Ⅱ第12回（弧度法・扇形の面積）」"
+    },
+    {
+      "id": "rel_236",
+      "source": "hs_calculus",
+      "target": "hs3_differentiation",
+      "type": "prerequisite",
+      "description": "関数の極限・連続性から微分可能性へ",
+      "basis": "数学Ⅲ schedule.json 第07回 prerequisite「第05・06回」"
+    },
+    {
+      "id": "rel_237",
+      "source": "hs2_differential",
+      "target": "hs3_differentiation",
+      "type": "prerequisite",
+      "description": "整式の導関数から一般の関数へ",
+      "basis": "数学Ⅲ schedule.json 第07回 prerequisite「数学Ⅱ第19回（導関数）」"
+    },
+    {
+      "id": "rel_238",
+      "source": "hs3_functions_inverse",
+      "target": "hs3_differentiation",
+      "type": "prerequisite",
+      "description": "合成関数・逆関数の微分",
+      "basis": "数学Ⅲ schedule.json 第08回 prerequisite「第02・07回」"
+    },
+    {
+      "id": "rel_239",
+      "source": "hs2_trig_addition",
+      "target": "hs3_differentiation",
+      "type": "prerequisite",
+      "description": "加法定理で (sin x)′ を導く",
+      "basis": "数学Ⅲ schedule.json 第09回 prerequisite「数学Ⅱ第14回（加法定理）・第17回（対数）」"
+    },
+    {
+      "id": "rel_240",
+      "source": "hs2_exp_log",
+      "target": "hs3_differentiation",
+      "type": "prerequisite",
+      "description": "対数関数・指数関数の導関数",
+      "basis": "数学Ⅲ schedule.json 第09回 prerequisite「数学Ⅱ第17回（対数）」"
+    },
+    {
+      "id": "rel_241",
+      "source": "hs3_differentiation",
+      "target": "hs3_derivative_applications",
+      "type": "prerequisite",
+      "description": "導関数でグラフ・接線・速度を調べる",
+      "basis": "数学Ⅲ schedule.json 第11回 prerequisite「第09・10回」"
+    },
+    {
+      "id": "rel_242",
+      "source": "hs3_differentiation",
+      "target": "hs3_integration_methods",
+      "type": "prerequisite",
+      "description": "合成関数の微分の逆として置換積分",
+      "basis": "数学Ⅲ schedule.json 第15回 prerequisite「第09回」、第16回 prerequisite「第08・15回」"
+    },
+    {
+      "id": "rel_243",
+      "source": "hs2_integral",
+      "target": "hs3_integration_methods",
+      "type": "prerequisite",
+      "description": "不定積分の復習から",
+      "basis": "数学Ⅲ schedule.json 第15回 prerequisite「数学Ⅱ第22回（不定積分）」"
+    },
+    {
+      "id": "rel_244",
+      "source": "hs3_integration_methods",
+      "target": "hs3_integral_applications",
+      "type": "prerequisite",
+      "description": "定積分の計算で面積・体積・長さを求める",
+      "basis": "数学Ⅲ schedule.json 第20回 prerequisite「第18回」"
+    },
+    {
+      "id": "rel_245",
+      "source": "hs_calculus",
+      "target": "hs3_integral_applications",
+      "type": "prerequisite",
+      "description": "無限級数の極限と区分求積法",
+      "basis": "数学Ⅲ schedule.json 第19回 prerequisite「第04・18回」"
+    },
+    {
+      "id": "rel_246",
+      "source": "mb_sigma_sums",
+      "target": "hs3_integral_applications",
+      "type": "prerequisite",
+      "description": "Σ の和の極限を定積分に直す",
+      "basis": "数学Ⅲ schedule.json 第19回 prerequisite「数学B「数列」の Σ」"
+    },
+    {
+      "id": "rel_247",
+      "source": "hs2_integral",
+      "target": "hs3_integral_applications",
+      "type": "prerequisite",
+      "description": "面積を一般の関数へ",
+      "basis": "数学Ⅲ schedule.json 第20回 prerequisite「数学Ⅱ第23回（面積）」"
+    },
+    {
+      "id": "rel_248",
+      "source": "mc_parametric_polar",
+      "target": "hs3_differentiation",
+      "type": "related",
+      "description": "媒介変数表示の微分",
+      "basis": "数学Ⅲ schedule.json 第10回 prerequisite「媒介変数表示の詳しい扱いは数学C」"
+    },
+    {
+      "id": "rel_249",
+      "source": "hs3_derivative_applications",
+      "target": "mean_value_theorem",
+      "type": "related",
+      "description": "高校のロルの定理・平均値の定理を大学で証明し直す",
+      "basis": "数学Ⅲ schedule.json 第11回 content「ロルの定理と平均値…」、大学微分積分 schedule.json 第02回（連続関数と微分の基本定理）"
+    },
+    {
+      "id": "rel_250",
+      "source": "hs1_sets_logic",
+      "target": "ma_counting",
+      "type": "prerequisite",
+      "description": "集合の要素の個数とド・モルガンの法則",
+      "basis": "数学A schedule.json 第01回 prerequisite「数学Ⅰ第05回（集合と命題・ド・モルガンの法則）」"
+    },
+    {
+      "id": "rel_251",
+      "source": "ma_counting",
+      "target": "ma_probability",
+      "type": "prerequisite",
+      "description": "場合の数で確率を求める",
+      "basis": "数学A schedule.json 第06回 prerequisite「第01・04回」"
+    },
+    {
+      "id": "rel_252",
+      "source": "ma_probability",
+      "target": "ma_conditional_probability",
+      "type": "prerequisite",
+      "description": "全体を A に絞った確率",
+      "basis": "数学A schedule.json 第08回 prerequisite「第06・07回」"
+    },
+    {
+      "id": "rel_253",
+      "source": "hs1_trig_ratios",
+      "target": "ma_triangle_properties",
+      "type": "prerequisite",
+      "description": "正弦定理・余弦定理",
+      "basis": "数学A schedule.json 第10回 prerequisite「数学Ⅰ第11回（正弦定理・余弦定理）」"
+    },
+    {
+      "id": "rel_254",
+      "source": "ma_triangle_properties",
+      "target": "ma_circle_properties",
+      "type": "prerequisite",
+      "description": "外心・内心から円の性質へ",
+      "basis": "数学A schedule.json 第13回 prerequisite「中学の円周角、第11回」、第15回 prerequisite「第10・14回」"
+    },
+    {
+      "id": "rel_255",
+      "source": "hs1_trig_ratios",
+      "target": "ma_solid_figures",
+      "type": "prerequisite",
+      "description": "空間図形の計量",
+      "basis": "数学A schedule.json 第16回 prerequisite「数学Ⅰ第12回（図形の計量）」"
+    },
+    {
+      "id": "rel_256",
+      "source": "ma_counting",
+      "target": "ma_integers",
+      "type": "prerequisite",
+      "description": "積の法則で約数の個数を数える",
+      "basis": "数学A schedule.json 第17回 prerequisite「数学Ⅰ第01回（指数法則）、第02回（積の法則）」"
+    },
+    {
+      "id": "rel_257",
+      "source": "ma_integers",
+      "target": "ma_euclid_diophantine",
+      "type": "prerequisite",
+      "description": "割り算の余りと最大公約数",
+      "basis": "数学A schedule.json 第20回 prerequisite「第18・19回」"
+    },
+    {
+      "id": "rel_258",
+      "source": "ma_integers",
+      "target": "ma_base_n",
+      "type": "prerequisite",
+      "description": "割り算の余りで n 進法に直す",
+      "basis": "数学A schedule.json 第21回 prerequisite「第19回（割り算の余り）」"
+    },
+    {
+      "id": "rel_259",
+      "source": "ma_solid_figures",
+      "target": "ma_math_activities",
+      "type": "prerequisite",
+      "description": "空間の座標",
+      "basis": "数学A schedule.json 第22回 prerequisite「第16・20・21回」"
+    },
+    {
+      "id": "rel_260",
+      "source": "ma_base_n",
+      "target": "ma_math_activities",
+      "type": "prerequisite",
+      "description": "n 進法とゲーム・パズル",
+      "basis": "数学A schedule.json 第22回 prerequisite「第16・20・21回」"
+    },
+    {
+      "id": "rel_261",
+      "source": "hs1_quadratic_functions",
+      "target": "mb_sequences",
+      "type": "prerequisite",
+      "description": "等差数列と1次関数のグラフ",
+      "basis": "数学B schedule.json 第01回 prerequisite「数学Ⅰ第06回（1次関数のグラフとの対応）」"
+    },
+    {
+      "id": "rel_262",
+      "source": "hs2_exp_log",
+      "target": "mb_sequences",
+      "type": "prerequisite",
+      "description": "常用対数で等比数列の項数を見積もる",
+      "basis": "数学B schedule.json 第03回 prerequisite「数学Ⅱ第16〜18回」"
+    },
+    {
+      "id": "rel_263",
+      "source": "mb_sequences",
+      "target": "mb_sigma_sums",
+      "type": "prerequisite",
+      "description": "数列の和を Σ で表す",
+      "basis": "数学B schedule.json 第04回 prerequisite「第02・03回」"
+    },
+    {
+      "id": "rel_264",
+      "source": "hs2_polynomials_identities",
+      "target": "mb_sigma_sums",
+      "type": "prerequisite",
+      "description": "部分分数分解で和を求める",
+      "basis": "数学B schedule.json 第05回 prerequisite「数学Ⅱ第03回（部分分数分解）」"
+    },
+    {
+      "id": "rel_265",
+      "source": "mb_sigma_sums",
+      "target": "mb_recurrence",
+      "type": "prerequisite",
+      "description": "階差型の漸化式",
+      "basis": "数学B schedule.json 第06回 prerequisite「第01〜05回」"
+    },
+    {
+      "id": "rel_266",
+      "source": "mb_recurrence",
+      "target": "mb_induction",
+      "type": "prerequisite",
+      "description": "漸化式で決まる数列の一般項を帰納法で証明",
+      "basis": "数学B schedule.json 第08回 prerequisite「第06・07回」"
+    },
+    {
+      "id": "rel_267",
+      "source": "hs1_sets_logic",
+      "target": "mb_induction",
+      "type": "prerequisite",
+      "description": "命題と証明",
+      "basis": "数学B schedule.json 第08回 prerequisite「数学Ⅰ第05回（命題と証明）」"
+    },
+    {
+      "id": "rel_268",
+      "source": "ma_conditional_probability",
+      "target": "mb_random_variables",
+      "type": "prerequisite",
+      "description": "確率から確率変数と期待値へ",
+      "basis": "数学B schedule.json 第09回 prerequisite「数学A第06〜08回（確率）」"
+    },
+    {
+      "id": "rel_269",
+      "source": "hs1_data_analysis",
+      "target": "mb_random_variables",
+      "type": "prerequisite",
+      "description": "データの平均・分散から確率変数の期待値・分散へ",
+      "basis": "数学B schedule.json 第09回 prerequisite「数学Ⅰ第13回（データの平均）」、第10回 prerequisite「数学Ⅰ第13回」"
+    },
+    {
+      "id": "rel_270",
+      "source": "mb_random_variables",
+      "target": "mb_binomial_normal",
+      "type": "prerequisite",
+      "description": "1回ごとの確率変数の和に分けて二項分布の平均・分散を導く",
+      "basis": "数学B schedule.json 第12回 prerequisite「第11回」"
+    },
+    {
+      "id": "rel_271",
+      "source": "ma_probability",
+      "target": "mb_binomial_normal",
+      "type": "prerequisite",
+      "description": "反復試行の確率",
+      "basis": "数学B schedule.json 第12回 prerequisite「数学A第07回（反復試行の確率）」"
+    },
+    {
+      "id": "rel_272",
+      "source": "hs2_integral",
+      "target": "mb_binomial_normal",
+      "type": "prerequisite",
+      "description": "確率密度関数の面積を定積分で表す",
+      "basis": "数学B schedule.json 第13回 prerequisite「数学Ⅱ第22・23回（定積分と面積）」"
+    },
+    {
+      "id": "rel_273",
+      "source": "mb_binomial_normal",
+      "target": "mb_statistical_inference",
+      "type": "prerequisite",
+      "description": "標本平均の分布に正規分布を使う",
+      "basis": "数学B schedule.json 第14回 prerequisite「第13回」"
+    },
+    {
+      "id": "rel_274",
+      "source": "mb_recurrence",
+      "target": "mb_math_society",
+      "type": "application",
+      "description": "増え方・減り方を漸化式で表す",
+      "basis": "数学B schedule.json 第17回 prerequisite「第06・16回」・content「増え方・減り方を漸化式で表す」"
+    },
+    {
+      "id": "rel_275",
+      "source": "mb_statistical_inference",
+      "target": "mb_math_society",
+      "type": "prerequisite",
+      "description": "数理モデルの結果を現実に戻して見直す",
+      "basis": "数学B schedule.json 第17回 prerequisite「第06・16回」"
+    },
+    {
+      "id": "rel_276",
+      "source": "hs1_trig_ratios",
+      "target": "mc_plane_vectors",
+      "type": "prerequisite",
+      "description": "三角比と余弦定理で内積を表す",
+      "basis": "数学C schedule.json 第03回 prerequisite「数学Ⅰ第10・11回（三角比・余弦定理）」"
+    },
+    {
+      "id": "rel_277",
+      "source": "hs2_coordinate_geometry",
+      "target": "mc_plane_vectors",
+      "type": "prerequisite",
+      "description": "座標・2点間の距離と成分表示",
+      "basis": "数学C schedule.json 第02回 prerequisite「数学Ⅱ第08回（座標・2点間の距離）」"
+    },
+    {
+      "id": "rel_278",
+      "source": "mc_plane_vectors",
+      "target": "mc_vector_figures",
+      "type": "prerequisite",
+      "description": "ベクトルで図形を表す",
+      "basis": "数学C schedule.json 第05回 prerequisite「第01・02回」"
+    },
+    {
+      "id": "rel_279",
+      "source": "ma_triangle_properties",
+      "target": "mc_vector_figures",
+      "type": "prerequisite",
+      "description": "内分・外分・重心・チェバ・メネラウス",
+      "basis": "数学C schedule.json 第05回 prerequisite「数学A第10・11回」、第06回 prerequisite「数学A第12回」"
+    },
+    {
+      "id": "rel_280",
+      "source": "hs2_coordinate_geometry",
+      "target": "mc_vector_figures",
+      "type": "prerequisite",
+      "description": "直線・円の方程式とベクトル方程式",
+      "basis": "数学C schedule.json 第07回 prerequisite「数学Ⅱ第08〜10回」"
+    },
+    {
+      "id": "rel_281",
+      "source": "mc_vector_figures",
+      "target": "mc_space_vectors",
+      "type": "prerequisite",
+      "description": "平面の位置ベクトルを空間へ",
+      "basis": "数学C schedule.json 第10回 prerequisite「第05・06・08・09回」"
+    },
+    {
+      "id": "rel_282",
+      "source": "ma_math_activities",
+      "target": "mc_space_vectors",
+      "type": "prerequisite",
+      "description": "空間座標",
+      "basis": "数学C schedule.json 第08回 prerequisite「数学A第16回（空間図形）・第22回（空間座標）」"
+    },
+    {
+      "id": "rel_283",
+      "source": "hs2_complex_equations",
+      "target": "mc_complex_plane",
+      "type": "prerequisite",
+      "description": "複素数を平面の点として表す",
+      "basis": "数学C schedule.json 第12回 prerequisite「第02回、数学Ⅱ第05回（複素数）」"
+    },
+    {
+      "id": "rel_284",
+      "source": "hs2_trig_addition",
+      "target": "mc_complex_plane",
+      "type": "prerequisite",
+      "description": "加法定理で極形式の積を示す",
+      "basis": "数学C schedule.json 第13回 prerequisite「数学Ⅱ第12〜14回（弧度法・加法定理）」"
+    },
+    {
+      "id": "rel_285",
+      "source": "mb_induction",
+      "target": "mc_complex_plane",
+      "type": "prerequisite",
+      "description": "ド・モアブルの定理を数学的帰納法で示す",
+      "basis": "数学C schedule.json 第14回 prerequisite「数学B第08回（数学的帰納法）」"
+    },
+    {
+      "id": "rel_286",
+      "source": "hs2_coordinate_geometry",
+      "target": "mc_conic_sections",
+      "type": "prerequisite",
+      "description": "軌跡として2次曲線を定義する",
+      "basis": "数学C schedule.json 第16回 prerequisite「数学Ⅱ第11回（軌跡）」、第17回 prerequisite「数学Ⅱ第10・11回」"
+    },
+    {
+      "id": "rel_287",
+      "source": "mc_conic_sections",
+      "target": "mc_parametric_polar",
+      "type": "prerequisite",
+      "description": "2次曲線の媒介変数表示・極方程式",
+      "basis": "数学C schedule.json 第20回 prerequisite「第07・17回」"
+    },
+    {
+      "id": "rel_288",
+      "source": "mc_vector_figures",
+      "target": "mc_parametric_polar",
+      "type": "prerequisite",
+      "description": "ベクトル方程式の媒介変数",
+      "basis": "数学C schedule.json 第20回 prerequisite「第07・17回」"
+    },
+    {
+      "id": "rel_289",
+      "source": "ma_base_n",
+      "target": "mc_matrices_graphs",
+      "type": "prerequisite",
+      "description": "数学的な表現の工夫（n 進法から行列・グラフへ）",
+      "basis": "数学C schedule.json 第22回 prerequisite「第01〜21回、数学A第21回（n進法）」"
+    },
+    {
+      "id": "rel_290",
+      "source": "mc_matrices_graphs",
+      "target": "linear_algebra_matrix",
+      "type": "related",
+      "description": "表としての行列と積 → 線形写像としての行列",
+      "basis": "数学C schedule.json 第22回 content「行列の和・実数倍・積」、線型代数 schedule.json 第03回 content「行列の積の定義と合成」"
+    }
+  ]
+}

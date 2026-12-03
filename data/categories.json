@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-03",
+  "categories": [
+    {
+      "id": "hs_math",
+      "label": "高校数学",
+      "color": "#e8a33d",
+      "order": 10
+    },
+    {
+      "id": "univ_math",
+      "label": "大学数学",
+      "color": "#5b8def",
+      "order": 20
+    },
+    {
+      "id": "physics",
+      "label": "物理学",
+      "color": "#3fb68b",
+      "order": 30
+    },
+    {
+      "id": "ai",
+      "label": "人工知能",
+      "color": "#b07ce8",
+      "order": 40
+    },
+    {
+      "id": "experiment",
+      "label": "数学の実験",
+      "color": "#e06c9f",
+      "order": 50
+    },
+    {
+      "id": "unsolved",
+      "label": "数学の未解決問題",
+      "color": "#e5534b",
+      "order": 60
+    },
+    {
+      "id": "engineering",
+      "label": "工学・情報科学",
+      "color": "#4bb3c8",
+      "order": 70
+    },
+    {
+      "id": "history",
+      "label": "数学の歴史",
+      "color": "#a3876a",
+      "order": 80
+    }
+  ],
+  "fields": [
+    {
+      "id": "analysis1",
+      "label": "解析学（1変数）",
+      "color": "#5b8def",
+      "order": 10
+    },
+    {
+      "id": "analysis_multi",
+      "label": "解析学（多変数）",
+      "color": "#8a6ff0",
+      "order": 20
+    },
+    {
+      "id": "linear_algebra",
+      "label": "線型代数",
+      "color": "#3fb68b",
+      "order": 30
+    },
+    {
+      "id": "vector_analysis",
+      "label": "ベクトル解析",
+      "color": "#4bb3c8",
+      "order": 40
+    },
+    {
+      "id": "fourier",
+      "label": "フーリエ解析",
+      "color": "#e8a33d",
+      "order": 50
+    },
+    {
+      "id": "complex",
+      "label": "複素解析",
+      "color": "#e06c9f",
+      "order": 60
+    },
+    {
+      "id": "number_theory",
+      "label": "数論",
+      "color": "#e5534b",
+      "order": 70
+    },
+    {
+      "id": "relativity",
+      "label": "相対性理論",
+      "color": "#7fb03f",
+      "order": 80
+    },
+    {
+      "id": "pre_university",
+      "label": "高校数学",
+      "color": "#c9a227",
+      "order": 5
+    },
+    {
+      "id": "hs_algebra",
+      "label": "高校：式・方程式・整数",
+      "color": "#d98b2b",
+      "order": 1
+    },
+    {
+      "id": "hs_analysis",
+      "label": "高校：関数・数列・微分積分",
+      "color": "#c9a227",
+      "order": 2
+    },
+    {
+      "id": "hs_geometry",
+      "label": "高校：図形・ベクトル・複素数平面",
+      "color": "#9a7b4f",
+      "order": 3
+    },
+    {
+      "id": "hs_stats",
+      "label": "高校：場合の数・確率・統計",
+      "color": "#cf6f4a",
+      "order": 4
+    },
+    {
+      "id": "algebra",
+      "label": "代数学（群・環・体）",
+      "color": "#b07ce8",
+      "order": 65
+    },
+    {
+      "id": "quantum",
+      "label": "量子力学",
+      "color": "#2e9e8f",
+      "order": 90
+    }
+  ],
+  "relationTypes": [
+    {
+      "id": "prerequisite",
+      "label": "前提",
+      "directed": true,
+      "color": "#7d8aa6",
+      "description": "source は target の前提知識",
+      "forward": {
+        "group": "after",
+        "label": "これを前提に学ぶ"
+      },
+      "backward": {
+        "group": "before",
+        "label": "前提知識"
+      }
+    },
+    {
+      "id": "application",
+      "label": "応用",
+      "directed": true,
+      "color": "#3fb68b",
+      "description": "target は source の応用",
+      "forward": {
+        "group": "after",
+        "label": "応用"
+      },
+      "backward": {
+        "group": "before",
+        "label": "基礎となる知識"
+      }
+    },
+    {
+      "id": "example",
+      "label": "具体例",
+      "directed": true,
+      "color": "#e8a33d",
+      "description": "target は source の具体例",
+      "forward": {
+        "group": "related",
+        "label": "具体例"
+      },
+      "backward": {
+        "group": "before",
+        "label": "一般の理論"
+      }
+    },
+    {
+      "id": "extension",
+      "label": "発展",
+      "directed": true,
+      "color": "#8a6ff0",
+      "description": "target は source の発展",
+      "forward": {
+        "group": "after",
+        "label": "発展"
+      },
+      "backward": {
+        "group": "before",
+        "label": "基礎となる知識"
+      }
+    },
+    {
+      "id": "sequence",
+      "label": "講義順",
+      "directed": true,
+      "color": "#4bb3c8",
+      "description": "source の次に target を学ぶ",
+      "forward": {
+        "group": "after",
+        "label": "次の講義"
+      },
+      "backward": {
+        "group": "before",
+        "label": "前の講義"
+      }
+    },
+    {
+      "id": "related",
+      "label": "関連",
+      "directed": false,
+      "color": "#a0a0b0",
+      "description": "向きのない関連",
+      "forward": {
+        "group": "related",
+        "label": "関連"
+      },
+      "backward": {
+        "group": "related",
+        "label": "関連"
+      }
+    },
+    {
+      "id": "experiment",
+      "label": "実験",
+      "directed": true,
+      "color": "#e06c9f",
+      "description": "target（実験）で source を体験できる",
+      "forward": {
+        "group": "related",
+        "label": "実験"
+      },
+      "backward": {
+        "group": "related",
+        "label": "実験で扱う知識"
+      }
+    },
+    {
+      "id": "proof",
+      "label": "証明",
+      "directed": true,
+      "color": "#a3876a",
+      "description": "target（証明）が source を証明する",
+      "forward": {
+        "group": "related",
+        "label": "証明"
+      },
+      "backward": {
+        "group": "related",
+        "label": "証明される定理"
+      }
+    }
+  ]
+}
