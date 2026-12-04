@@ -399,6 +399,7 @@ $$12 = xy + yz + zx \ge 3\sqrt[3]{(xy)(yz)(zx)} = 3(xyz)^{2/3} \implies V^{2/3} 
 - **このテキストが扱う中心ノード**：[極値・陰関数定理・ラグランジュの未定乗数法](node:extrema_lagrange)
 - **前提となるノード・テキスト**：[連続関数と微分の基本定理](text:calc_02_continuity_mvt)・[テイラー展開とマクローリン展開](text:calc_03_taylor)・[偏微分と全微分](node:total_differential)・[偏微分と全微分テキスト](text:calc_07_total_differential)・[連鎖律・高次偏微分・多変数テイラー](node:chain_rule_taylor)
 - **次に進むノード**：[重積分とフビニの定理](node:multiple_integral)（第10回・多変数の積分へ）・[常微分方程式の入口](node:ode_intro)
+- **線型代数の教材**：[対称行列のスペクトル定理と二次形式](text:la_12_spectral_quadratic_form)（ヘッセ行列の定値性・シルヴェスターの判定法・同じ例 $x^3-3xy+y^3$）・[固有値・固有ベクトルと対角化](text:la_10_eigen_diagonalization)・[核・像と次元定理](text:la_07_kernel_image_rank)（制約の勾配の一次独立＝ヤコビ行列の階数）
 
 :::note 第09回のまとめ
 この回で多変数の微分（極値・陰関数・条件付き最適化）が完結しました（[▶ 09b後編 11:00 から見る](video:calculus_09b_2@11:00)）。

@@ -453,7 +453,7 @@ $$J_{G \circ F}(1, 0) = J_G(1, 1)\,J_F(1, 0) = \begin{pmatrix} 2 & 1 \\ 1 & 1 \e
 - 前提：[偏微分と全微分](node:total_differential)（第07回） — 全微分の定義と列ベクトル規約のヤコビ行列。
 - 前提：[テイラー展開とマクローリン展開](text:calc_03_taylor)（第03回） — 1変数の2次テイラーの定理を $g(t) = f(a + th)$ に適用した。
 - 前提：[平均値の定理とロピタルの定理](node:mean_value_theorem)（第02回） — シュワルツの定理の2重差分の証明で使用。
-- 前提：[行列と線形写像・逆行列](node:linear_algebra_matrix) / [固有値・対角化とスペクトル定理（二次形式）](node:eigen_quadratic_form) — ヤコビ行列の積と、対称なヘッセ行列が定める二次形式の定値性。
+- 前提：[行列と線形写像・逆行列](node:linear_algebra_matrix) / [固有値・対角化とスペクトル定理（二次形式）](node:eigen_quadratic_form) — ヤコビ行列の積と、対称なヘッセ行列が定める二次形式の定値性。線型代数の教材：[行列と線形写像](text:la_03_matrix_linear_map)（合成と行列の積）・[対称行列のスペクトル定理と二次形式](text:la_12_spectral_quadratic_form)（二次形式の定値性）。
 - この回：[連鎖律・高次偏微分・多変数テイラー](node:chain_rule_taylor)
 - 次の回：[極値・陰関数定理・ラグランジュ未定乗数法](node:extrema_lagrange)（第09回） — 停留点 $\nabla f(a) = 0$ でヘッセ行列 $H(a)$ の正定値・負定値・不定を使って極小・極大・鞍点を判定する。
 - 発展：[変数変換とヤコビアン](node:change_of_variables)（第11回） — 座標変換の連鎖律とヤコビ行列式 $\det J$ を重積分の変数変換へ応用する。

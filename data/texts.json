@@ -1974,6 +1974,2049 @@
         "第12a・12b回 音声と場面（行ごとの時刻）",
         "シラバス検算（第12回の項）"
       ]
+    },
+    {
+      "id": "la_01_vectors_span",
+      "title": "ベクトルと線形結合",
+      "subtitle": "線型代数 第01回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 1,
+      "estimatedMinutes": 70,
+      "conceptIds": [
+        "la_vectors_linear_systems"
+      ],
+      "videoIds": [
+        "linear_algebra_01_1",
+        "linear_algebra_01_2"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 91,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/la_01_vectors_span/text.md",
+      "base": "texts/la_01_vectors_span/",
+      "timeRefs": [
+        {
+          "videoId": "linear_algebra_01_1",
+          "sec": 0,
+          "label": "線型代数へようこそ — 全12回の地図"
+        },
+        {
+          "videoId": "linear_algebra_01_2",
+          "sec": 0,
+          "label": "線形結合と連立一次方程式の対応"
+        },
+        {
+          "videoId": "linear_algebra_01_1",
+          "sec": 81,
+          "label": "第1回の到達目標と問い"
+        },
+        {
+          "videoId": "linear_algebra_01_1",
+          "sec": 379,
+          "label": "係数を変えると平面を覆う（図解）"
+        },
+        {
+          "videoId": "linear_algebra_01_2",
+          "sec": 21,
+          "label": "平行な2本では平面を張れない（図解）"
+        },
+        {
+          "videoId": "linear_algebra_01_1",
+          "sec": 125,
+          "label": "Rⁿ の数ベクトルと列ベクトル表記"
+        },
+        {
+          "videoId": "linear_algebra_01_1",
+          "sec": 173,
+          "label": "矢印と成分の対応（R² と R³）"
+        },
+        {
+          "videoId": "linear_algebra_01_1",
+          "sec": 217,
+          "label": "和とスカラー倍の定義"
+        },
+        {
+          "videoId": "linear_algebra_01_1",
+          "sec": 338,
+          "label": "線形結合 a₁v₁ + … + a_kv_k"
+        },
+        {
+          "videoId": "linear_algebra_01_1",
+          "sec": 419,
+          "label": "張る空間 span{v₁, …, v_k}"
+        },
+        {
+          "videoId": "linear_algebra_01_1",
+          "sec": 267,
+          "label": "基本法則と分配法則の証明"
+        },
+        {
+          "videoId": "linear_algebra_01_1",
+          "sec": 454,
+          "label": "命題：span は 0 を含み演算で閉じる"
+        },
+        {
+          "videoId": "linear_algebra_01_1",
+          "sec": 511,
+          "label": "span の元の線形結合も span の元"
+        },
+        {
+          "videoId": "linear_algebra_01_2",
+          "sec": 58,
+          "label": "定理：R² を張る条件（⇐ の証明）"
+        },
+        {
+          "videoId": "linear_algebra_01_2",
+          "sec": 133,
+          "label": "定理：R² を張る条件（⇒ の証明）"
+        },
+        {
+          "videoId": "linear_algebra_01_2",
+          "sec": 231,
+          "label": "R³ の2本の span と原点を通る平面"
+        },
+        {
+          "videoId": "linear_algebra_01_1",
+          "sec": 558,
+          "label": "線形結合と連立一次方程式の対応"
+        },
+        {
+          "videoId": "linear_algebra_01_2",
+          "sec": 308,
+          "label": "確認問題（3問）"
+        },
+        {
+          "videoId": "linear_algebra_01_2",
+          "sec": 347,
+          "label": "確認問題 1 の解答"
+        },
+        {
+          "videoId": "linear_algebra_01_2",
+          "sec": 398,
+          "label": "確認問題 2 の解答"
+        },
+        {
+          "videoId": "linear_algebra_01_2",
+          "sec": 446,
+          "label": "確認問題 3 の解答"
+        },
+        {
+          "videoId": "linear_algebra_01_2",
+          "sec": 534,
+          "label": "まとめと次回予告"
+        }
+      ],
+      "sources": [
+        "第01回 対話台本",
+        "第01回 板書元データ",
+        "第01回 行別音声時刻（前後編共通）",
+        "第01回 到達目標と前後の回"
+      ]
+    },
+    {
+      "id": "la_02_gaussian_elimination",
+      "title": "連立一次方程式と掃き出し法",
+      "subtitle": "線型代数 第02回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 1,
+      "estimatedMinutes": 90,
+      "conceptIds": [
+        "la_vectors_linear_systems"
+      ],
+      "videoIds": [
+        "linear_algebra_02_1",
+        "linear_algebra_02_2"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 131,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/la_02_gaussian_elimination/text.md",
+      "base": "texts/la_02_gaussian_elimination/",
+      "timeRefs": [
+        {
+          "videoId": "linear_algebra_02_1",
+          "sec": 0,
+          "label": "前編冒頭・到達目標"
+        },
+        {
+          "videoId": "linear_algebra_02_2",
+          "sec": 0,
+          "label": "後編冒頭・唯一解の例"
+        },
+        {
+          "videoId": "linear_algebra_02_1",
+          "sec": 22,
+          "label": "前回の問題1を掃き出す"
+        },
+        {
+          "videoId": "linear_algebra_02_1",
+          "sec": 58,
+          "label": "前回の問題2・解なし"
+        },
+        {
+          "videoId": "linear_algebra_02_1",
+          "sec": 96,
+          "label": "拡大係数行列"
+        },
+        {
+          "videoId": "linear_algebra_02_1",
+          "sec": 127,
+          "label": "行基本変形"
+        },
+        {
+          "videoId": "linear_algebra_02_1",
+          "sec": 239,
+          "label": "階段形と簡約階段形"
+        },
+        {
+          "videoId": "linear_algebra_02_1",
+          "sec": 379,
+          "label": "主変数と自由変数"
+        },
+        {
+          "videoId": "linear_algebra_02_1",
+          "sec": 169,
+          "label": "解集合の不変性"
+        },
+        {
+          "videoId": "linear_algebra_02_1",
+          "sec": 279,
+          "label": "簡約階段形の存在と一意性"
+        },
+        {
+          "videoId": "linear_algebra_02_1",
+          "sec": 429,
+          "label": "解の分類と自由度"
+        },
+        {
+          "videoId": "linear_algebra_02_2",
+          "sec": 104,
+          "label": "同次方程式"
+        },
+        {
+          "videoId": "linear_algebra_02_2",
+          "sec": 194,
+          "label": "特殊解と同次解"
+        },
+        {
+          "videoId": "linear_algebra_02_1",
+          "sec": 188,
+          "label": "不変性の証明"
+        },
+        {
+          "videoId": "linear_algebra_02_1",
+          "sec": 333,
+          "label": "主例の掃き出し"
+        },
+        {
+          "videoId": "linear_algebra_02_1",
+          "sec": 390,
+          "label": "主例の一般解"
+        },
+        {
+          "videoId": "linear_algebra_02_2",
+          "sec": 148,
+          "label": "同次解の線形結合"
+        },
+        {
+          "videoId": "linear_algebra_02_2",
+          "sec": 216,
+          "label": "解の構造の証明"
+        },
+        {
+          "videoId": "linear_algebra_02_2",
+          "sec": 254,
+          "label": "解集合の幾何"
+        },
+        {
+          "videoId": "linear_algebra_02_2",
+          "sec": 11,
+          "label": "唯一解の計算"
+        },
+        {
+          "videoId": "linear_algebra_02_2",
+          "sec": 55,
+          "label": "矛盾行の出現"
+        },
+        {
+          "videoId": "linear_algebra_02_2",
+          "sec": 282,
+          "label": "確認問題3問"
+        },
+        {
+          "videoId": "linear_algebra_02_2",
+          "sec": 319,
+          "label": "確認問題1の解答"
+        },
+        {
+          "videoId": "linear_algebra_02_2",
+          "sec": 367,
+          "label": "確認問題2の解答"
+        },
+        {
+          "videoId": "linear_algebra_02_2",
+          "sec": 399,
+          "label": "確認問題3の解答"
+        },
+        {
+          "videoId": "linear_algebra_02_2",
+          "sec": 437,
+          "label": "まとめ"
+        }
+      ],
+      "sources": [
+        "第02回 台本",
+        "第02回 板書データ",
+        "第02回 行ごとの時刻",
+        "第02回 到達目標・前後の回"
+      ]
+    },
+    {
+      "id": "la_03_matrix_linear_map",
+      "title": "行列と線形写像",
+      "subtitle": "線型代数 第03回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 2,
+      "estimatedMinutes": 75,
+      "conceptIds": [
+        "linear_algebra_matrix"
+      ],
+      "videoIds": [
+        "linear_algebra_03_1"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 199,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/la_03_matrix_linear_map/text.md",
+      "base": "texts/la_03_matrix_linear_map/",
+      "timeRefs": [
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 13,
+          "label": "今回は行列を「ベクトルを別のベクトルへ移す写像」として読み解きます。"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 37,
+          "label": "各方程式の左辺 Lᵢ が su + tv を s Lᵢ(u) + t Lᵢ(v) に"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 76,
+          "label": "Ax は x₁a₁ + x₂a₂ + … + xₙaₙ という列の線形結合で定義しま"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 63,
+          "label": "まず m×n 行列 A と n次元列ベクトル x の積 Ax を定義しましょう。"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 130,
+          "label": "では、一般の写像 f: Rⁿ → Rᵐ に対して「線形写像」を定義します。"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 172,
+          "label": "また、この性質から直ちに f(0) = 0 が導かれます。"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 240,
+          "label": "任意の線形写像 f: Rⁿ → Rᵐ に対し、f(x) = Ax となる行列 A が"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 308,
+          "label": "e₁ = (1, 0)ᵀ と e₂ = (0, 1)ᵀ の行き先を列に並べるだけです"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 342,
+          "label": "x軸への射影は e₁ はそのまま (1, 0)ᵀ、"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 393,
+          "label": "では、いよいよ行列の積を「写像の合成」から定義しましょう。"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 468,
+          "label": "普通の掛け算みたいに (CB)A = C(BA) って結合法則は成り立つの？"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 537,
+          "label": "90°回転 R と x軸鏡映 S を比べると、"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 569,
+          "label": "「掛けて零行列 O なのに、どちらも O ではない」という現象が起きます。"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 202,
+          "label": "A(u + v) は列の線形結合で書くと Σ (uⱼ + vⱼ)aⱼ になります。"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 252,
+          "label": "まず存在の証明です。"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 281,
+          "label": "では一意性はどう示しますか？"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 418,
+          "label": "はい、g(f(su+tv)) = g(sf(u)+tf(v)) = s g(f(u)"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 483,
+          "label": "写像 h, g, f の合成はどちらも x ↦ h(g(f(x))) なので (h "
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 362,
+          "label": "図で見ると、単位正方形がどんな形に移るか一目でわかるね！"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 598,
+          "label": "回転行列 R(α) と R(β) を掛けてみましょう。"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 634,
+          "label": "それでは確認問題を3問出題します。"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 676,
+          "label": "「S の後に R」は R ∘ S だから、行列の積は R が左で RS になります！"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 723,
+          "label": "続いて第2問、f(x) = x + 1 が線形写像でないことを示してください。"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 764,
+          "label": "最後は第3問、A ≠ O なのに A² = O になる例です。"
+        },
+        {
+          "videoId": "linear_algebra_03_1",
+          "sec": 805,
+          "label": "第3回で、行列の掛け算の意味も、順番を変えると結果が違う理由も、"
+        }
+      ],
+      "sources": [
+        "第03回 台本",
+        "第03回 content.json（板書の元データ）",
+        "第03回 音声と場面（行ごとの時刻）",
+        "線型代数 シラバス（第03回の項）"
+      ]
+    },
+    {
+      "id": "la_04_inverse_elementary",
+      "title": "逆行列と基本行列",
+      "subtitle": "線型代数 第04回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 2,
+      "estimatedMinutes": 85,
+      "conceptIds": [
+        "linear_algebra_matrix"
+      ],
+      "videoIds": [
+        "linear_algebra_04_1"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 166,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/la_04_inverse_elementary/text.md",
+      "base": "texts/la_04_inverse_elementary/",
+      "timeRefs": [
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 0,
+          "label": "サクラさん、第4回は「逆行列と基本行列」だね！"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 5,
+          "label": "前回いろんな線形写像を見たけど、元に戻せる写像と戻せない写像があったよね。"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 61,
+          "label": "n×n 正方行列 A に対して、AB = BA = I を満たす n×n 行列 B が存在するとき、"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 263,
+          "label": "単位行列 I に行基本変形を1回だけ施した行列を基本行列といいます。"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 82,
+          "label": "いいえ、ただ1つに決まります。"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 117,
+          "label": "正則行列 A, B の積 AB の逆行列は、"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 173,
+          "label": "2×2 の場合は便利な公式があります。"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 323,
+          "label": "いよいよ今回の中心定理です。"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 88,
+          "label": "結合法則を使って B = BI = B(AC) = (BA)C = IC = C と示せます。"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 152,
+          "label": "式で確かめても (AB)(B⁻¹A⁻¹) = A(BB⁻¹)A⁻¹ = AIA⁻¹ = I になるね"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 194,
+          "label": "はい、[[a, b], [c, d]] と [[d, −b], [−c, a]] を掛けると、"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 296,
+          "label": "行列の積を「行の見方」で見ると、"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 360,
+          "label": "4本の矢印を順番に証明しましょう。"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 377,
+          "label": "(b) ⇒ (c) は第2回の話だね！"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 403,
+          "label": "基本行列をいくつか掛けて Eₖ ⋯ E₁ A = I にできるってことだよね！"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 424,
+          "label": "最後に (d) ⇒ (a)：各基本行列は正則で、正則行列の積は正則なので A も正則です。"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 446,
+          "label": "実は正方行列なら片側だけで十分なんです。"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 474,
+          "label": "だから [A | I] を掃き出して左が I になったら、"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 496,
+          "label": "では 3×3 行列 A = [[1, 2, 3], [0, 1, 4], [5, 6, 0]] で "
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 511,
+          "label": "だからまず R₃ − 5R₁ で3行目の先頭を 0 にするよ。"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 539,
+          "label": "続けて後退消去です。"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 573,
+          "label": "念のため AA⁻¹ を検算すると、"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 607,
+          "label": "次に、AB = AC が成り立つとき、"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 629,
+          "label": "それでは確認問題を3問出題します。"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 666,
+          "label": "第1問の解答をモモさん、お願いします。"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 717,
+          "label": "第2問、AB = I から BA = I を導いてみましょう。"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 757,
+          "label": "最後は第3問、[[1, 2], [2, 4]] が正則でないことを2通りで示してください。"
+        },
+        {
+          "videoId": "linear_algebra_04_1",
+          "sec": 798,
+          "label": "第4回で、第1回から第3回までの知識が「正則性の同値条件」として1つにつながった感じがする！"
+        }
+      ],
+      "sources": [
+        "第04回 台本",
+        "第04回 板書データ",
+        "第04回 音声と場面",
+        "線型代数 制作スケジュール 第04回"
+      ]
+    },
+    {
+      "id": "la_05_vector_space",
+      "title": "ベクトル空間と部分空間",
+      "subtitle": "線型代数 第05回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 2,
+      "estimatedMinutes": 80,
+      "conceptIds": [
+        "vector_space_basis"
+      ],
+      "videoIds": [
+        "linear_algebra_05_1"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 148,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/la_05_vector_space/text.md",
+      "base": "texts/la_05_vector_space/",
+      "timeRefs": [
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 23,
+          "label": "到達目標は、ベクトル空間の公理を使い、ある部分集合が部分空間かど"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 53,
+          "label": "体 K（このシリーズでは主に実数 R）上のベクトル空間 V を定"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 280,
+          "label": "ではベクトル空間 V の部分集合 W が部分空間になるための判定"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 493,
+          "label": "それでは確認問題を3問出題します。"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 32,
+          "label": "そういえば第1回の span も、第2回の同次方程式の解集合も、"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 188,
+          "label": "f(x) = 0.6x と g(x) = sin x に対し、"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 150,
+          "label": "R² の上半平面 {(x, y)ᵀ ｜ y ≥ 0} を考えてみ"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 61,
+          "label": "集合 V に「和」と「スカラー倍」の演算が定義されて閉じていて、"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 97,
+          "label": "なお数の 0 とベクトルの零元 0 の両方が登場するので、"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 115,
+          "label": "たとえば次数 n 以下の多項式全体 Pₙ や多項式全体 P があ"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 129,
+          "label": "同様に m×n 行列全体も成分ごとの和とスカラー倍で零行列 O "
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 168,
+          "label": "なお P や実数列全体のような無限次元の空間では、"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 417,
+          "label": "代わりに W₁ + W₂ = {w₁ + w₂ ｜ w₁ ∈ W"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 210,
+          "label": "ここで、成分を一切使わずに8公理だけから基本性質を導いてみましょ"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 299,
+          "label": "(i) 零元 0 ∈ W、(ii) 和で閉じる、(iii) スカ"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 389,
+          "label": "2つの部分空間 W₁, W₂ があるとき、共通部分 W₁ ∩ W"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 235,
+          "label": "まず零元が 0 と 0' の2つあったら、"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 250,
+          "label": "次に 0v = (0 + 0)v = 0v + 0v なので、"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 264,
+          "label": "そして v + (−1)v = 1v + (−1)v = (1 "
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 308,
+          "label": "なぜなら、交換・結合・分配などの等式の公理は大きな空間 V で成"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 434,
+          "label": "W₁ も W₂ も含む部分空間 U は和で閉じてるから、w₁ +"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 360,
+          "label": "逆に原点を通らない平面は 0 を含まないからダメだよね。"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 458,
+          "label": "R² で W₁ を x軸、W₂ を y軸とすると、W₁ ∪ W₂"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 336,
+          "label": "部分空間の例と非例を見てみましょう。"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 375,
+          "label": "(1, 1)ᵀ と (−1, 1)ᵀ を足すと (0, 2)ᵀ "
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 538,
+          "label": "まず W₁ は、(0, 0, 0)ᵀ を入れると 0+0+0 ="
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 582,
+          "label": "第2問、多項式空間 P₂ の部分集合 W が部分空間であることを"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 626,
+          "label": "最後は第3問、W₁ ∪ W₂ が部分空間になるのは一方が他方を含"
+        },
+        {
+          "videoId": "linear_algebra_05_1",
+          "sec": 697,
+          "label": "第5回で「ベクトル＝公理を満たす集合の元」という抽象的な見方がわ"
+        }
+      ],
+      "sources": [
+        "第05回 台本",
+        "第05回 板書データ",
+        "第05回 行ごとの時刻",
+        "講義スケジュール 第05回"
+      ]
+    },
+    {
+      "id": "la_06_basis_dimension",
+      "title": "一次独立・基底・次元",
+      "subtitle": "線型代数 第06回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 2,
+      "estimatedMinutes": 90,
+      "conceptIds": [
+        "vector_space_basis"
+      ],
+      "videoIds": [
+        "linear_algebra_06_1",
+        "linear_algebra_06_2"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 121,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/la_06_basis_dimension/text.md",
+      "base": "texts/la_06_basis_dimension/",
+      "timeRefs": [
+        {
+          "videoId": "linear_algebra_06_1",
+          "sec": 0,
+          "label": "サクラさん、第6回は「一次独立・基底・次元」だね！"
+        },
+        {
+          "videoId": "linear_algebra_06_2",
+          "sec": 0,
+          "label": "サクラさん、第6回の後編だね！"
+        },
+        {
+          "videoId": "linear_algebra_06_1",
+          "sec": 41,
+          "label": "なお本回では基本的に V は有限次元、すなわち有限個のベクトルで張られる空間と仮"
+        },
+        {
+          "videoId": "linear_algebra_06_1",
+          "sec": 129,
+          "label": "右の図のように、R³ で v₃ = v₁ + v₂ なら3本は同一平面に乗って従"
+        },
+        {
+          "videoId": "linear_algebra_06_1",
+          "sec": 236,
+          "label": "たとえば R² では標準基底 e₁, e₂ だけでなく、"
+        },
+        {
+          "videoId": "linear_algebra_06_1",
+          "sec": 57,
+          "label": "では一次独立を定義します。"
+        },
+        {
+          "videoId": "linear_algebra_06_1",
+          "sec": 84,
+          "label": "たとえば組の中に零ベクトル 0 が含まれていれば、"
+        },
+        {
+          "videoId": "linear_algebra_06_1",
+          "sec": 197,
+          "label": "いよいよ「基底」を定義します。"
+        },
+        {
+          "videoId": "linear_algebra_06_1",
+          "sec": 249,
+          "label": "Kⁿ の標準基底 e₁, …, eₙ 以外にも、多項式空間 Pₙ の基底を見てみ"
+        },
+        {
+          "videoId": "linear_algebra_06_1",
+          "sec": 414,
+          "label": "なお、多項式全体 P はどんな n でも 1, x, …, xⁿ が一次独立なの"
+        },
+        {
+          "videoId": "linear_algebra_06_1",
+          "sec": 104,
+          "label": "一次従属であることは「ある1本が他のベクトルの線形結合で表せること」と同値です。"
+        },
+        {
+          "videoId": "linear_algebra_06_1",
+          "sec": 155,
+          "label": "v₁, …, vₖ を列に並べた行列 A を作ると、"
+        },
+        {
+          "videoId": "linear_algebra_06_1",
+          "sec": 298,
+          "label": "いよいよ今回のヤマ場「次元の一意性」を証明するための基本補題を示します。"
+        },
+        {
+          "videoId": "linear_algebra_06_2",
+          "sec": 26,
+          "label": "まず基底の延長定理です。"
+        },
+        {
+          "videoId": "linear_algebra_06_2",
+          "sec": 117,
+          "label": "次に部分空間の次元です。"
+        },
+        {
+          "videoId": "linear_algebra_06_2",
+          "sec": 174,
+          "label": "次は第5回で学んだ共通部分 W₁ ∩ W₂ と和空間 W₁ + W₂ を結ぶ「次"
+        },
+        {
+          "videoId": "linear_algebra_06_1",
+          "sec": 114,
+          "label": "もし cᵢ ≠ 0 なら cᵢ で割って移項すれば vᵢ が残りの線形結合で表せ"
+        },
+        {
+          "videoId": "linear_algebra_06_1",
+          "sec": 220,
+          "label": "「張る」から表し方が存在して、"
+        },
+        {
+          "videoId": "linear_algebra_06_1",
+          "sec": 324,
+          "label": "wⱼ をそれぞれ v₁, …, vₘ の線形結合 wⱼ = Σ aᵢⱼ vᵢ で"
+        },
+        {
+          "videoId": "linear_algebra_06_1",
+          "sec": 344,
+          "label": "これがすべての i で 0 になる条件は、式が m 本で未知数が m + 1 個"
+        },
+        {
+          "videoId": "linear_algebra_06_1",
+          "sec": 376,
+          "label": "基本補題を使うと、V の基底の本数が選び方によらず一定であることが証明できます。"
+        },
+        {
+          "videoId": "linear_algebra_06_2",
+          "sec": 49,
+          "label": "c₁v₁ + … + cₖvₖ + cₖ₊₁vₖ₊₁ = 0 とおきます。"
+        },
+        {
+          "videoId": "linear_algebra_06_2",
+          "sec": 91,
+          "label": "逆に V を張る有限個の組からは、"
+        },
+        {
+          "videoId": "linear_algebra_06_2",
+          "sec": 137,
+          "label": "基本補題のおかげで、W の中の一次独立な組は n 本を超えられません。"
+        },
+        {
+          "videoId": "linear_algebra_06_2",
+          "sec": 207,
+          "label": "次元公式を厳密に証明しましょう。"
+        },
+        {
+          "videoId": "linear_algebra_06_2",
+          "sec": 251,
+          "label": "Σ aᵢ uᵢ + Σ bⱼ vⱼ + Σ cₖ wₖ = 0 とおきます。"
+        },
+        {
+          "videoId": "linear_algebra_06_2",
+          "sec": 299,
+          "label": "それでは確認問題を3問出題します。"
+        },
+        {
+          "videoId": "linear_algebra_06_2",
+          "sec": 335,
+          "label": "第1問の解答をモモさん、お願いします。"
+        },
+        {
+          "videoId": "linear_algebra_06_2",
+          "sec": 386,
+          "label": "第2問、多項式の部分空間 W の基底と次元はどうなりましたか？"
+        },
+        {
+          "videoId": "linear_algebra_06_2",
+          "sec": 448,
+          "label": "最後は第3問です。"
+        },
+        {
+          "videoId": "linear_algebra_06_2",
+          "sec": 500,
+          "label": "第6回で「一次独立」「基底」「次元」が全部つながって、空間の大きさを正確に測れる"
+        }
+      ],
+      "sources": [
+        "第06a回 台本",
+        "第06b回 台本",
+        "第06a回 板書",
+        "第06b回 板書",
+        "第06a回 行ごとの時刻",
+        "第06b回 行ごとの時刻",
+        "第06回 到達目標"
+      ]
+    },
+    {
+      "id": "la_07_kernel_image_rank",
+      "title": "核・像と次元定理",
+      "subtitle": "線型代数 第07回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 2,
+      "estimatedMinutes": 90,
+      "conceptIds": [
+        "kernel_image_rank"
+      ],
+      "videoIds": [
+        "linear_algebra_07_1"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 140,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/la_07_kernel_image_rank/text.md",
+      "base": "texts/la_07_kernel_image_rank/",
+      "timeRefs": [
+        {
+          "videoId": "linear_algebra_07_1",
+          "sec": 0,
+          "label": "第7回の到達目標と前回からの接続"
+        },
+        {
+          "videoId": "linear_algebra_07_1",
+          "sec": 47,
+          "label": "一般の線形写像 f: V → W の定義と例"
+        },
+        {
+          "videoId": "linear_algebra_07_1",
+          "sec": 86,
+          "label": "核 Ker f と像 Im f の定義と図解"
+        },
+        {
+          "videoId": "linear_algebra_07_1",
+          "sec": 118,
+          "label": "Ker f と Im f の部分空間性"
+        },
+        {
+          "videoId": "linear_algebra_07_1",
+          "sec": 146,
+          "label": "定理：f が単射 ⇔ Ker f = {0}"
+        },
+        {
+          "videoId": "linear_algebra_07_1",
+          "sec": 191,
+          "label": "次元定理（rank-nullity）：主張と図"
+        },
+        {
+          "videoId": "linear_algebra_07_1",
+          "sec": 237,
+          "label": "次元定理の証明（張る・一次独立）"
+        },
+        {
+          "videoId": "linear_algebra_07_1",
+          "sec": 308,
+          "label": "行列 A の Ker A・Im A と階数 rank A"
+        },
+        {
+          "videoId": "linear_algebra_07_1",
+          "sec": 377,
+          "label": "行階数＝列階数・可解性・次元が等しいときの系"
+        },
+        {
+          "videoId": "linear_algebra_07_1",
+          "sec": 421,
+          "label": "主例（前半）：簡約階段形への掃き出し"
+        },
+        {
+          "videoId": "linear_algebra_07_1",
+          "sec": 433,
+          "label": "主例（中盤）：rank A と Im A の基底"
+        },
+        {
+          "videoId": "linear_algebra_07_1",
+          "sec": 472,
+          "label": "主例（後半）：Ker A の基底と次元定理・回収"
+        },
+        {
+          "videoId": "linear_algebra_07_1",
+          "sec": 533,
+          "label": "確認問題（3問）"
+        },
+        {
+          "videoId": "linear_algebra_07_1",
+          "sec": 570,
+          "label": "確認問題 1 の解答（前半：簡約階段形への変形）"
+        },
+        {
+          "videoId": "linear_algebra_07_1",
+          "sec": 576,
+          "label": "確認問題 1 の解答（中盤：簡約階段形の完成）"
+        },
+        {
+          "videoId": "linear_algebra_07_1",
+          "sec": 596,
+          "label": "確認問題 1 の解答（後半：Im B と Ker B）"
+        },
+        {
+          "videoId": "linear_algebra_07_1",
+          "sec": 635,
+          "label": "確認問題 2 の解答"
+        },
+        {
+          "videoId": "linear_algebra_07_1",
+          "sec": 676,
+          "label": "確認問題 3 の解答"
+        },
+        {
+          "videoId": "linear_algebra_07_1",
+          "sec": 736,
+          "label": "まとめと次回予告"
+        }
+      ],
+      "sources": [
+        "第07回 台本",
+        "第07回 板書",
+        "第07回 行ごとの時刻",
+        "第07回 到達目標"
+      ]
+    },
+    {
+      "id": "la_08_change_of_basis",
+      "title": "表現行列と基底変換",
+      "subtitle": "線型代数 第08回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 2,
+      "estimatedMinutes": 80,
+      "conceptIds": [
+        "change_of_basis"
+      ],
+      "videoIds": [
+        "linear_algebra_08_1"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 109,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/la_08_change_of_basis/text.md",
+      "base": "texts/la_08_change_of_basis/",
+      "timeRefs": [
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 0,
+          "label": "第8回の導入と前回との接続"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 15,
+          "label": "第8回の到達目標"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 42,
+          "label": "座標写像 v ↦ [v]_E の定義"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 59,
+          "label": "座標写像の線形性と同型 V ≅ Kⁿ"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 84,
+          "label": "表現行列の定義"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 109,
+          "label": "基本定理 [f(v)]_F = A[v]_E の証明"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 129,
+          "label": "可換図式の意味"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 142,
+          "label": "合成写像の表現行列 BA"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 150,
+          "label": "主例 (a)：微分 D: P₂ → P₂ の表現行列"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 180,
+          "label": "主例 (a)：行列の積による微分の検算"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 202,
+          "label": "基底変換行列 P と [v]_E = P[v]_{E'}"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 237,
+          "label": "基底変換の向きの注意"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 252,
+          "label": "基底変換行列 P の正則性"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 272,
+          "label": "基底変換の公式 B = P⁻¹AP の証明"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 298,
+          "label": "主例 (b)：R² での基底変換（対角化の予告）"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 351,
+          "label": "標準基底と斜交基底での見え方"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 368,
+          "label": "相似の定義と相似不変量"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 388,
+          "label": "相似不変量：階数 rank A"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 397,
+          "label": "相似不変量：トレース tr A"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 429,
+          "label": "確認問題（3問）"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 464,
+          "label": "確認問題 1 の解答"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 498,
+          "label": "確認問題 2 の解答"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 559,
+          "label": "確認問題 3 の解答"
+        },
+        {
+          "videoId": "linear_algebra_08_1",
+          "sec": 597,
+          "label": "第8回のまとめと次回予告"
+        }
+      ],
+      "sources": [
+        "第08回 台本",
+        "第08回 content.json（板書の元データ）",
+        "第08回 音声と場面（行ごとの時刻）",
+        "線型代数 シラバス（第08回の項）"
+      ]
+    },
+    {
+      "id": "la_09_determinant",
+      "title": "行列式",
+      "subtitle": "線型代数 第09回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 2,
+      "estimatedMinutes": 90,
+      "conceptIds": [
+        "determinant"
+      ],
+      "videoIds": [
+        "linear_algebra_09_1",
+        "linear_algebra_09_2"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 147,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/la_09_determinant/text.md",
+      "base": "texts/la_09_determinant/",
+      "timeRefs": [
+        {
+          "videoId": "linear_algebra_09_1",
+          "sec": 0,
+          "label": "第09a回 導入と到達目標"
+        },
+        {
+          "videoId": "linear_algebra_09_1",
+          "sec": 26,
+          "label": "2×2 の符号付き面積"
+        },
+        {
+          "videoId": "linear_algebra_09_1",
+          "sec": 49,
+          "label": "3×3 の平行六面体と列の3性質"
+        },
+        {
+          "videoId": "linear_algebra_09_1",
+          "sec": 60,
+          "label": "列についての3性質 (D1)〜(D3)"
+        },
+        {
+          "videoId": "linear_algebra_09_1",
+          "sec": 86,
+          "label": "(D1)(D2) からの3つの帰結"
+        },
+        {
+          "videoId": "linear_algebra_09_1",
+          "sec": 107,
+          "label": "他列の定数倍を加えても不変"
+        },
+        {
+          "videoId": "linear_algebra_09_1",
+          "sec": 119,
+          "label": "一次従属なら det = 0"
+        },
+        {
+          "videoId": "linear_algebra_09_1",
+          "sec": 135,
+          "label": "置換と符号 sgn σ"
+        },
+        {
+          "videoId": "linear_algebra_09_1",
+          "sec": 163,
+          "label": "互換の符号と乗法性"
+        },
+        {
+          "videoId": "linear_algebra_09_1",
+          "sec": 176,
+          "label": "ライプニッツの公式の導出（一意性）"
+        },
+        {
+          "videoId": "linear_algebra_09_1",
+          "sec": 231,
+          "label": "ライプニッツの公式の存在証明"
+        },
+        {
+          "videoId": "linear_algebra_09_1",
+          "sec": 270,
+          "label": "2×2 の行列式（ad − bc の再現）"
+        },
+        {
+          "videoId": "linear_algebra_09_1",
+          "sec": 279,
+          "label": "3×3 のサラスの方法（3×3限定）"
+        },
+        {
+          "videoId": "linear_algebra_09_1",
+          "sec": 306,
+          "label": "三角行列の行列式と列基本変形"
+        },
+        {
+          "videoId": "linear_algebra_09_2",
+          "sec": 0,
+          "label": "第09b回 導入"
+        },
+        {
+          "videoId": "linear_algebra_09_2",
+          "sec": 9,
+          "label": "転置不変性 det Aᵀ = det A"
+        },
+        {
+          "videoId": "linear_algebra_09_2",
+          "sec": 35,
+          "label": "行基本変形と行列式"
+        },
+        {
+          "videoId": "linear_algebra_09_2",
+          "sec": 47,
+          "label": "積公式 det(AB) = det A · det B の証明"
+        },
+        {
+          "videoId": "linear_algebra_09_2",
+          "sec": 101,
+          "label": "正則性の判定と det(A⁻¹)"
+        },
+        {
+          "videoId": "linear_algebra_09_2",
+          "sec": 125,
+          "label": "正則性の逆向きの証明"
+        },
+        {
+          "videoId": "linear_algebra_09_2",
+          "sec": 146,
+          "label": "相似不変性 det(P⁻¹AP) = det A"
+        },
+        {
+          "videoId": "linear_algebra_09_2",
+          "sec": 159,
+          "label": "余因子展開（列・行に沿った展開）"
+        },
+        {
+          "videoId": "linear_algebra_09_2",
+          "sec": 187,
+          "label": "余因子展開の証明の概略"
+        },
+        {
+          "videoId": "linear_algebra_09_2",
+          "sec": 208,
+          "label": "余因子行列 adj A と A·adj A = (det A)I"
+        },
+        {
+          "videoId": "linear_algebra_09_2",
+          "sec": 244,
+          "label": "逆行列の公式とクラメルの公式"
+        },
+        {
+          "videoId": "linear_algebra_09_2",
+          "sec": 280,
+          "label": "主例：3×3 行列の展開と adj A"
+        },
+        {
+          "videoId": "linear_algebra_09_2",
+          "sec": 321,
+          "label": "注意：det(A+B) ≠ det A + det B"
+        },
+        {
+          "videoId": "linear_algebra_09_2",
+          "sec": 334,
+          "label": "確認問題（3問）"
+        },
+        {
+          "videoId": "linear_algebra_09_2",
+          "sec": 372,
+          "label": "確認問題1の解答（4×4 行基本変形）"
+        },
+        {
+          "videoId": "linear_algebra_09_2",
+          "sec": 415,
+          "label": "確認問題2の解答（ヴァンデルモンド）"
+        },
+        {
+          "videoId": "linear_algebra_09_2",
+          "sec": 453,
+          "label": "確認問題3の解答（det(cA) = cⁿ det A）"
+        },
+        {
+          "videoId": "linear_algebra_09_2",
+          "sec": 483,
+          "label": "第09回のまとめと次回予告"
+        }
+      ],
+      "sources": [
+        "第09a回 台本",
+        "第09b回 台本",
+        "第09a回 板書",
+        "第09b回 板書",
+        "第09a回 行ごとの時刻",
+        "第09b回 行ごとの時刻",
+        "第09回 到達目標"
+      ]
+    },
+    {
+      "id": "la_10_eigen_diagonalization",
+      "title": "固有値・固有ベクトルと対角化",
+      "subtitle": "線型代数 第10回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 3,
+      "estimatedMinutes": 90,
+      "conceptIds": [
+        "eigen_quadratic_form"
+      ],
+      "videoIds": [
+        "linear_algebra_10_1",
+        "linear_algebra_10_2"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 139,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/la_10_eigen_diagonalization/text.md",
+      "base": "texts/la_10_eigen_diagonalization/",
+      "timeRefs": [
+        {
+          "videoId": "linear_algebra_10_1",
+          "sec": 7,
+          "label": "第08回の主例と到達目標"
+        },
+        {
+          "videoId": "linear_algebra_10_1",
+          "sec": 32,
+          "label": "固有ベクトルの幾何的イメージ"
+        },
+        {
+          "videoId": "linear_algebra_10_1",
+          "sec": 41,
+          "label": "固有値・固有ベクトルの定義"
+        },
+        {
+          "videoId": "linear_algebra_10_1",
+          "sec": 55,
+          "label": "v ≠ 0 を課す理由"
+        },
+        {
+          "videoId": "linear_algebra_10_1",
+          "sec": 65,
+          "label": "固有空間 V(λ) の定義"
+        },
+        {
+          "videoId": "linear_algebra_10_1",
+          "sec": 82,
+          "label": "特性方程式 det(A − λI) = 0 の導出"
+        },
+        {
+          "videoId": "linear_algebra_10_1",
+          "sec": 104,
+          "label": "特性多項式と符号の注意"
+        },
+        {
+          "videoId": "linear_algebra_10_1",
+          "sec": 118,
+          "label": "特性多項式の相似不変性"
+        },
+        {
+          "videoId": "linear_algebra_10_1",
+          "sec": 141,
+          "label": "トレースは固有値の和、行列式は固有値の積"
+        },
+        {
+          "videoId": "linear_algebra_10_1",
+          "sec": 162,
+          "label": "相異なる固有値の固有ベクトルの一次独立性"
+        },
+        {
+          "videoId": "linear_algebra_10_1",
+          "sec": 170,
+          "label": "一次独立性の帰納法による証明"
+        },
+        {
+          "videoId": "linear_algebra_10_1",
+          "sec": 199,
+          "label": "代数的重複度と幾何的重複度"
+        },
+        {
+          "videoId": "linear_algebra_10_1",
+          "sec": 217,
+          "label": "1 ≤ 幾何的重複度 ≤ 代数的重複度の証明"
+        },
+        {
+          "videoId": "linear_algebra_10_1",
+          "sec": 242,
+          "label": "対角化可能の判定定理"
+        },
+        {
+          "videoId": "linear_algebra_10_1",
+          "sec": 274,
+          "label": "異なる固有空間の基底の一次独立性の証明"
+        },
+        {
+          "videoId": "linear_algebra_10_1",
+          "sec": 287,
+          "label": "系：相異なる n 個の固有値（十分条件）"
+        },
+        {
+          "videoId": "linear_algebra_10_2",
+          "sec": 6,
+          "label": "例(a)：A = [[2, 1], [1, 2]] の対角化"
+        },
+        {
+          "videoId": "linear_algebra_10_2",
+          "sec": 44,
+          "label": "例(b)：重複固有値でも対角化できる 3×3 行列"
+        },
+        {
+          "videoId": "linear_algebra_10_2",
+          "sec": 82,
+          "label": "例(c)：対角化できないせん断行列 J"
+        },
+        {
+          "videoId": "linear_algebra_10_2",
+          "sec": 115,
+          "label": "例(d)：回転行列 R(θ) と体 K への依存性"
+        },
+        {
+          "videoId": "linear_algebra_10_2",
+          "sec": 137,
+          "label": "C 上での回転行列の固有値と対角化"
+        },
+        {
+          "videoId": "linear_algebra_10_2",
+          "sec": 155,
+          "label": "行列のべき乗 Aⁿ = PDⁿP⁻¹"
+        },
+        {
+          "videoId": "linear_algebra_10_2",
+          "sec": 174,
+          "label": "フィボナッチ行列と固有値 φ, ψ"
+        },
+        {
+          "videoId": "linear_algebra_10_2",
+          "sec": 191,
+          "label": "確認問題（3問）"
+        },
+        {
+          "videoId": "linear_algebra_10_2",
+          "sec": 228,
+          "label": "確認問題 1 の解答"
+        },
+        {
+          "videoId": "linear_algebra_10_2",
+          "sec": 265,
+          "label": "確認問題 2 の解答"
+        },
+        {
+          "videoId": "linear_algebra_10_2",
+          "sec": 294,
+          "label": "確認問題 3 の解答（ビネの公式）"
+        },
+        {
+          "videoId": "linear_algebra_10_2",
+          "sec": 325,
+          "label": "第10回のまとめと次回予告"
+        }
+      ],
+      "sources": [
+        "第10a回 前編 台本",
+        "第10b回 後編 台本",
+        "第10回 content.json（板書の元データ）",
+        "第10回 音声と場面（行ごとの時刻）",
+        "講義スケジュール（第10回の項）"
+      ]
+    },
+    {
+      "id": "la_11_inner_product",
+      "title": "内積空間と直交化",
+      "subtitle": "線型代数 第11回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 3,
+      "estimatedMinutes": 95,
+      "conceptIds": [
+        "inner_product_orthogonal"
+      ],
+      "videoIds": [
+        "linear_algebra_11_1",
+        "linear_algebra_11_2"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 109,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/la_11_inner_product/text.md",
+      "base": "texts/la_11_inner_product/",
+      "timeRefs": [
+        {
+          "videoId": "linear_algebra_11_1",
+          "sec": 0,
+          "label": "第11a回 導入と実数体 R 上の扱い"
+        },
+        {
+          "videoId": "linear_algebra_11_1",
+          "sec": 20,
+          "label": "第10回の固有ベクトルの直交性との接続"
+        },
+        {
+          "videoId": "linear_algebra_11_1",
+          "sec": 44,
+          "label": "Rⁿ の標準内積と実内積の3公理"
+        },
+        {
+          "videoId": "linear_algebra_11_1",
+          "sec": 64,
+          "label": "重み付き内積と多項式空間の積分内積"
+        },
+        {
+          "videoId": "linear_algebra_11_1",
+          "sec": 89,
+          "label": "ノルムとコーシー＝シュワルツの不等式"
+        },
+        {
+          "videoId": "linear_algebra_11_1",
+          "sec": 109,
+          "label": "コーシー＝シュワルツの不等式の証明"
+        },
+        {
+          "videoId": "linear_algebra_11_1",
+          "sec": 122,
+          "label": "コーシー＝シュワルツの等号成立条件"
+        },
+        {
+          "videoId": "linear_algebra_11_1",
+          "sec": 135,
+          "label": "三角不等式の証明"
+        },
+        {
+          "videoId": "linear_algebra_11_1",
+          "sec": 152,
+          "label": "一般の内積空間における角度の定義"
+        },
+        {
+          "videoId": "linear_algebra_11_1",
+          "sec": 160,
+          "label": "直交と一次独立性"
+        },
+        {
+          "videoId": "linear_algebra_11_1",
+          "sec": 183,
+          "label": "一次独立でも直交しない反例"
+        },
+        {
+          "videoId": "linear_algebra_11_1",
+          "sec": 193,
+          "label": "正規直交基底と座標の公式"
+        },
+        {
+          "videoId": "linear_algebra_11_1",
+          "sec": 204,
+          "label": "グラム＝シュミットの直交化の手順"
+        },
+        {
+          "videoId": "linear_algebra_11_1",
+          "sec": 233,
+          "label": "グラム＝シュミットの帰納法による証明"
+        },
+        {
+          "videoId": "linear_algebra_11_1",
+          "sec": 252,
+          "label": "グラム＝シュミットの計算例（R²）"
+        },
+        {
+          "videoId": "linear_algebra_11_2",
+          "sec": 0,
+          "label": "第11b回 導入と直交補空間 W⊥"
+        },
+        {
+          "videoId": "linear_algebra_11_2",
+          "sec": 7,
+          "label": "直交直和分解 V = W ⊕ W⊥"
+        },
+        {
+          "videoId": "linear_algebra_11_2",
+          "sec": 20,
+          "label": "V = W ⊕ W⊥ の証明"
+        },
+        {
+          "videoId": "linear_algebra_11_2",
+          "sec": 44,
+          "label": "直交射影 PW(v) の定義と注意点"
+        },
+        {
+          "videoId": "linear_algebra_11_2",
+          "sec": 64,
+          "label": "最良近似定理とその証明"
+        },
+        {
+          "videoId": "linear_algebra_11_2",
+          "sec": 83,
+          "label": "最小二乗法と残差の直交性"
+        },
+        {
+          "videoId": "linear_algebra_11_2",
+          "sec": 107,
+          "label": "正規方程式と解の一意性"
+        },
+        {
+          "videoId": "linear_algebra_11_2",
+          "sec": 123,
+          "label": "直交行列 QᵀQ = I と内積・長さ・角度の保存"
+        },
+        {
+          "videoId": "linear_algebra_11_2",
+          "sec": 148,
+          "label": "直交行列の行列式 det Q = ±1"
+        },
+        {
+          "videoId": "linear_algebra_11_2",
+          "sec": 159,
+          "label": "確認問題（3問）"
+        },
+        {
+          "videoId": "linear_algebra_11_2",
+          "sec": 196,
+          "label": "確認問題1の解答（3×3 グラム＝シュミット）"
+        },
+        {
+          "videoId": "linear_algebra_11_2",
+          "sec": 251,
+          "label": "確認問題2の解答（平面への直交射影と距離）"
+        },
+        {
+          "videoId": "linear_algebra_11_2",
+          "sec": 284,
+          "label": "確認問題3の解答（最小二乗直線）"
+        },
+        {
+          "videoId": "linear_algebra_11_2",
+          "sec": 325,
+          "label": "第11回のまとめと次回予告"
+        }
+      ],
+      "sources": [
+        "第11a回 台本",
+        "第11b回 台本",
+        "第11a回 板書",
+        "第11b回 板書",
+        "第11a回 行ごとの時刻",
+        "第11b回 行ごとの時刻",
+        "第11回 到達目標"
+      ]
+    },
+    {
+      "id": "la_12_spectral_quadratic_form",
+      "title": "対称行列のスペクトル定理と二次形式",
+      "subtitle": "線型代数 第12回",
+      "lang": "ja",
+      "subject": "math",
+      "level": 3,
+      "estimatedMinutes": 90,
+      "conceptIds": [
+        "eigen_quadratic_form"
+      ],
+      "videoIds": [
+        "linear_algebra_12_1",
+        "linear_algebra_12_2"
+      ],
+      "status": "approved",
+      "approvedAt": "2026-12-04",
+      "verification": {
+        "status": "passed",
+        "checkedAt": "2026-12-04",
+        "checks": 117,
+        "humanReview": "done"
+      },
+      "updated": "2026-12-04",
+      "body": "texts/la_12_spectral_quadratic_form/text.md",
+      "base": "texts/la_12_spectral_quadratic_form/",
+      "timeRefs": [
+        {
+          "videoId": "linear_algebra_12_1",
+          "sec": 0,
+          "label": "第12a回 導入と到達目標"
+        },
+        {
+          "videoId": "linear_algebra_12_1",
+          "sec": 16,
+          "label": "固有ベクトルが直交する理由（Aᵀ = A）"
+        },
+        {
+          "videoId": "linear_algebra_12_1",
+          "sec": 31,
+          "label": "基本性質 〈Ax, y〉 = 〈x, Ay〉"
+        },
+        {
+          "videoId": "linear_algebra_12_1",
+          "sec": 50,
+          "label": "定理1：固有値の実数性"
+        },
+        {
+          "videoId": "linear_algebra_12_1",
+          "sec": 63,
+          "label": "定理1の証明（複素内積）"
+        },
+        {
+          "videoId": "linear_algebra_12_1",
+          "sec": 86,
+          "label": "エルミート行列への拡張"
+        },
+        {
+          "videoId": "linear_algebra_12_1",
+          "sec": 93,
+          "label": "定理2：異なる固有値の固有ベクトルは直交"
+        },
+        {
+          "videoId": "linear_algebra_12_1",
+          "sec": 112,
+          "label": "A = [[2,1],[1,2]] の直交性の回収"
+        },
+        {
+          "videoId": "linear_algebra_12_1",
+          "sec": 125,
+          "label": "スペクトル定理の主張と帰納法の準備"
+        },
+        {
+          "videoId": "linear_algebra_12_1",
+          "sec": 132,
+          "label": "実単位固有ベクトル q₁ の存在"
+        },
+        {
+          "videoId": "linear_algebra_12_1",
+          "sec": 148,
+          "label": "帰納法の前半：ブロック対角化 Q₁ᵀAQ₁"
+        },
+        {
+          "videoId": "linear_algebra_12_1",
+          "sec": 173,
+          "label": "帰納法の後半：Q = Q₁ diag(1, Q′)"
+        },
+        {
+          "videoId": "linear_algebra_12_1",
+          "sec": 186,
+          "label": "逆の証明（直交対角化可能 ⇒ 対称）"
+        },
+        {
+          "videoId": "linear_algebra_12_1",
+          "sec": 198,
+          "label": "直交対角化の計算手順"
+        },
+        {
+          "videoId": "linear_algebra_12_1",
+          "sec": 212,
+          "label": "重複固有値でのグラム＝シュミットの注意"
+        },
+        {
+          "videoId": "linear_algebra_12_1",
+          "sec": 219,
+          "label": "具体例 A = [[2,1],[1,2]] の直交対角化"
+        },
+        {
+          "videoId": "linear_algebra_12_2",
+          "sec": 0,
+          "label": "第12b回 導入（二次形式へ）"
+        },
+        {
+          "videoId": "linear_algebra_12_2",
+          "sec": 7,
+          "label": "二次形式の定義と対称行列への一意化"
+        },
+        {
+          "videoId": "linear_algebra_12_2",
+          "sec": 34,
+          "label": "主軸変換 x = Qy による交差項の消去"
+        },
+        {
+          "videoId": "linear_algebra_12_2",
+          "sec": 49,
+          "label": "主軸変換の幾何的意味（形を変えない回転）"
+        },
+        {
+          "videoId": "linear_algebra_12_2",
+          "sec": 59,
+          "label": "主例 5x² − 4xy + 8y² = 36 の主軸変換"
+        },
+        {
+          "videoId": "linear_algebra_12_2",
+          "sec": 91,
+          "label": "主例の図解と楕円上の点の検算"
+        },
+        {
+          "videoId": "linear_algebra_12_2",
+          "sec": 105,
+          "label": "2変数二次曲線 q(x) = 1 の分類"
+        },
+        {
+          "videoId": "linear_algebra_12_2",
+          "sec": 122,
+          "label": "正定値性の定義と固有値条件"
+        },
+        {
+          "videoId": "linear_algebra_12_2",
+          "sec": 135,
+          "label": "2×2 の判定法とシルヴェスターの判定法"
+        },
+        {
+          "videoId": "linear_algebra_12_2",
+          "sec": 148,
+          "label": "確認問題（3問）"
+        },
+        {
+          "videoId": "linear_algebra_12_2",
+          "sec": 183,
+          "label": "確認問題1の解答（3×3 直交対角化）"
+        },
+        {
+          "videoId": "linear_algebra_12_2",
+          "sec": 219,
+          "label": "確認問題2・3の解答"
+        },
+        {
+          "videoId": "linear_algebra_12_2",
+          "sec": 248,
+          "label": "さらなる発展の予告（SVD・ジョルダン・関数空間）"
+        },
+        {
+          "videoId": "linear_algebra_12_2",
+          "sec": 275,
+          "label": "全12回の総まとめと完結"
+        }
+      ],
+      "sources": [
+        "第12a回 台本",
+        "第12b回 台本",
+        "第12a回 板書",
+        "第12b回 板書",
+        "第12a回 行ごとの時刻",
+        "第12b回 行ごとの時刻",
+        "第12回 到達目標"
+      ]
     }
   ]
 }

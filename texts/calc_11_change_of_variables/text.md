@@ -619,6 +619,7 @@ $$\int_0^{\pi/2} \sin^2\theta\cos^4\theta\,d\theta = \frac{1}{2}\,B\!\left(\frac
   - [広義積分と収束判定](node:improper_integral)（[第05回 学習テキスト](text:calc_05_improper_integral)） — 第05回で保留していた**ガウス積分の値 $\sqrt{\pi}$**、**$\Gamma(1/2) = \sqrt{\pi}$**、**$B(p, q) = \frac{\Gamma(p)\Gamma(q)}{\Gamma(p+q)}$** を本回ですべて証明した。
   - [偏微分と全微分](node:total_differential)（[第07回 学習テキスト](text:calc_07_total_differential)） — ヤコビ行列の1次近似が面積拡大率 $|\det J|$（特に極座標では $r$）を与えることを回収した。
   - [重積分とフビニの定理](node:multiple_integral)（[第10回 学習テキスト](text:calc_10_multiple_integral)） — 累次積分による計算基盤に加え、反例 $\frac{x^2 - y^2}{(x^2 + y^2)^2}$ の絶対積分発散を極座標で解明した。
+- **線型代数の教材**：[行列式](text:la_09_determinant) — 行列式を符号付き体積の拡大率として特徴づけ、積公式・余因子展開を証明する（極座標・球座標のヤコビアンも検算）。
 - **前提となるノード**：[リーマン積分](node:riemann_integral)（[第04回 学習テキスト](text:calc_04_riemann_integral)）、[合成関数の微分と多変数テイラー展開](node:chain_rule_taylor)、[極値問題とラグランジュの未定乗数法](node:extrema_lagrange)
 - **次につながるノード**：[パラメータ付き積分](node:parametric_integral)（第12回：第05回で残った最後の約束であるディリクレ積分 $\int_0^\infty \frac{\sin x}{x}\,dx = \frac{\pi}{2}$ を回収）、[常微分方程式の入門](node:ode_intro)
 

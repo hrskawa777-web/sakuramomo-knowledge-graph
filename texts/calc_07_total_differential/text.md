@@ -495,7 +495,7 @@ $$J_F(u, v) = \begin{pmatrix} \dfrac{\partial f_1}{\partial u} & \dfrac{\partial
 - 前提：[ε-δ 論法と極限](node:epsilon_delta) / [ボルツァーノ＝ワイエルシュトラスの定理とコーシー列](node:bolzano_weierstrass_cauchy) / [連続関数の基本定理](node:continuous_function) — 多変数の極限・連続と有界閉集合上の最大値の定理の 1 変数版。
 - 前提：[平均値の定理とロピタルの定理](node:mean_value_theorem) — $C^1 \Rightarrow$ 全微分可能の証明と 1 変数反例 $x^2 \sin(1/x)$。
 - 前提：[テイラー展開とマクローリン展開](text:calc_03_taylor) — ランダウの記号 $o(|h|)$ の扱い。
-- 前提：[行列と線型写像](node:linear_algebra_matrix) — ヤコビ行列の列ベクトル規約と行列式。
+- 前提：[行列と線型写像](node:linear_algebra_matrix) — ヤコビ行列の列ベクトル規約と行列式。線型代数の教材：[行列と線形写像](text:la_03_matrix_linear_map)・[行列式](text:la_09_determinant)。
 - この回：[多変数の極限・偏微分・全微分](node:total_differential)
 - 次の回：[連鎖律・高次偏微分・多変数テイラー](node:chain_rule_taylor)（第08回） — 合成写像のヤコビ行列の積と、偏微分の順序交換（ペアノの反例）。
 - 発展：[極値・陰関数定理・ラグランジュ未定乗数法](node:extrema_lagrange)（第09回） — 有界閉集合上の最大値の定理と $\nabla f = 0$・接平面の応用。
